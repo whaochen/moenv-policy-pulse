@@ -1,12 +1,12 @@
 {
-  "total_news": 11517,
-  "total_relation_edges": 56276,
+  "total_news": 11520,
+  "total_relation_edges": 56291,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-11-27",
-  "updated_at": "2026-11-28T02:10:32+08:00",
-  "dataset_version": "c6bdfdfd5f03ddee",
-  "dataset_sha256": "c6bdfdfd5f03ddee29995b593e57bdfce5b6f9d0344a7f839e8af9c6c2fa4a27",
+  "date_end": "2026-11-30",
+  "updated_at": "2026-11-30T21:45:29+08:00",
+  "dataset_version": "5e3eb383ac1112ab",
+  "dataset_sha256": "5e3eb383ac1112ab73dc8e96ebf2ee22280f619d641ba6f72122791be6def990",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,64 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 74,
-  "prev_30_days_count": 53,
-  "last_30_days_delta": 21,
-  "last_30_days_pct": 39.6,
+  "last_30_days_count": 68,
+  "prev_30_days_count": 55,
+  "last_30_days_delta": 13,
+  "last_30_days_pct": 23.6,
   "latest_news": [
+    {
+      "news_id": "20261130140852",
+      "date": "2026-11-30",
+      "roc_date": "115-11-30",
+      "title": "農田灌溉溝變成豬糞尿漂漂河 環管署強力取締畜牧廢水",
+      "unit": "環境部環境管理署",
+      "summary": "環境管理署近期加強查核屏東縣境內高屏溪流域沿岸的畜牧場，於萬丹鄉某畜牧場後方發現有未經處理的畜牧廢水繞流排出，經督察人員採樣檢驗結果懸浮固體超標69倍、生化需氧量超標46倍、化學需氧量超標19倍，且未依廢水排放地面水體簡易許可文件運作，私自將厭氧池建設於畜牧場隔壁鄰地，嚴重違反水污染防治法第7條第1項、第14條第1項、第18條之1規定，依法可處6萬元以上2,000萬元以下罰鍰。",
+      "policy_keywords": [
+        "水質保護",
+        "環境執法與稽查"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14605",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/euwrvix1.ly0.JPG"
+    },
+    {
+      "news_id": "20261130110433",
+      "date": "2026-11-30",
+      "roc_date": "115-11-30",
+      "title": "2026世界土壤日 讓「土地鬆口氣 環境、糧食更給力！」",
+      "unit": "環境部環境管理署",
+      "summary": "為提升民眾對土壤保護的認識，環境部環境管理署配合115年12月5日世界土壤日(World Soil Day, WSD)，於12月1日至5日在「土淨水清」臉書粉絲專頁辦理系列活動，今年首度推出「走到戶外為土壤比讚」拍照任務，搭配歷年辦理的「土壤知識有獎問答」，邀請民眾透過拍照親近土壤，並藉由答題增進知識，完成指定任務還有機會抽中環保綠點。",
+      "policy_keywords": [
+        "氣候變遷與調適",
+        "水質保護"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14604",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zaa2iu4w.s3x.jpg"
+    },
+    {
+      "news_id": "20261130091349",
+      "date": "2026-11-30",
+      "roc_date": "115-11-30",
+      "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+      "unit": "環境部環境資訊科技司",
+      "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+      "policy_keywords": [
+        "碳費徵收",
+        "氣候變遷與調適",
+        "資源循環",
+        "減塑與一次用產品",
+        "空氣品質",
+        "水質保護",
+        "化學物質與毒化物"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+    },
     {
       "news_id": "20261127194207",
       "date": "2026-11-27",
@@ -164,56 +217,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
-    },
-    {
-      "news_id": "20261124184219",
-      "date": "2026-11-24",
-      "roc_date": "115-11-24",
-      "title": "SBTi亞洲區主管訪台交流　攜手台灣打造AI供應鏈減碳標準、接軌NDC目標",
-      "unit": "環境部氣候變遷署",
-      "summary": "環境部長彭啟明今日下午接見科學基礎減量目標倡議（SBTi）亞洲區主管⁠Nate Aden，安永聯合會計師事務所執業會計師曾于哲及其亞太地區夥伴亦陪同與會。雙方針對協助台灣產業達成國家自定貢獻（NDC）目標、防範「漂綠」行為深入交換意見，並聚焦台灣在全球 AI 供應鏈的核心地位，研議以台灣為基地建立 AI 產業減碳標準。",
-      "policy_keywords": [
-        "碳費徵收",
-        "淨零轉型",
-        "氣候變遷與調適"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14573",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/deusdzd2.aqq.jpg"
-    },
-    {
-      "news_id": "20261124175051",
-      "date": "2026-11-24",
-      "roc_date": "115-11-24",
-      "title": "環境部與BSI深化交流　推動臺灣產業接軌國際減碳標準",
-      "unit": "環境部氣候變遷署",
-      "summary": "環境部長彭啓明於二十四日會見英國標準協會(BSI)全球驗證部門總裁Harold Pradal，BSI為全球首家國家級標準機構，也是國際標準組織(ISO)的創始成員之一。本次會晤，雙方就去碳電力認定、碳捕捉與封存(CCS)、永續金融及人工智慧(AI)環境影響等新興永續議題深入交流。彭部長表示，未來將與BSI保持密切聯繫，借重其國際標準制定及推動經驗，協助臺灣產業接軌國際，兼顧產業競爭力與淨零永續發展。",
-      "policy_keywords": [
-        "淨零轉型",
-        "氣候變遷與調適",
-        "ESG與永續金融"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14572",
-      "source_url_status": "",
-      "attach_url": ""
-    },
-    {
-      "news_id": "20261124171453",
-      "date": "2026-11-24",
-      "roc_date": "115-11-24",
-      "title": "「設計，讓未來持續再生」精選新銳作品：探索材料再生與永續生活",
-      "unit": "環境部資源循環署",
-      "summary": "環境部資源循環署今（24）日在循環再設計中心推出「設計，讓未來持續再生」新展，從今年5月新一代設計展中精選27件青年設計作品，以循環永續為主題重新策展，展至明（116）年1月24日。新銳設計者從生活中找題目，並在設計階段思考廢棄材料如何再利用、食物浪費如何減少。多件作品已獲國內外設計獎項肯定。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "資源循環"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14571",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/uoylvy4t.nhm.jpg"
     }
   ]
 }

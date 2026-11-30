@@ -10,8 +10,8 @@
       "碳費徵收",
       "碳費申報"
     ],
-    "total_count": 95,
-    "last_30_days_count": 7,
+    "total_count": 96,
+    "last_30_days_count": 8,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 0,
@@ -39,9 +39,30 @@
       "2023": 10,
       "2024": 37,
       "2025": 17,
-      "2026": 25
+      "2026": 26
     },
     "latest_news": [
+      {
+        "news_id": "20261130091349",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+        "unit": "環境部環境資訊科技司",
+        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+        "policy_keywords": [
+          "碳費徵收",
+          "氣候變遷與調適",
+          "資源循環",
+          "減塑與一次用產品",
+          "空氣品質",
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+      },
       {
         "news_id": "20261124184219",
         "date": "2026-11-24",
@@ -215,25 +236,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14107",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14034",
-        "date": "2026-09-01",
-        "roc_date": "115-09-01",
-        "title": "環境部修正發布「碳費收費辦法」第3條之1、第9條，以及「自主減量計畫管理辦法」第11條之1、第17條",
-        "unit": "環境部氣候變遷署",
-        "summary": "我國碳費制度於114年正式上路，461廠收費對象（合計240家企業）已於今年5月全數完成繳費，為我國碳定價制度迎來歷史性關鍵里程碑。為使碳費制度推動更臻周延，並兼顧首次納管事業辦理溫室氣體盤查登錄、查驗及申請自主減量計畫所需作業時間，環境部廣徵各界意見後，公告修正「碳費收費辦法」第3條之1、第9條，以及「自主減量計畫管理辦法」第11條之1、第17條，確保制度兼顧程序公平、產業轉型與實質減量。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14034",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -985,8 +987,8 @@
       "低碳"
     ],
     "total_count": 952,
-    "last_30_days_count": 28,
-    "prev_30_days_count": 11,
+    "last_30_days_count": 26,
+    "prev_30_days_count": 13,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1231,9 +1233,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 754,
-    "last_30_days_count": 34,
-    "prev_30_days_count": 14,
+    "total_count": 756,
+    "last_30_days_count": 33,
+    "prev_30_days_count": 16,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1260,9 +1262,46 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 176
+      "2026": 178
     },
     "latest_news": [
+      {
+        "news_id": "20261130110433",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "2026世界土壤日 讓「土地鬆口氣 環境、糧食更給力！」",
+        "unit": "環境部環境管理署",
+        "summary": "為提升民眾對土壤保護的認識，環境部環境管理署配合115年12月5日世界土壤日(World Soil Day, WSD)，於12月1日至5日在「土淨水清」臉書粉絲專頁辦理系列活動，今年首度推出「走到戶外為土壤比讚」拍照任務，搭配歷年辦理的「土壤知識有獎問答」，邀請民眾透過拍照親近土壤，並藉由答題增進知識，完成指定任務還有機會抽中環保綠點。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "水質保護"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14604",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zaa2iu4w.s3x.jpg"
+      },
+      {
+        "news_id": "20261130091349",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+        "unit": "環境部環境資訊科技司",
+        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+        "policy_keywords": [
+          "碳費徵收",
+          "氣候變遷與調適",
+          "資源循環",
+          "減塑與一次用產品",
+          "空氣品質",
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+      },
       {
         "news_id": "20261127194207",
         "date": "2026-11-27",
@@ -1404,47 +1443,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14571",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/uoylvy4t.nhm.jpg"
-      },
-      {
-        "news_id": "20261123193317",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "環境部表揚空品淨化區優良認養單位，凝聚公私協力，共同推動國土綠蔭！",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（23）日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會及「115年度空氣品質淨化區優良認養單位頒獎典禮」，由部長彭啓明主持，邀集地方環保局、評審委員及認養單位等線上線下共226人與會，聚焦都市林政策、樹木養護及木質資源循環等議題。環境部期盼以既有空品淨化區為基礎，串聯地方政府、企業與社區資源，將單點綠地擴展為兼具降溫、生態與休憩功能的綠色網絡，強化城市氣候韌性。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "環境教育與綠領人才",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
-      },
-      {
-        "news_id": "20261123173045",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "減少一次性包裝 多增一分環境友善 環境部綠色包裝論壇助產業接軌歐盟新制",
-        "unit": "環境部環境保護司",
-        "summary": "因應2026年歐盟《包裝及包裝廢棄物法規》（PPWR）已於今(115)年8月12日開始適用，為使產業界接軌國際，讓商品自源頭即符合相關規範供民眾選購，環境部於今(23)日舉辦「歐盟PPWR新制與臺灣綠色包裝」實務論壇，邀集產官學界交流，聚焦國內資源循環政策與國際法規趨勢，並由業者分享PPWR規範下的包裝設計與實務經驗，協助企業接軌國際綠色標準，同時展示裸包裝、循環包裝及無包裝銷售模式等「淨零綠生活」落地應用。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "減塑與一次用產品",
-          "廢棄物與環保犯罪",
-          "綠色消費與標章",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14563",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5uqugewy.unq.jpg"
       }
     ]
   },
@@ -1461,9 +1459,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1597,
-    "last_30_days_count": 28,
-    "prev_30_days_count": 18,
+    "total_count": 1598,
+    "last_30_days_count": 25,
+    "prev_30_days_count": 19,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1490,9 +1488,30 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 192
+      "2026": 193
     },
     "latest_news": [
+      {
+        "news_id": "20261130091349",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+        "unit": "環境部環境資訊科技司",
+        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+        "policy_keywords": [
+          "碳費徵收",
+          "氣候變遷與調適",
+          "資源循環",
+          "減塑與一次用產品",
+          "空氣品質",
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+      },
       {
         "news_id": "20261127160741",
         "date": "2026-11-27",
@@ -1658,32 +1677,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14563",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5uqugewy.unq.jpg"
-      },
-      {
-        "news_id": "20261122220745",
-        "date": "2026-11-22",
-        "roc_date": "115-11-22",
-        "title": "COP31 未達共識 臺灣不等待、加速落實　攜手國際推動碳市場、循環經濟與 AI 減碳韌性",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第 31 屆締約方大會(COP31)在土耳其安塔利亞舉行，原訂11月20日閉幕，延長兩日仍因各國對化石燃料轉型等議題立場分歧，主決議「安塔利亞協議（Antalya Pact）」未能達成共識，未通過主要決議。雖然談判受挫，仍通過多項實質議程項目，全球氣候治理「從談判承諾走向具體落實」的趨勢不會改變。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "水質保護",
-          "國際環境合作",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1701,9 +1694,9 @@
       "袋袋箱傳",
       "包裝減量"
     ],
-    "total_count": 291,
-    "last_30_days_count": 8,
-    "prev_30_days_count": 5,
+    "total_count": 292,
+    "last_30_days_count": 7,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1730,9 +1723,30 @@
       "2023": 21,
       "2024": 20,
       "2025": 14,
-      "2026": 62
+      "2026": 63
     },
     "latest_news": [
+      {
+        "news_id": "20261130091349",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+        "unit": "環境部環境資訊科技司",
+        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+        "policy_keywords": [
+          "碳費徵收",
+          "氣候變遷與調適",
+          "資源循環",
+          "減塑與一次用產品",
+          "空氣品質",
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+      },
       {
         "news_id": "20261126142846",
         "date": "2026-11-26",
@@ -1888,22 +1902,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14353",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14330",
-        "date": "2026-10-19",
-        "roc_date": "115-10-19",
-        "title": "包裝減量5go力走進生活　環境部推動兩年內擴增超過千款商品",
-        "unit": "環境部資源循環署",
-        "summary": "",
-        "policy_keywords": [
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14330",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1922,8 +1920,8 @@
       "有害廢棄物"
     ],
     "total_count": 2416,
-    "last_30_days_count": 11,
-    "prev_30_days_count": 7,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -2159,8 +2157,8 @@
       "空污費",
       "移動污染源"
     ],
-    "total_count": 1576,
-    "last_30_days_count": 9,
+    "total_count": 1577,
+    "last_30_days_count": 10,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 36,
@@ -2188,9 +2186,30 @@
       "2023": 69,
       "2024": 84,
       "2025": 59,
-      "2026": 44
+      "2026": 45
     },
     "latest_news": [
+      {
+        "news_id": "20261130091349",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+        "unit": "環境部環境資訊科技司",
+        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+        "policy_keywords": [
+          "碳費徵收",
+          "氣候變遷與調適",
+          "資源循環",
+          "減塑與一次用產品",
+          "空氣品質",
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+      },
       {
         "news_id": "20261123193317",
         "date": "2026-11-23",
@@ -2359,21 +2378,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14463",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14351",
-        "date": "2026-10-22",
-        "roc_date": "115-10-22",
-        "title": "強颱外圍環流引發揚塵 請民眾留意空氣品質變化",
-        "unit": "環境部大氣環境司",
-        "summary": "",
-        "policy_keywords": [
-          "空氣品質"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14351",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -2391,9 +2395,9 @@
       "地下水",
       "污水"
     ],
-    "total_count": 2407,
-    "last_30_days_count": 5,
-    "prev_30_days_count": 7,
+    "total_count": 2410,
+    "last_30_days_count": 8,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 30,
       "2002": 53,
@@ -2420,9 +2424,62 @@
       "2023": 41,
       "2024": 53,
       "2025": 70,
-      "2026": 60
+      "2026": 63
     },
     "latest_news": [
+      {
+        "news_id": "20261130140852",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "農田灌溉溝變成豬糞尿漂漂河 環管署強力取締畜牧廢水",
+        "unit": "環境部環境管理署",
+        "summary": "環境管理署近期加強查核屏東縣境內高屏溪流域沿岸的畜牧場，於萬丹鄉某畜牧場後方發現有未經處理的畜牧廢水繞流排出，經督察人員採樣檢驗結果懸浮固體超標69倍、生化需氧量超標46倍、化學需氧量超標19倍，且未依廢水排放地面水體簡易許可文件運作，私自將厭氧池建設於畜牧場隔壁鄰地，嚴重違反水污染防治法第7條第1項、第14條第1項、第18條之1規定，依法可處6萬元以上2,000萬元以下罰鍰。",
+        "policy_keywords": [
+          "水質保護",
+          "環境執法與稽查"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14605",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/euwrvix1.ly0.JPG"
+      },
+      {
+        "news_id": "20261130110433",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "2026世界土壤日 讓「土地鬆口氣 環境、糧食更給力！」",
+        "unit": "環境部環境管理署",
+        "summary": "為提升民眾對土壤保護的認識，環境部環境管理署配合115年12月5日世界土壤日(World Soil Day, WSD)，於12月1日至5日在「土淨水清」臉書粉絲專頁辦理系列活動，今年首度推出「走到戶外為土壤比讚」拍照任務，搭配歷年辦理的「土壤知識有獎問答」，邀請民眾透過拍照親近土壤，並藉由答題增進知識，完成指定任務還有機會抽中環保綠點。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "水質保護"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14604",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zaa2iu4w.s3x.jpg"
+      },
+      {
+        "news_id": "20261130091349",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+        "unit": "環境部環境資訊科技司",
+        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+        "policy_keywords": [
+          "碳費徵收",
+          "氣候變遷與調適",
+          "資源循環",
+          "減塑與一次用產品",
+          "空氣品質",
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+      },
       {
         "news_id": "20261123165556",
         "date": "2026-11-23",
@@ -2545,56 +2602,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14286",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14259",
-        "date": "2026-10-07",
-        "roc_date": "115-10-07",
-        "title": "淨零承諾持續前行！環境部與屏科大攜手，重啟「大武山生質能中心」政策公告廣發英雄帖",
-        "unit": "環境部水質保護司",
-        "summary": "環境部與國立屏東科技大學（以下簡稱屏科大）跨域合作，於今（7）日正式重啟「大武山永續生質能源研究發展示範中心」政策公告。環境部依據「促參法」第46條辦理，由屏科大提供土地，引進民間前瞻技術，打造高效能源生產的生物質發展基地。本案公告期間自115年10月7日起至115年12月21日止，向全臺具備生質能源技術實績的優質廠商發出最誠摯的綠色英雄帖，歡迎優質廠商踴躍遞件，期盼本案結合民間技術研發量能，進一步躍升為指標性的淨零研究示範基地及綠領人才培育搖籃。",
-        "policy_keywords": [
-          "淨零轉型",
-          "水質保護",
-          "環境教育與綠領人才",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14259",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14246",
-        "date": "2026-10-05",
-        "roc_date": "115-10-05",
-        "title": "接軌國際淨水經驗 打造磷資源循環商機",
-        "unit": "環境部水質保護司",
-        "summary": "環境部於115年10月5日辦理「淨水永續-國際磷資源循環技術論壇」，邀請美國喬治亞州谷內郡水資源中心藍家齊董事以及日本京都大學工學研究科西村文武教授，分享美國污水處理廠磷資源化及日本產業廢水管制與磷回收技術，期盼借鏡國際技術與經驗，推動國內淨水處理綠色轉型，促進磷回收技術升級。",
-        "policy_keywords": [
-          "資源循環",
-          "水質保護",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14246",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14237",
-        "date": "2026-10-04",
-        "roc_date": "115-10-04",
-        "title": "截住生活污水、改善劉厝水環境！ 「劉厝排水中游箱涵截流及功能提升工程」正式啟用",
-        "unit": "環境部水質保護司",
-        "summary": "",
-        "policy_keywords": [
-          "水質保護"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14237",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -2613,7 +2620,7 @@
     ],
     "total_count": 491,
     "last_30_days_count": 2,
-    "prev_30_days_count": 1,
+    "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 2,
       "2002": 17,
@@ -3022,8 +3029,8 @@
       "石綿",
       "PFAS"
     ],
-    "total_count": 623,
-    "last_30_days_count": 5,
+    "total_count": 624,
+    "last_30_days_count": 6,
     "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 8,
@@ -3051,9 +3058,30 @@
       "2023": 22,
       "2024": 37,
       "2025": 30,
-      "2026": 43
+      "2026": 44
     },
     "latest_news": [
+      {
+        "news_id": "20261130091349",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
+        "unit": "環境部環境資訊科技司",
+        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
+        "policy_keywords": [
+          "碳費徵收",
+          "氣候變遷與調適",
+          "資源循環",
+          "減塑與一次用產品",
+          "空氣品質",
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
+      },
       {
         "news_id": "14496",
         "date": "2026-11-13",
@@ -3194,21 +3222,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14053",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14033",
-        "date": "2026-09-01",
-        "roc_date": "115-09-01",
-        "title": "臺灣汞管理十年有成 接軌汞公約管制15類產品",
-        "unit": "環境部化學物質管理署",
-        "summary": "環境部今（1）日邀集經濟部、衛生福利部、農業部、勞動部、海洋委員會、國家科學及技術委員會等部會，舉辦「115年國家化學物質管理政策綱領及行動方案成果記者會暨發表會－臺灣汞管理十年有成」，並邀請專家學者、產業公協會、非政府組織及各級業務單位與會，共同見證臺灣汞管理十年來的重要成果，也為下一階段化學物質管理工作奠定更堅實的合作基礎，環境部謝燕儒次長出席並表示，告別水銀世代、邁向無汞未來是我們給下一代最珍貴的環境禮物。",
-        "policy_keywords": [
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14033",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3226,8 +3239,8 @@
       "證照"
     ],
     "total_count": 1058,
-    "last_30_days_count": 16,
-    "prev_30_days_count": 12,
+    "last_30_days_count": 14,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3457,8 +3470,8 @@
       "友善食力"
     ],
     "total_count": 376,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 5,
+    "last_30_days_count": 6,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 5,
       "2002": 3,
@@ -3679,8 +3692,8 @@
       "國際研討會"
     ],
     "total_count": 505,
-    "last_30_days_count": 25,
-    "prev_30_days_count": 2,
+    "last_30_days_count": 24,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -3929,9 +3942,9 @@
       "檢警環",
       "移送法辦"
     ],
-    "total_count": 1858,
+    "total_count": 1859,
     "last_30_days_count": 4,
-    "prev_30_days_count": 2,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 28,
       "2002": 37,
@@ -3958,9 +3971,25 @@
       "2023": 56,
       "2024": 44,
       "2025": 56,
-      "2026": 48
+      "2026": 49
     },
     "latest_news": [
+      {
+        "news_id": "20261130140852",
+        "date": "2026-11-30",
+        "roc_date": "115-11-30",
+        "title": "農田灌溉溝變成豬糞尿漂漂河 環管署強力取締畜牧廢水",
+        "unit": "環境部環境管理署",
+        "summary": "環境管理署近期加強查核屏東縣境內高屏溪流域沿岸的畜牧場，於萬丹鄉某畜牧場後方發現有未經處理的畜牧廢水繞流排出，經督察人員採樣檢驗結果懸浮固體超標69倍、生化需氧量超標46倍、化學需氧量超標19倍，且未依廢水排放地面水體簡易許可文件運作，私自將厭氧池建設於畜牧場隔壁鄰地，嚴重違反水污染防治法第7條第1項、第14條第1項、第18條之1規定，依法可處6萬元以上2,000萬元以下罰鍰。",
+        "policy_keywords": [
+          "水質保護",
+          "環境執法與稽查"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14605",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/euwrvix1.ly0.JPG"
+      },
       {
         "news_id": "20261120095929",
         "date": "2026-11-20",
@@ -4107,22 +4136,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14003",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "13996",
-        "date": "2026-08-27",
-        "roc_date": "115-08-27",
-        "title": "檢警環聯手科技執法 破獲北中南地區清除機構跨域非法轉運廢棄物案",
-        "unit": "環境部環境管理署",
-        "summary": "環境部環境管理署與臺灣高雄地方檢察署、內政部警政署保安警察第七總隊第三大隊南區中隊、法務部調查局高雄市調查處等單位組成專案小組，成功破獲跨區域廢棄物非法轉運、貯存及申報異常之環保犯罪案件。經檢警調環長期密切配合與科技執法蒐證，於115年7月提起公訴，成功阻斷事業廢棄物非法跨區轉運及貯存之不法行為，防堵不肖業者規避焚化爐進廠額度管制，將來源不明的廢棄物混入高雄市焚化廠處理。",
-        "policy_keywords": [
-          "廢棄物與環保犯罪",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13996",
         "source_url_status": "",
         "attach_url": ""
       }
