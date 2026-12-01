@@ -10,8 +10,8 @@
       "碳費徵收",
       "碳費申報"
     ],
-    "total_count": 97,
-    "last_30_days_count": 9,
+    "total_count": 98,
+    "last_30_days_count": 10,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 0,
@@ -39,9 +39,26 @@
       "2023": 10,
       "2024": 37,
       "2025": 17,
-      "2026": 27
+      "2026": 28
     },
     "latest_news": [
+      {
+        "news_id": "20261201180750",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部列管事業114年度溫室氣體排放量結果出爐",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部114年度公告列管應盤查事業總共1,088家，包含第1、2批列管事業579廠以及今年首年上路無須查驗之擴大盤查事業509家，均已於法定期限（應於4月30日前完成盤查登錄，須查驗者應於10月31日前上傳查驗結果）內完成申報，環境部今（1）日公布溫室氣體排放量結果，並公開於「事業溫室氣體排放量資訊平台」（網址： https://gov.tw/qDe ）。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
+      },
       {
         "news_id": "20261201144824",
         "date": "2026-12-01",
@@ -220,23 +237,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14112",
-        "date": "2026-09-15",
-        "roc_date": "115-09-15",
-        "title": "臺灣碳定價的下一步 彭部長與德國專家對談",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今(15)日舉辦「臺灣碳定價的下一步：彭部長與德國排放交易專家 Dr. Jürgen Landgrebe 對談」記者會，由彭啓明部長與環境部顧問、德國排放交易專家Dr. Jürgen Landgrebe，說明臺灣由碳費邁向總量管制與排放交易制度(ETS)的政策方向。環境部表示，我國碳費制度於2025年正式上路，並已完成首次碳費徵收，下一步將以碳費與ETS雙軌並行為方向，透過分階段試行、企業能力建構及市場基礎設施整備，讓碳定價成為促進實質減量與產業轉型的動力。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14112",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -749,8 +749,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 440,
-    "last_30_days_count": 8,
+    "total_count": 441,
+    "last_30_days_count": 9,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 1,
@@ -778,9 +778,26 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 30
+      "2026": 31
     },
     "latest_news": [
+      {
+        "news_id": "20261201180750",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部列管事業114年度溫室氣體排放量結果出爐",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部114年度公告列管應盤查事業總共1,088家，包含第1、2批列管事業579廠以及今年首年上路無須查驗之擴大盤查事業509家，均已於法定期限（應於4月30日前完成盤查登錄，須查驗者應於10月31日前上傳查驗結果）內完成申報，環境部今（1）日公布溫室氣體排放量結果，並公開於「事業溫室氣體排放量資訊平台」（網址： https://gov.tw/qDe ）。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
+      },
       {
         "news_id": "20261201144824",
         "date": "2026-12-01",
@@ -956,23 +973,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14180",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14176",
-        "date": "2026-09-23",
-        "roc_date": "115-09-23",
-        "title": "中央地方攜手邁向2030減碳新目標 環境部邀22縣市政府齊聚交流三期減量執行方案",
-        "unit": "環境部氣候變遷署",
-        "summary": "為落實「中央與地方協力」邁向 2030 年國家減碳目標，環境部昨(22)日邀集全國22縣市政府代表齊聚討論地方政府層級的第三期(2026-2030)溫室氣體減量執行方案，強化中央地方減碳策略對接，奠定縣市盤查基本功，中央地方一起行動達成減量目標。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14176",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -1236,8 +1236,8 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 757,
-    "last_30_days_count": 34,
+    "total_count": 758,
+    "last_30_days_count": 35,
     "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
@@ -1265,9 +1265,26 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 179
+      "2026": 180
     },
     "latest_news": [
+      {
+        "news_id": "20261201180750",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部列管事業114年度溫室氣體排放量結果出爐",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部114年度公告列管應盤查事業總共1,088家，包含第1、2批列管事業579廠以及今年首年上路無須查驗之擴大盤查事業509家，均已於法定期限（應於4月30日前完成盤查登錄，須查驗者應於10月31日前上傳查驗結果）內完成申報，環境部今（1）日公布溫室氣體排放量結果，並公開於「事業溫室氣體排放量資訊平台」（網址： https://gov.tw/qDe ）。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
+      },
       {
         "news_id": "20261201144824",
         "date": "2026-12-01",
@@ -1432,23 +1449,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14573",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/deusdzd2.aqq.jpg"
-      },
-      {
-        "news_id": "20261124175051",
-        "date": "2026-11-24",
-        "roc_date": "115-11-24",
-        "title": "環境部與BSI深化交流　推動臺灣產業接軌國際減碳標準",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部長彭啓明於二十四日會見英國標準協會(BSI)全球驗證部門總裁Harold Pradal，BSI為全球首家國家級標準機構，也是國際標準組織(ISO)的創始成員之一。本次會晤，雙方就去碳電力認定、碳捕捉與封存(CCS)、永續金融及人工智慧(AI)環境影響等新興永續議題深入交流。彭部長表示，未來將與BSI保持密切聯繫，借重其國際標準制定及推動經驗，協助臺灣產業接軌國際，兼顧產業競爭力與淨零永續發展。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14572",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },

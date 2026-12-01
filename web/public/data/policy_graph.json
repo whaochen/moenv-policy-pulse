@@ -37,9 +37,9 @@
       "name": "氣候與碳定價",
       "kind": "group",
       "category": "氣候與碳定價",
-      "value": 2400,
-      "last30": 91,
-      "delta30": 64
+      "value": 2403,
+      "last30": 94,
+      "delta30": 67
     },
     {
       "id": "group:circular",
@@ -84,9 +84,9 @@
       "kind": "topic",
       "category": "氣候與碳定價",
       "description": "碳費申報、費率、徵收、收費制度與企業因應。",
-      "value": 97,
-      "last30": 9,
-      "delta30": 9,
+      "value": 98,
+      "last30": 10,
+      "delta30": 10,
       "pct30": 100.0,
       "url": "/topics/carbon_fee"
     },
@@ -123,9 +123,9 @@
       "kind": "topic",
       "category": "氣候與碳定價",
       "description": "溫室氣體盤查、登錄、排放清冊與範疇三係數。",
-      "value": 440,
-      "last30": 8,
-      "delta30": 8,
+      "value": 441,
+      "last30": 9,
+      "delta30": 9,
       "pct30": 100.0,
       "url": "/topics/ghg_inventory"
     },
@@ -149,10 +149,10 @@
       "kind": "topic",
       "category": "氣候與碳定價",
       "description": "氣候變遷、高溫、熱浪、韌性城市與調適政策。",
-      "value": 757,
-      "last30": 34,
-      "delta30": 20,
-      "pct30": 142.9,
+      "value": 758,
+      "last30": 35,
+      "delta30": 21,
+      "pct30": 150.0,
       "url": "/topics/climate_adaptation"
     },
     {
@@ -611,7 +611,7 @@
     {
       "source": "topic:enforcement",
       "target": "topic:water_quality",
-      "weight": 918.1,
+      "weight": 918.0,
       "cooccurrence": 385,
       "kind": "semantic"
     },
@@ -646,8 +646,8 @@
     {
       "source": "topic:climate_adaptation",
       "target": "topic:ghg_inventory",
-      "weight": 456.4,
-      "cooccurrence": 197,
+      "weight": 459.4,
+      "cooccurrence": 198,
       "kind": "semantic"
     },
     {
@@ -723,7 +723,7 @@
     {
       "source": "topic:air_quality",
       "target": "topic:waste_crime",
-      "weight": 270.7,
+      "weight": 270.9,
       "cooccurrence": 113,
       "kind": "semantic"
     },
@@ -758,8 +758,8 @@
     {
       "source": "topic:carbon_fee",
       "target": "topic:climate_adaptation",
-      "weight": 194.3,
-      "cooccurrence": 87,
+      "weight": 197.0,
+      "cooccurrence": 88,
       "kind": "semantic"
     },
     {
@@ -779,7 +779,7 @@
     {
       "source": "topic:ghg_inventory",
       "target": "topic:international_cooperation",
-      "weight": 171.5,
+      "weight": 171.4,
       "cooccurrence": 76,
       "kind": "semantic"
     },
@@ -835,7 +835,7 @@
     {
       "source": "topic:climate_adaptation",
       "target": "topic:environmental_education",
-      "weight": 122.9,
+      "weight": 123.0,
       "cooccurrence": 58,
       "kind": "semantic"
     },

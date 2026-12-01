@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:52:45+08:00",
+  "updated_at": "2026-12-02T05:09:35+08:00",
   "yearly_totals": [
     {
       "year": "2001",
@@ -103,7 +103,7 @@
     },
     {
       "year": "2026",
-      "count": 630
+      "count": 631
     }
   ],
   "topic_yearly_matrix": {
@@ -166,7 +166,7 @@
           10,
           37,
           17,
-          27
+          28
         ]
       },
       {
@@ -265,7 +265,7 @@
           32,
           36,
           28,
-          30
+          31
         ]
       },
       {
@@ -331,7 +331,7 @@
           62,
           90,
           124,
-          179
+          180
         ]
       },
       {
@@ -803,19 +803,19 @@
     "window_end": "2026-12-01",
     "prev_start": "2026-10-03",
     "prev_end": "2026-11-01",
-    "current_total": 69,
+    "current_total": 70,
     "previous_total": 54,
-    "delta": 15,
-    "pct_change": 27.8,
+    "delta": 16,
+    "pct_change": 29.6,
     "topics": [
       {
         "slug": "climate_adaptation",
         "title": "氣候變遷與調適",
         "group": "氣候與碳定價",
-        "current": 34,
+        "current": 35,
         "previous": 14,
-        "delta": 20,
-        "pct_change": 142.9
+        "delta": 21,
+        "pct_change": 150.0
       },
       {
         "slug": "net_zero_transition",
@@ -863,6 +863,15 @@
         "pct_change": 100.0
       },
       {
+        "slug": "carbon_fee",
+        "title": "碳費徵收",
+        "group": "氣候與碳定價",
+        "current": 10,
+        "previous": 0,
+        "delta": 10,
+        "pct_change": 100.0
+      },
+      {
         "slug": "air_quality",
         "title": "空氣品質",
         "group": "污染防制",
@@ -872,8 +881,8 @@
         "pct_change": 900.0
       },
       {
-        "slug": "carbon_fee",
-        "title": "碳費徵收",
+        "slug": "ghg_inventory",
+        "title": "溫室氣體盤查登錄",
         "group": "氣候與碳定價",
         "current": 9,
         "previous": 0,
@@ -906,15 +915,6 @@
         "previous": 9,
         "delta": 0,
         "pct_change": 0.0
-      },
-      {
-        "slug": "ghg_inventory",
-        "title": "溫室氣體盤查登錄",
-        "group": "氣候與碳定價",
-        "current": 8,
-        "previous": 0,
-        "delta": 8,
-        "pct_change": 100.0
       },
       {
         "slug": "plastic_reduction",
@@ -1028,7 +1028,7 @@
       {
         "week_start": "2026-11-25",
         "week_end": "2026-12-01",
-        "count": 11
+        "count": 12
       }
     ]
   },
@@ -1040,7 +1040,7 @@
       },
       {
         "unit": "環境部氣候變遷署",
-        "count": 130
+        "count": 131
       },
       {
         "unit": "環境部環境管理署",
@@ -1142,7 +1142,7 @@
       },
       {
         "unit": "環境部氣候變遷署",
-        "count": 321
+        "count": 322
       },
       {
         "unit": "行政院環境保護署土污基管會",
