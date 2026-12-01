@@ -1,12 +1,12 @@
 {
-  "total_news": 11520,
-  "total_relation_edges": 56291,
+  "total_news": 11522,
+  "total_relation_edges": 56302,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-11-30",
-  "updated_at": "2026-11-30T21:45:29+08:00",
-  "dataset_version": "5e3eb383ac1112ab",
-  "dataset_sha256": "5e3eb383ac1112ab73dc8e96ebf2ee22280f619d641ba6f72122791be6def990",
+  "date_end": "2026-12-01",
+  "updated_at": "2026-12-01T18:52:45+08:00",
+  "dataset_version": "e0a4ca17c3e7c32e",
+  "dataset_sha256": "e0a4ca17c3e7c32ed277875900ca598f8b62860d0d53e1d4fe233e446ced2499",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,46 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 68,
-  "prev_30_days_count": 55,
-  "last_30_days_delta": 13,
-  "last_30_days_pct": 23.6,
+  "last_30_days_count": 69,
+  "prev_30_days_count": 54,
+  "last_30_days_delta": 15,
+  "last_30_days_pct": 27.8,
   "latest_news": [
+    {
+      "news_id": "20261201155435",
+      "date": "2026-12-01",
+      "roc_date": "115-12-01",
+      "title": "企業分享防污好方法　共同守護土壤與地下水",
+      "unit": "環境部環境管理署",
+      "summary": "如何讓工廠的污染預防措施落實在日常維運管理，環境部環境管理署於12月1日辦理「115年事業土地污染預防管理跨部會經驗分享會議」，邀集經濟部、國科會及農業部等目的事業主管機關及地方環保局、事業單位與專家學者，一起交流廠區巡檢、缺失改善及土壤地下水污染預防經驗，讓各單位實務作法成為事業優化管理參考方向。",
+      "policy_keywords": [
+        "水質保護",
+        "土壤及地下水"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14621",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnwhclwn.end.jpg"
+    },
+    {
+      "news_id": "20261201144824",
+      "date": "2026-12-01",
+      "roc_date": "115-12-01",
+      "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
+      "unit": "環境部氣候變遷署",
+      "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
+      "policy_keywords": [
+        "碳費徵收",
+        "碳定價與ETS",
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "氣候變遷與調適"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
+    },
     {
       "news_id": "20261130140852",
       "date": "2026-11-30",
@@ -180,43 +215,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14591",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/h54zq4pg.wpb.jpg"
-    },
-    {
-      "news_id": "20261126142846",
-      "date": "2026-11-26",
-      "roc_date": "115-11-26",
-      "title": "歲末整理捐好袋　企業持續響應「袋袋箱傳」支持日常減塑",
-      "unit": "環境部資源循環署",
-      "summary": "環境部資源循環署推動「袋袋箱傳」二手袋循環平台，已串聯逾200個企業募集袋源與市場、商圈及鄰里店家的用袋需求，透過員工募集、分批供袋及平台媒合，讓閒置提袋重新找到使用機會。其中，聯華電子累計登錄供袋11次、募集1.4萬個；兆豐金控亦延續前期踴躍響應的成果，近期再度啟動第二波企業募袋行動，號召同仁於歲末盤點捐出好袋，展現企業持續參與日常減塑的行動力。",
-      "policy_keywords": [
-        "溫室氣體盤查登錄",
-        "資源循環",
-        "減塑與一次用產品"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14590",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4vfyvqeg.cng.jpg"
-    },
-    {
-      "news_id": "20261124211318",
-      "date": "2026-11-24",
-      "roc_date": "115-11-24",
-      "title": "國際碳移除平台Puro.earth來臺交流 環境部攜手產官學研共探生物炭產業發展",
-      "unit": "環境部資源循環署",
-      "summary": "環境部今（24）日由部長彭啓明主持「國際碳市場趨勢與臺灣產業合作契機」交流會議，邀請國際碳移除平台 Puro.earth 共同創辦人 Antti Vihavainen 來臺，分享生物炭碳移除國際市場實務，並與芬蘭在台辦事處、國內產官學專家，共同探討生質料源永續管理、產製技術、品質要求、多元應用及國際認證等重要議題，從國際經驗與國內實務對話中，尋找臺灣生物炭產業發展及跨國合作契機。",
-      "policy_keywords": [
-        "碳定價與ETS",
-        "淨零轉型",
-        "氣候變遷與調適",
-        "資源循環",
-        "國際環境合作",
-        "生質能與再生能源"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
     }
   ]
 }

@@ -10,8 +10,8 @@
       "碳費徵收",
       "碳費申報"
     ],
-    "total_count": 96,
-    "last_30_days_count": 8,
+    "total_count": 97,
+    "last_30_days_count": 9,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 0,
@@ -39,9 +39,28 @@
       "2023": 10,
       "2024": 37,
       "2025": 17,
-      "2026": 26
+      "2026": 27
     },
     "latest_news": [
+      {
+        "news_id": "20261201144824",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
+        "policy_keywords": [
+          "碳費徵收",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
+      },
       {
         "news_id": "20261130091349",
         "date": "2026-11-30",
@@ -218,24 +237,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14112",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14107",
-        "date": "2026-09-14",
-        "roc_date": "115-09-14",
-        "title": "環境部舉辦2026臺德氣候合作研討會 攜手國際夥伴研議碳費至排放交易制度轉型路徑",
-        "unit": "環境部氣候變遷署",
-        "summary": "為深化臺德氣候政策合作，借鏡國際經驗，穩健推動我國碳費邁向總量管制與排放交易制度(ETS)，環境部今(14)日與德國在台協會共同舉辦「2026臺德氣候合作研討會：從碳費到排放交易制度(ETS)的轉型與挑戰」，邀集德國排放交易局(DEHSt)專家，以及國內產官學各界代表齊聚一堂，聚焦歐盟ETS改革、臺灣碳定價路徑、韓國電力部門納管經驗及利害關係人參與等議題，作為我國規劃ETS試行及完善碳定價政策的重要參考。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "氣候變遷與調適",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14107",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -494,8 +495,8 @@
       "碳市場",
       "碳權"
     ],
-    "total_count": 107,
-    "last_30_days_count": 9,
+    "total_count": 108,
+    "last_30_days_count": 10,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 0,
@@ -523,9 +524,28 @@
       "2023": 8,
       "2024": 16,
       "2025": 15,
-      "2026": 20
+      "2026": 21
     },
     "latest_news": [
+      {
+        "news_id": "20261201144824",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
+        "policy_keywords": [
+          "碳費徵收",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
+      },
       {
         "news_id": "20261124211318",
         "date": "2026-11-24",
@@ -713,23 +733,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14112",
-        "date": "2026-09-15",
-        "roc_date": "115-09-15",
-        "title": "臺灣碳定價的下一步 彭部長與德國專家對談",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今(15)日舉辦「臺灣碳定價的下一步：彭部長與德國排放交易專家 Dr. Jürgen Landgrebe 對談」記者會，由彭啓明部長與環境部顧問、德國排放交易專家Dr. Jürgen Landgrebe，說明臺灣由碳費邁向總量管制與排放交易制度(ETS)的政策方向。環境部表示，我國碳費制度於2025年正式上路，並已完成首次碳費徵收，下一步將以碳費與ETS雙軌並行為方向，透過分階段試行、企業能力建構及市場基礎設施整備，讓碳定價成為促進實質減量與產業轉型的動力。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14112",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -746,8 +749,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 439,
-    "last_30_days_count": 7,
+    "total_count": 440,
+    "last_30_days_count": 8,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 1,
@@ -775,9 +778,28 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 29
+      "2026": 30
     },
     "latest_news": [
+      {
+        "news_id": "20261201144824",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
+        "policy_keywords": [
+          "碳費徵收",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
+      },
       {
         "news_id": "20261126142846",
         "date": "2026-11-26",
@@ -953,23 +975,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14176",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14140",
-        "date": "2026-09-17",
-        "roc_date": "115-09-17",
-        "title": "行政院修正發布「溫室氣體管理基金收支保管及運用辦法」第四條　基金用途增訂專案貸款信保及利息補貼",
-        "unit": "環境部氣候變遷署",
-        "summary": "為協力企業取得減碳轉型資金，行政院於115年9月14日修正發布「溫室氣體管理基金收支保管及運用辦法」第四條，增訂「辦理溫室氣體減量、氣候變遷調適之貸款信用保證及利息補貼事項」，完備政府提供事業減碳融資支持之法源依據。環境部已於溫室氣體管理基金編列新臺幣5億元額度，辦理淨零轉型貸款信用保證及利息補貼，今(17)日與中華民國全國工業總會共同辦理培力工作坊，啟動「企業減碳融資支持－溫室氣體管理基金專案貸款」宣傳說明。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14140",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -986,8 +991,8 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 952,
-    "last_30_days_count": 26,
+    "total_count": 953,
+    "last_30_days_count": 27,
     "prev_30_days_count": 13,
     "yearly_counts": {
       "2001": 0,
@@ -1015,9 +1020,28 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 174
+      "2026": 175
     },
     "latest_news": [
+      {
+        "news_id": "20261201144824",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
+        "policy_keywords": [
+          "碳費徵收",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
+      },
       {
         "news_id": "20261127160741",
         "date": "2026-11-27",
@@ -1195,27 +1219,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14540",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/li452ghb.zcv.jpg"
-      },
-      {
-        "news_id": "20261121090641",
-        "date": "2026-11-21",
-        "roc_date": "115-11-21",
-        "title": "呼應 COP31 零廢棄主題 臺灣強化與各國循環經濟合作",
-        "unit": "環境部資源循環署",
-        "summary": "第31屆聯合國氣候變化綱要公約締約方大會（COP31）落幕，主辦國土耳其將「零廢棄」（Zero Waste）與循環經濟列為全球氣候行動的重要主題。環境部長彭啓明今（21）日表示，臺灣高度重視COP31所倡議的零廢棄與循環經濟方向，並將資源循環視為推動淨零轉型、強化資源安全及產業競爭力的重要策略。臺灣不僅將持續深化國內循環經濟政策，也願意分享多年累積的資源回收、技術創新及產業發展經驗，積極與國際夥伴合作，共同推動循環材料應用及跨境循環供應鏈，讓循環經濟成為全球氣候行動與綠色成長的新動力。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "綠色消費與標章",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14539",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1233,9 +1236,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 756,
-    "last_30_days_count": 33,
-    "prev_30_days_count": 16,
+    "total_count": 757,
+    "last_30_days_count": 34,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1262,9 +1265,28 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 178
+      "2026": 179
     },
     "latest_news": [
+      {
+        "news_id": "20261201144824",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
+        "policy_keywords": [
+          "碳費徵收",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
+      },
       {
         "news_id": "20261130110433",
         "date": "2026-11-30",
@@ -1427,22 +1449,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14572",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261124171453",
-        "date": "2026-11-24",
-        "roc_date": "115-11-24",
-        "title": "「設計，讓未來持續再生」精選新銳作品：探索材料再生與永續生活",
-        "unit": "環境部資源循環署",
-        "summary": "環境部資源循環署今（24）日在循環再設計中心推出「設計，讓未來持續再生」新展，從今年5月新一代設計展中精選27件青年設計作品，以循環永續為主題重新策展，展至明（116）年1月24日。新銳設計者從生活中找題目，並在設計階段思考廢棄材料如何再利用、食物浪費如何減少。多件作品已獲國內外設計獎項肯定。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14571",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/uoylvy4t.nhm.jpg"
       }
     ]
   },
@@ -2395,8 +2401,8 @@
       "地下水",
       "污水"
     ],
-    "total_count": 2410,
-    "last_30_days_count": 8,
+    "total_count": 2411,
+    "last_30_days_count": 9,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 30,
@@ -2424,9 +2430,25 @@
       "2023": 41,
       "2024": 53,
       "2025": 70,
-      "2026": 63
+      "2026": 64
     },
     "latest_news": [
+      {
+        "news_id": "20261201155435",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "企業分享防污好方法　共同守護土壤與地下水",
+        "unit": "環境部環境管理署",
+        "summary": "如何讓工廠的污染預防措施落實在日常維運管理，環境部環境管理署於12月1日辦理「115年事業土地污染預防管理跨部會經驗分享會議」，邀集經濟部、國科會及農業部等目的事業主管機關及地方環保局、事業單位與專家學者，一起交流廠區巡檢、缺失改善及土壤地下水污染預防經驗，讓各單位實務作法成為事業優化管理參考方向。",
+        "policy_keywords": [
+          "水質保護",
+          "土壤及地下水"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14621",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnwhclwn.end.jpg"
+      },
       {
         "news_id": "20261130140852",
         "date": "2026-11-30",
@@ -2585,23 +2607,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14307",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14286",
-        "date": "2026-10-12",
-        "roc_date": "115-10-12",
-        "title": "環境部「沼氣聯盟」跨域取經！參訪龜山水資中心ROT成功模式，助攻台糖擴大生質能版圖",
-        "unit": "環境部水質保護司",
-        "summary": "為推動有機資源妥善處理與循環利用，環境部推動成立「沼氣生質能資源產業聯盟」，於10月12日前往桃園龜山水資源回收中心進行技術觀摩與交流。本次聯合參訪行程由環境部沈志修次長帶隊偕同循環台灣基金會黃育徵董事長、台灣糖業股份有限公司吳明昌董事長等產業領袖參與，並由永豐餘葉惠青董事長帶領水資中心營運團隊進行技術交流。此行旨在借鏡龜山水資中心採ROT（改建－營運－移轉）促參模式轉型的成功經驗，深入探討新穎厭氧消化技術與共消化料源管理，進一步串聯動靜脈產業，促成跨界產業合作，打造資源循環新典範。",
-        "policy_keywords": [
-          "資源循環",
-          "水質保護",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14286",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -2618,8 +2623,8 @@
       "農地污染",
       "污染場址"
     ],
-    "total_count": 491,
-    "last_30_days_count": 2,
+    "total_count": 492,
+    "last_30_days_count": 3,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 2,
@@ -2647,9 +2652,25 @@
       "2023": 20,
       "2024": 16,
       "2025": 18,
-      "2026": 22
+      "2026": 23
     },
     "latest_news": [
+      {
+        "news_id": "20261201155435",
+        "date": "2026-12-01",
+        "roc_date": "115-12-01",
+        "title": "企業分享防污好方法　共同守護土壤與地下水",
+        "unit": "環境部環境管理署",
+        "summary": "如何讓工廠的污染預防措施落實在日常維運管理，環境部環境管理署於12月1日辦理「115年事業土地污染預防管理跨部會經驗分享會議」，邀集經濟部、國科會及農業部等目的事業主管機關及地方環保局、事業單位與專家學者，一起交流廠區巡檢、缺失改善及土壤地下水污染預防經驗，讓各單位實務作法成為事業優化管理參考方向。",
+        "policy_keywords": [
+          "水質保護",
+          "土壤及地下水"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14621",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnwhclwn.end.jpg"
+      },
       {
         "news_id": "20261123165556",
         "date": "2026-11-23",
@@ -2795,22 +2816,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13769",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "13763",
-        "date": "2026-07-24",
-        "roc_date": "115-07-24",
-        "title": "只有3天！松菸2號及3號倉庫打造震撼地底世界，環境部「土水特展」開幕必逛！",
-        "unit": "環境部環境管理署",
-        "summary": "暑假最有趣的探險任務「地底有秘密：土壤及地下水特展與技術論壇」正式啟動！環境部今(24)日於臺北松山文創園區2號倉庫舉辦開幕記者會，限定3天邀請全民一起化身地下探險家，穿越極具震撼力的土層與地下水光影幻境，在層層線索中解謎，找出拯救土壤及地下水的關鍵密碼。",
-        "policy_keywords": [
-          "水質保護",
-          "土壤及地下水"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13763",
         "source_url_status": "",
         "attach_url": ""
       }
