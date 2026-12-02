@@ -11,8 +11,8 @@
       "碳費申報"
     ],
     "total_count": 98,
-    "last_30_days_count": 10,
-    "prev_30_days_count": 0,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -255,8 +255,8 @@
       "優惠費率"
     ],
     "total_count": 45,
-    "last_30_days_count": 3,
-    "prev_30_days_count": 0,
+    "last_30_days_count": 2,
+    "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -496,8 +496,8 @@
       "碳權"
     ],
     "total_count": 108,
-    "last_30_days_count": 10,
-    "prev_30_days_count": 0,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -992,8 +992,8 @@
       "低碳"
     ],
     "total_count": 953,
-    "last_30_days_count": 27,
-    "prev_30_days_count": 13,
+    "last_30_days_count": 26,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1236,7 +1236,7 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 758,
+    "total_count": 759,
     "last_30_days_count": 35,
     "prev_30_days_count": 14,
     "yearly_counts": {
@@ -1265,9 +1265,24 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 180
+      "2026": 181
     },
     "latest_news": [
+      {
+        "news_id": "20261202143525",
+        "date": "2026-12-02",
+        "roc_date": "115-12-02",
+        "title": "打遊戲也能學抗洪降溫！環境部攜手PaGamO，讓氣候調適知識走進校園",
+        "unit": "環境部氣候變遷署",
+        "summary": "面對極端氣候帶來的短延時強降雨與都市高溫挑戰，環境部氣候變遷署今(115)年首度攜手多人線上遊戲化學習平台 PaGamO，推出「綠色基礎韌性設施」氣候調適素養教材，針對國小、國中及高中學生設計分齡學習內容。教材結合今年 6 月強降雨事件及國小雨水花園平均降溫 1.4℃ 的實測數據，讓學生透過遊戲中的領地攻佔任務，從生活情境認識海綿城市，理解城市如何提升氣候韌性。",
+        "policy_keywords": [
+          "氣候變遷與調適"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14624",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5j240ken.hfq.jpg"
+      },
       {
         "news_id": "20261201180750",
         "date": "2026-12-01",
@@ -1432,23 +1447,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
-      },
-      {
-        "news_id": "20261124184219",
-        "date": "2026-11-24",
-        "roc_date": "115-11-24",
-        "title": "SBTi亞洲區主管訪台交流　攜手台灣打造AI供應鏈減碳標準、接軌NDC目標",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部長彭啟明今日下午接見科學基礎減量目標倡議（SBTi）亞洲區主管⁠Nate Aden，安永聯合會計師事務所執業會計師曾于哲及其亞太地區夥伴亦陪同與會。雙方針對協助台灣產業達成國家自定貢獻（NDC）目標、防範「漂綠」行為深入交換意見，並聚焦台灣在全球 AI 供應鏈的核心地位，研議以台灣為基地建立 AI 產業減碳標準。",
-        "policy_keywords": [
-          "碳費徵收",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14573",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/deusdzd2.aqq.jpg"
       }
     ]
   },
@@ -1466,7 +1464,7 @@
       "廢棄物再利用"
     ],
     "total_count": 1598,
-    "last_30_days_count": 25,
+    "last_30_days_count": 24,
     "prev_30_days_count": 19,
     "yearly_counts": {
       "2001": 13,
@@ -1926,7 +1924,7 @@
       "有害廢棄物"
     ],
     "total_count": 2416,
-    "last_30_days_count": 9,
+    "last_30_days_count": 8,
     "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 34,
@@ -3948,8 +3946,8 @@
       "移送法辦"
     ],
     "total_count": 1859,
-    "last_30_days_count": 4,
-    "prev_30_days_count": 3,
+    "last_30_days_count": 3,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 28,
       "2002": 37,

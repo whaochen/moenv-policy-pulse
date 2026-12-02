@@ -1,12 +1,12 @@
 {
-  "total_news": 11523,
-  "total_relation_edges": 56307,
+  "total_news": 11524,
+  "total_relation_edges": 56312,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-01",
-  "updated_at": "2026-12-02T05:09:35+08:00",
-  "dataset_version": "1026c2e520e97c23",
-  "dataset_sha256": "1026c2e520e97c236367e3ed7fc64890e99eccacf72652acabb58b0076a27165",
+  "date_end": "2026-12-02",
+  "updated_at": "2026-12-02T19:53:11+08:00",
+  "dataset_version": "813e0ede2d8a6422",
+  "dataset_sha256": "813e0ede2d8a6422ca4ee979bbd07be02bfd54c2a36dd8fd0eed35e9571d3c15",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,26 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 70,
-  "prev_30_days_count": 54,
-  "last_30_days_delta": 16,
-  "last_30_days_pct": 29.6,
+  "last_30_days_count": 66,
+  "prev_30_days_count": 57,
+  "last_30_days_delta": 9,
+  "last_30_days_pct": 15.8,
   "latest_news": [
+    {
+      "news_id": "20261202143525",
+      "date": "2026-12-02",
+      "roc_date": "115-12-02",
+      "title": "打遊戲也能學抗洪降溫！環境部攜手PaGamO，讓氣候調適知識走進校園",
+      "unit": "環境部氣候變遷署",
+      "summary": "面對極端氣候帶來的短延時強降雨與都市高溫挑戰，環境部氣候變遷署今(115)年首度攜手多人線上遊戲化學習平台 PaGamO，推出「綠色基礎韌性設施」氣候調適素養教材，針對國小、國中及高中學生設計分齡學習內容。教材結合今年 6 月強降雨事件及國小雨水花園平均降溫 1.4℃ 的實測數據，讓學生透過遊戲中的領地攻佔任務，從生活情境認識海綿城市，理解城市如何提升氣候韌性。",
+      "policy_keywords": [
+        "氣候變遷與調適"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14624",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5j240ken.hfq.jpg"
+    },
     {
       "news_id": "20261201180750",
       "date": "2026-12-01",
@@ -199,24 +214,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
-    },
-    {
-      "news_id": "20261127111107",
-      "date": "2026-11-27",
-      "roc_date": "115-11-27",
-      "title": "全國景觀園藝產學界連署力挺國土綠蔭政策 環境部攜手專業打造氣候韌性城市",
-      "unit": "環境部氣候變遷署",
-      "summary": "環境部26日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環說明會」，由部長彭啓明主持，總統府資政吳晟出席。會中獲全國景觀及園藝相關公協會、學會、聯合會及10所大專院校景觀相關學系共同連署支持國家都市林政策，現場共121名產學代表與會，就都市綠蔭建置、樹木健康管理、專業技術及木質資源循環等議題深度交流，期整合產業實務經驗，全面提升都市林經營品質。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "資源循環",
-        "廢棄物與環保犯罪",
-        "國際環境合作"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14596",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/1s04egin.esv.jpg"
     }
   ]
 }
