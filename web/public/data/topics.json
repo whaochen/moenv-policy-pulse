@@ -749,8 +749,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 442,
-    "last_30_days_count": 10,
+    "total_count": 443,
+    "last_30_days_count": 11,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 1,
@@ -778,9 +778,26 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 32
+      "2026": 33
     },
     "latest_news": [
+      {
+        "news_id": "20261203180943",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "企業供袋從單次募集走向長期合作　「袋袋箱傳」串起二手袋穩定供需",
+        "unit": "環境部資源循環署",
+        "summary": "二手袋循環不再只是一次性的捐贈！環境部資源循環署推動「袋袋箱傳-二手袋循環平台」，越來越多企業從單次募集提袋，轉為定期、持續供袋，並與環保局、社福團體、市場及商圈等在地夥伴建立穩定的供需合作關係。無論是透過平台媒合，或由企業與需求端自主串聯，閒置提袋都能分批投入日常消費與公益服務場域，逐步形成長期、穩定的二手袋循環網絡。循環署感謝所有長期投入的企業與在地夥伴，共同讓好袋循環不中斷。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14636",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/cvvru4qy.pno.png"
+      },
       {
         "news_id": "20261203170529",
         "date": "2026-12-03",
@@ -955,24 +972,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14486",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14481",
-        "date": "2026-11-11",
-        "roc_date": "115-11-11",
-        "title": "臺灣減碳成績接軌COP31倡議 環境部提四大減碳成效 落實經濟成長與碳排絕對脫鉤",
-        "unit": "環境部氣候變遷署",
-        "summary": "「聯合國氣候變化綱要公約第31次締約方大會」(UNFCCC COP31)持續於土耳其召開。臺灣全面呼應COP31倡議，以具體數據向國際展現實質減碳成績單：我國國家淨排放量自2021年起已連續4年呈現下降趨勢（年平均減幅逾2%）；推估2025年淨排放量較基準年（2005年）減少達8.7%，確立總體溫室氣體穩定下降軌跡，展現臺灣以具體行動深化全球氣候治理的堅定承諾。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14481",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -1464,8 +1463,8 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1598,
-    "last_30_days_count": 24,
+    "total_count": 1599,
+    "last_30_days_count": 25,
     "prev_30_days_count": 18,
     "yearly_counts": {
       "2001": 13,
@@ -1493,9 +1492,26 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 193
+      "2026": 194
     },
     "latest_news": [
+      {
+        "news_id": "20261203180943",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "企業供袋從單次募集走向長期合作　「袋袋箱傳」串起二手袋穩定供需",
+        "unit": "環境部資源循環署",
+        "summary": "二手袋循環不再只是一次性的捐贈！環境部資源循環署推動「袋袋箱傳-二手袋循環平台」，越來越多企業從單次募集提袋，轉為定期、持續供袋，並與環保局、社福團體、市場及商圈等在地夥伴建立穩定的供需合作關係。無論是透過平台媒合，或由企業與需求端自主串聯，閒置提袋都能分批投入日常消費與公益服務場域，逐步形成長期、穩定的二手袋循環網絡。循環署感謝所有長期投入的企業與在地夥伴，共同讓好袋循環不中斷。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14636",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/cvvru4qy.pno.png"
+      },
       {
         "news_id": "20261130091349",
         "date": "2026-11-30",
@@ -1661,27 +1677,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
-      },
-      {
-        "news_id": "20261123173045",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "減少一次性包裝 多增一分環境友善 環境部綠色包裝論壇助產業接軌歐盟新制",
-        "unit": "環境部環境保護司",
-        "summary": "因應2026年歐盟《包裝及包裝廢棄物法規》（PPWR）已於今(115)年8月12日開始適用，為使產業界接軌國際，讓商品自源頭即符合相關規範供民眾選購，環境部於今(23)日舉辦「歐盟PPWR新制與臺灣綠色包裝」實務論壇，邀集產官學界交流，聚焦國內資源循環政策與國際法規趨勢，並由業者分享PPWR規範下的包裝設計與實務經驗，協助企業接軌國際綠色標準，同時展示裸包裝、循環包裝及無包裝銷售模式等「淨零綠生活」落地應用。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "減塑與一次用產品",
-          "廢棄物與環保犯罪",
-          "綠色消費與標章",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14563",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5uqugewy.unq.jpg"
       }
     ]
   },
@@ -1699,8 +1694,8 @@
       "袋袋箱傳",
       "包裝減量"
     ],
-    "total_count": 292,
-    "last_30_days_count": 7,
+    "total_count": 293,
+    "last_30_days_count": 8,
     "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
@@ -1728,9 +1723,26 @@
       "2023": 21,
       "2024": 20,
       "2025": 14,
-      "2026": 63
+      "2026": 64
     },
     "latest_news": [
+      {
+        "news_id": "20261203180943",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "企業供袋從單次募集走向長期合作　「袋袋箱傳」串起二手袋穩定供需",
+        "unit": "環境部資源循環署",
+        "summary": "二手袋循環不再只是一次性的捐贈！環境部資源循環署推動「袋袋箱傳-二手袋循環平台」，越來越多企業從單次募集提袋，轉為定期、持續供袋，並與環保局、社福團體、市場及商圈等在地夥伴建立穩定的供需合作關係。無論是透過平台媒合，或由企業與需求端自主串聯，閒置提袋都能分批投入日常消費與公益服務場域，逐步形成長期、穩定的二手袋循環網絡。循環署感謝所有長期投入的企業與在地夥伴，共同讓好袋循環不中斷。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14636",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/cvvru4qy.pno.png"
+      },
       {
         "news_id": "20261130091349",
         "date": "2026-11-30",
@@ -1889,22 +1901,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14389",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14353",
-        "date": "2026-10-22",
-        "roc_date": "115-10-22",
-        "title": "「袋袋箱傳」走進多元市集　小樹市集、大學校園各展循環成果",
-        "unit": "環境部資源循環署",
-        "summary": "",
-        "policy_keywords": [
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14353",
         "source_url_status": "",
         "attach_url": ""
       }

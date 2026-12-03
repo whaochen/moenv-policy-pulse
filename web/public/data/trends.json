@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:57:11+08:00",
+  "updated_at": "2026-12-04T05:33:14+08:00",
   "yearly_totals": [
     {
       "year": "2001",
@@ -103,7 +103,7 @@
     },
     {
       "year": "2026",
-      "count": 634
+      "count": 635
     }
   ],
   "topic_yearly_matrix": {
@@ -265,7 +265,7 @@
           32,
           36,
           28,
-          32
+          33
         ]
       },
       {
@@ -364,7 +364,7 @@
           92,
           110,
           128,
-          193
+          194
         ]
       },
       {
@@ -397,7 +397,7 @@
           21,
           20,
           14,
-          63
+          64
         ]
       },
       {
@@ -803,10 +803,10 @@
     "window_end": "2026-12-03",
     "prev_start": "2026-10-05",
     "prev_end": "2026-11-03",
-    "current_total": 67,
+    "current_total": 68,
     "previous_total": 55,
-    "delta": 12,
-    "pct_change": 21.8,
+    "delta": 13,
+    "pct_change": 23.6,
     "topics": [
       {
         "slug": "climate_adaptation",
@@ -827,6 +827,15 @@
         "pct_change": 92.9
       },
       {
+        "slug": "resource_circulation",
+        "title": "資源循環",
+        "group": "資源循環與廢棄物",
+        "current": 25,
+        "previous": 18,
+        "delta": 7,
+        "pct_change": 38.9
+      },
+      {
         "slug": "international_cooperation",
         "title": "國際環境合作",
         "group": "治理與制度",
@@ -834,15 +843,6 @@
         "previous": 4,
         "delta": 20,
         "pct_change": 500.0
-      },
-      {
-        "slug": "resource_circulation",
-        "title": "資源循環",
-        "group": "資源循環與廢棄物",
-        "current": 24,
-        "previous": 18,
-        "delta": 6,
-        "pct_change": 33.3
       },
       {
         "slug": "environmental_education",
@@ -857,9 +857,9 @@
         "slug": "ghg_inventory",
         "title": "溫室氣體盤查登錄",
         "group": "氣候與碳定價",
-        "current": 10,
+        "current": 11,
         "previous": 0,
-        "delta": 10,
+        "delta": 11,
         "pct_change": 100.0
       },
       {
@@ -908,6 +908,15 @@
         "pct_change": 125.0
       },
       {
+        "slug": "plastic_reduction",
+        "title": "減塑與一次用產品",
+        "group": "資源循環與廢棄物",
+        "current": 8,
+        "previous": 6,
+        "delta": 2,
+        "pct_change": 33.3
+      },
+      {
         "slug": "waste_crime",
         "title": "廢棄物與環保犯罪",
         "group": "資源循環與廢棄物",
@@ -915,15 +924,6 @@
         "previous": 8,
         "delta": 0,
         "pct_change": 0.0
-      },
-      {
-        "slug": "plastic_reduction",
-        "title": "減塑與一次用產品",
-        "group": "資源循環與廢棄物",
-        "current": 7,
-        "previous": 6,
-        "delta": 1,
-        "pct_change": 16.7
       },
       {
         "slug": "esg_finance",
@@ -1028,7 +1028,7 @@
       {
         "week_start": "2026-11-27",
         "week_end": "2026-12-03",
-        "count": 13
+        "count": 14
       }
     ]
   },
@@ -1036,7 +1036,7 @@
     "recent_1y": [
       {
         "unit": "環境部資源循環署",
-        "count": 141
+        "count": 142
       },
       {
         "unit": "環境部氣候變遷署",
@@ -1138,7 +1138,7 @@
       },
       {
         "unit": "環境部資源循環署",
-        "count": 336
+        "count": 337
       },
       {
         "unit": "環境部氣候變遷署",

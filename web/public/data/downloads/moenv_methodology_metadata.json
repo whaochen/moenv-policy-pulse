@@ -1,14 +1,14 @@
 {
   "project": "環策晧脈（Taiwan Environment Observatory）",
   "license": "資料來源：中華民國環境部（環境部新聞專區及環境資料開放平臺 MNEWS_P_01），依政府資料開放授權條款（OGDL 1.0）引用；原創分類口徑、分析與視覺化歸屬環策晧脈。",
-  "updated_at": "2026-12-03T23:57:11+08:00",
+  "updated_at": "2026-12-04T05:33:14+08:00",
   "coverage": {
     "date_start": "2001-01-01",
     "date_end": "2026-12-03",
-    "total_news": 11526
+    "total_news": 11527
   },
-  "dataset_version": "d35962e3a1e6fee7",
-  "dataset_sha256": "d35962e3a1e6fee79d3d9ea14e04db66ec305c6b400a6384bfa9b5ce05c4dcca",
+  "dataset_version": "10fc862a16ad8492",
+  "dataset_sha256": "10fc862a16ad8492eceaf0090af9e2ecd7d9fe1df560adcbecaf4aacabac8b32",
   "deduplication": "以 news_id 為主鍵，並搭配正規化日期＋去標點去空白標題指紋（NFKC compact identity key）雙重去重，避免跨來源（官網與開放資料）重複收錄。",
   "multi_label_rule": "採「一文多標籤」口徑：單篇新聞若同時命中多項議題之同義詞表，將於對應議題各自計數 1 次，因此各議題加總高於全站新聞總篇數屬正常現象。",
   "relation_engine": {
@@ -17,7 +17,7 @@
     "layer_2": "選配 Gemini Embedding API（gemini-embedding-001）增量快取語意向量計算 S_embed；若未設 API Key 或遭遇限流，自動降級為 100% TF-IDF 權重。",
     "blend_formula": "w_ij = alpha * S_tfidf(i, j) + (1 - alpha) * S_embed(i, j) + topic_bonus (0.05)",
     "active_meta": {
-      "generated_at": "2026-12-03T23:57:35+08:00",
+      "generated_at": "2026-12-04T05:33:40+08:00",
       "algorithm": "Route 3 Hybrid (TF-IDF + jieba domain dict + optional Gemini Neural Embeddings)",
       "mode": "tfidf_only",
       "alpha": 1.0,
@@ -25,10 +25,10 @@
       "min_score": 0.16,
       "topic_bonus": 0.05,
       "domain_dict_terms": 174,
-      "vocab_size": 26625,
-      "total_items": 11526,
-      "total_edges": 56322,
-      "elapsed_seconds": 17.06,
+      "vocab_size": 26627,
+      "total_items": 11527,
+      "total_edges": 56327,
+      "elapsed_seconds": 18.33,
       "embedding_meta": {
         "mode": "tfidf_only",
         "model": "gemini-embedding-001",
@@ -94,7 +94,7 @@
         "範疇三",
         "GHG"
       ],
-      "total_count": 442
+      "total_count": 443
     },
     {
       "slug": "net_zero_transition",
@@ -140,7 +140,7 @@
         "循環標誌",
         "廢棄物再利用"
       ],
-      "total_count": 1598
+      "total_count": 1599
     },
     {
       "slug": "plastic_reduction",
@@ -156,7 +156,7 @@
         "袋袋箱傳",
         "包裝減量"
       ],
-      "total_count": 292
+      "total_count": 293
     },
     {
       "slug": "waste_crime",

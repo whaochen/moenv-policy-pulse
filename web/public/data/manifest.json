@@ -1,12 +1,12 @@
 {
-  "total_news": 11526,
-  "total_relation_edges": 56322,
+  "total_news": 11527,
+  "total_relation_edges": 56327,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
   "date_end": "2026-12-03",
-  "updated_at": "2026-12-03T23:57:11+08:00",
-  "dataset_version": "d35962e3a1e6fee7",
-  "dataset_sha256": "d35962e3a1e6fee79d3d9ea14e04db66ec305c6b400a6384bfa9b5ce05c4dcca",
+  "updated_at": "2026-12-04T05:33:14+08:00",
+  "dataset_version": "10fc862a16ad8492",
+  "dataset_sha256": "10fc862a16ad8492eceaf0090af9e2ecd7d9fe1df560adcbecaf4aacabac8b32",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,28 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 67,
+  "last_30_days_count": 68,
   "prev_30_days_count": 55,
-  "last_30_days_delta": 12,
-  "last_30_days_pct": 21.8,
+  "last_30_days_delta": 13,
+  "last_30_days_pct": 23.6,
   "latest_news": [
+    {
+      "news_id": "20261203180943",
+      "date": "2026-12-03",
+      "roc_date": "115-12-03",
+      "title": "企業供袋從單次募集走向長期合作　「袋袋箱傳」串起二手袋穩定供需",
+      "unit": "環境部資源循環署",
+      "summary": "二手袋循環不再只是一次性的捐贈！環境部資源循環署推動「袋袋箱傳-二手袋循環平台」，越來越多企業從單次募集提袋，轉為定期、持續供袋，並與環保局、社福團體、市場及商圈等在地夥伴建立穩定的供需合作關係。無論是透過平台媒合，或由企業與需求端自主串聯，閒置提袋都能分批投入日常消費與公益服務場域，逐步形成長期、穩定的二手袋循環網絡。循環署感謝所有長期投入的企業與在地夥伴，共同讓好袋循環不中斷。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "資源循環",
+        "減塑與一次用產品"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14636",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/cvvru4qy.pno.png"
+    },
     {
       "news_id": "20261203170529",
       "date": "2026-12-03",
@@ -192,21 +209,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
-    },
-    {
-      "news_id": "20261127194207",
-      "date": "2026-11-27",
-      "roc_date": "115-11-27",
-      "title": "40℃高溫即時調適行動四部曲完成　環境部攜中央地方檢討成果",
-      "unit": "環境部氣候變遷署",
-      "summary": "為強化我國因應極端高溫的調適與應變能力，環境部今（27）日辦理「115年40℃高溫即時調適行動檢討會」，由環境部次長謝燕儒主持，新北市副市長劉和然、新北市政府消防局局長陳崇岳、環保局副局長朱益君出席，邀集參與演練的中央部會、新北市政府各局處、事業單位及亞東紀念醫院約100人與會，會中彙整今年研討會、兵棋推演及實兵演練成果，檢視跨機關協作缺口，作為建立高溫應變常態化機制的依據。",
-      "policy_keywords": [
-        "氣候變遷與調適"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14602",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yneag0kq.5gs.jpg"
     }
   ]
 }

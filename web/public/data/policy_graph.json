@@ -37,18 +37,18 @@
       "name": "氣候與碳定價",
       "kind": "group",
       "category": "氣候與碳定價",
-      "value": 2406,
-      "last30": 91,
-      "delta30": 60
+      "value": 2407,
+      "last30": 92,
+      "delta30": 61
     },
     {
       "id": "group:circular",
       "name": "資源循環與廢棄物",
       "kind": "group",
       "category": "資源循環與廢棄物",
-      "value": 4717,
-      "last30": 49,
-      "delta30": 11
+      "value": 4719,
+      "last30": 51,
+      "delta30": 13
     },
     {
       "id": "group:pollution",
@@ -123,9 +123,9 @@
       "kind": "topic",
       "category": "氣候與碳定價",
       "description": "溫室氣體盤查、登錄、排放清冊與範疇三係數。",
-      "value": 442,
-      "last30": 10,
-      "delta30": 10,
+      "value": 443,
+      "last30": 11,
+      "delta30": 11,
       "pct30": 100.0,
       "url": "/topics/ghg_inventory"
     },
@@ -162,10 +162,10 @@
       "kind": "topic",
       "category": "資源循環與廢棄物",
       "description": "資源循環、資源回收、再利用與循環經濟政策。",
-      "value": 1598,
-      "last30": 24,
-      "delta30": 6,
-      "pct30": 33.3,
+      "value": 1599,
+      "last30": 25,
+      "delta30": 7,
+      "pct30": 38.9,
       "url": "/topics/resource_circulation"
     },
     {
@@ -175,10 +175,10 @@
       "kind": "topic",
       "category": "資源循環與廢棄物",
       "description": "減塑、一次用產品、塑膠袋、免洗餐具與循環容器。",
-      "value": 292,
-      "last30": 7,
-      "delta30": 1,
-      "pct30": 16.7,
+      "value": 293,
+      "last30": 8,
+      "delta30": 2,
+      "pct30": 33.3,
       "url": "/topics/plastic_reduction"
     },
     {
@@ -372,9 +372,9 @@
       "name": "資源循環雙法",
       "kind": "cluster",
       "category": "資源循環與廢棄物",
-      "value": 400,
-      "last30": 14,
-      "delta30": 14,
+      "value": 401,
+      "last30": 15,
+      "delta30": 15,
       "url": "/news?q=循環雙法"
     },
     {
@@ -392,9 +392,9 @@
       "name": "一次用減塑／袋袋箱傳",
       "kind": "cluster",
       "category": "資源循環與廢棄物",
-      "value": 106,
-      "last30": 4,
-      "delta30": 4,
+      "value": 107,
+      "last30": 5,
+      "delta30": 5,
       "url": "/news?q=袋袋箱傳"
     },
     {
@@ -590,14 +590,14 @@
     {
       "source": "topic:resource_circulation",
       "target": "topic:waste_crime",
-      "weight": 2085.7,
+      "weight": 2085.9,
       "cooccurrence": 885,
       "kind": "semantic"
     },
     {
       "source": "topic:enforcement",
       "target": "topic:waste_crime",
-      "weight": 1586.3,
+      "weight": 1586.4,
       "cooccurrence": 711,
       "kind": "semantic"
     },
@@ -625,7 +625,7 @@
     {
       "source": "topic:waste_crime",
       "target": "topic:water_quality",
-      "weight": 606.7,
+      "weight": 606.8,
       "cooccurrence": 234,
       "kind": "semantic"
     },
@@ -702,8 +702,8 @@
     {
       "source": "topic:plastic_reduction",
       "target": "topic:resource_circulation",
-      "weight": 302.8,
-      "cooccurrence": 140,
+      "weight": 305.4,
+      "cooccurrence": 141,
       "kind": "semantic"
     },
     {
@@ -723,7 +723,7 @@
     {
       "source": "topic:air_quality",
       "target": "topic:waste_crime",
-      "weight": 270.9,
+      "weight": 271.1,
       "cooccurrence": 113,
       "kind": "semantic"
     },
