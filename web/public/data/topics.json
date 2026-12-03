@@ -749,8 +749,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 441,
-    "last_30_days_count": 9,
+    "total_count": 442,
+    "last_30_days_count": 10,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 1,
@@ -778,9 +778,28 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 31
+      "2026": 32
     },
     "latest_news": [
+      {
+        "news_id": "20261203170529",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "家戶年均丟棄逾1萬元的剩食 環境部攜手業者共推「剛剛好」惜食解方",
+        "unit": "環境部環境保護司",
+        "summary": "環境部與社團法人台灣重新思考環境教育協會（下稱 RE-THINK）今(3)日共同公布《2026台灣家庭剩食行為研究》，顯示家戶年均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。同日，環境部舉辦「惜食這條路，卡在哪？餐飲與通路實務小聚」，邀集全家便利商店、foodpanda等零售通路、外送平台與餐飲業者，針對調查揭露的痛點，盤點惜食的可行解方。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
+      },
       {
         "news_id": "20261201180750",
         "date": "2026-12-01",
@@ -956,25 +975,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14481",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14180",
-        "date": "2026-09-23",
-        "roc_date": "115-09-23",
-        "title": "環境部攜手金管會推動「永續協作五大面向」 務實協助企業永續轉型",
-        "unit": "環境部氣候變遷署",
-        "summary": "為順應歐盟永續綜合套案（EU Omnibus I）簡化趨勢並減輕企業申報負擔，環境部與金管會展開跨部會協商，在「國家永續目標不變」的前提下推動「永續協作五大面向」。透過調和盤查規範、建置本土碳排放係數及訂定反漂綠指引等具體作為，政府將協助企業降低重工成本，並引導資源投入真實減碳行動，鞏固臺灣資本市場的永續競爭力。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14180",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -991,8 +991,8 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 953,
-    "last_30_days_count": 26,
+    "total_count": 954,
+    "last_30_days_count": 27,
     "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 0,
@@ -1020,9 +1020,28 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 175
+      "2026": 176
     },
     "latest_news": [
+      {
+        "news_id": "20261203170529",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "家戶年均丟棄逾1萬元的剩食 環境部攜手業者共推「剛剛好」惜食解方",
+        "unit": "環境部環境保護司",
+        "summary": "環境部與社團法人台灣重新思考環境教育協會（下稱 RE-THINK）今(3)日共同公布《2026台灣家庭剩食行為研究》，顯示家戶年均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。同日，環境部舉辦「惜食這條路，卡在哪？餐飲與通路實務小聚」，邀集全家便利商店、foodpanda等零售通路、外送平台與餐飲業者，針對調查揭露的痛點，盤點惜食的可行解方。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
+      },
       {
         "news_id": "20261201144824",
         "date": "2026-12-01",
@@ -1201,24 +1220,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261121180111",
-        "date": "2026-11-21",
-        "roc_date": "115-11-21",
-        "title": "環境部舉辦「企業ESG人才培育」階段實習成果分享會 攜手青年企業共創永續新亮點",
-        "unit": "環境部環境保護司",
-        "summary": "為回應全球淨零轉型與ESG發展趨勢，環境部積極推動「企業ESG人才培育計畫」，並於今（21）日舉辦「青年企業實習：階段實習成果分享會」。本次活動以「企業 × 青年 × 永續行動」為核心理念，邀請參與企業代表與青年齊聚一堂，展示青年提早進入企業實習的豐碩成果。",
-        "policy_keywords": [
-          "淨零轉型",
-          "環境教育與綠領人才",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14540",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/li452ghb.zcv.jpg"
       }
     ]
   },
@@ -1237,7 +1238,7 @@
       "國土綠蔭"
     ],
     "total_count": 759,
-    "last_30_days_count": 35,
+    "last_30_days_count": 34,
     "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
@@ -1465,7 +1466,7 @@
     ],
     "total_count": 1598,
     "last_30_days_count": 24,
-    "prev_30_days_count": 19,
+    "prev_30_days_count": 18,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1925,7 +1926,7 @@
     ],
     "total_count": 2416,
     "last_30_days_count": 8,
-    "prev_30_days_count": 9,
+    "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -2401,7 +2402,7 @@
     ],
     "total_count": 2411,
     "last_30_days_count": 9,
-    "prev_30_days_count": 5,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 30,
       "2002": 53,
@@ -3241,8 +3242,8 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1058,
-    "last_30_days_count": 14,
+    "total_count": 1059,
+    "last_30_days_count": 15,
     "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
@@ -3270,9 +3271,28 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 101
+      "2026": 102
     },
     "latest_news": [
+      {
+        "news_id": "20261203170529",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "家戶年均丟棄逾1萬元的剩食 環境部攜手業者共推「剛剛好」惜食解方",
+        "unit": "環境部環境保護司",
+        "summary": "環境部與社團法人台灣重新思考環境教育協會（下稱 RE-THINK）今(3)日共同公布《2026台灣家庭剩食行為研究》，顯示家戶年均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。同日，環境部舉辦「惜食這條路，卡在哪？餐飲與通路實務小聚」，邀集全家便利商店、foodpanda等零售通路、外送平台與餐飲業者，針對調查揭露的痛點，盤點惜食的可行解方。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
+      },
       {
         "news_id": "20261127152640",
         "date": "2026-11-27",
@@ -3437,23 +3457,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14503",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14501",
-        "date": "2026-11-14",
-        "roc_date": "115-11-14",
-        "title": "「旗山糖廠環教中心」成為首座通過碳足跡查證環教場所 科技大廠低碳培訓首選 助企業防漂綠",
-        "unit": "環境部國家環境研究院",
-        "summary": "「旗山糖廠社區環境教育中心」（下稱旗山糖廠環教中心）今(14)日在國家環境研究院（下稱國環院）院長張順欽的見證下，正式獲頒第三方機構所核發的「碳足跡查證聲明書」，成為全臺首座取得第三方碳足跡查證的環境教育設施場所，為臺灣環境教育樹立全新里程碑。此項查證不僅提升「旗山糖廠環教中心」在低碳旅遊的競爭力，更有助於吸引重視ESG評比及綠色供應鏈的出口導向科技大廠辦理企業培訓、家庭日與志工服務。",
-        "policy_keywords": [
-          "淨零轉型",
-          "環境教育與綠領人才",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14501",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -3694,9 +3697,9 @@
       "日本",
       "國際研討會"
     ],
-    "total_count": 505,
+    "total_count": 506,
     "last_30_days_count": 24,
-    "prev_30_days_count": 3,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -3723,9 +3726,28 @@
       "2023": 15,
       "2024": 25,
       "2025": 37,
-      "2026": 55
+      "2026": 56
     },
     "latest_news": [
+      {
+        "news_id": "20261203170529",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "家戶年均丟棄逾1萬元的剩食 環境部攜手業者共推「剛剛好」惜食解方",
+        "unit": "環境部環境保護司",
+        "summary": "環境部與社團法人台灣重新思考環境教育協會（下稱 RE-THINK）今(3)日共同公布《2026台灣家庭剩食行為研究》，顯示家戶年均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。同日，環境部舉辦「惜食這條路，卡在哪？餐飲與通路實務小聚」，邀集全家便利商店、foodpanda等零售通路、外送平台與餐飲業者，針對調查揭露的痛點，盤點惜食的可行解方。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
+      },
       {
         "news_id": "20261127152640",
         "date": "2026-11-27",
@@ -3909,25 +3931,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14537",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261120192802",
-        "date": "2026-11-20",
-        "roc_date": "115-11-20",
-        "title": "掌握《巴黎協定》第六條國際新局！環境部舉辦 COP31 國際論壇，完善國外碳權認可機制促進實質氣候合作",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候公約第 31 次締約方大會（COP31）於土耳其安塔利亞進入最後協商階段。環境部今（20）日舉辦「從氣候科學到全球碳市場發展：巴黎協定 Article 6」論壇，聚焦國際碳市場談判動態與法規進展，並說明我國國外碳權認可準則，引導產業落實實質減碳與接軌國際規範。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14536",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/lpgfftbv.joq.jpg"
       }
     ]
   },
@@ -4392,8 +4395,8 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 410,
-    "last_30_days_count": 9,
+    "total_count": 411,
+    "last_30_days_count": 10,
     "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
@@ -4421,9 +4424,28 @@
       "2023": 13,
       "2024": 21,
       "2025": 43,
-      "2026": 35
+      "2026": 36
     },
     "latest_news": [
+      {
+        "news_id": "20261203170529",
+        "date": "2026-12-03",
+        "roc_date": "115-12-03",
+        "title": "家戶年均丟棄逾1萬元的剩食 環境部攜手業者共推「剛剛好」惜食解方",
+        "unit": "環境部環境保護司",
+        "summary": "環境部與社團法人台灣重新思考環境教育協會（下稱 RE-THINK）今(3)日共同公布《2026台灣家庭剩食行為研究》，顯示家戶年均丟棄約53公斤食物，相當於一年浪費106個便當、損失超過萬元。同日，環境部舉辦「惜食這條路，卡在哪？餐飲與通路實務小聚」，邀集全家便利商店、foodpanda等零售通路、外送平台與餐飲業者，針對調查揭露的痛點，盤點惜食的可行解方。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
+      },
       {
         "news_id": "20261127160741",
         "date": "2026-11-27",
@@ -4602,24 +4624,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14446",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14378",
-        "date": "2026-10-28",
-        "roc_date": "115-10-28",
-        "title": "首屆學員變助教 接棒培力社區新血第二屆綠能屋頂種子培訓 臺北、高雄場開放報名",
-        "unit": "環境部氣候變遷署",
-        "summary": "為深化以社區為本的能源轉型，環境部今（28）日宣布，攜手台灣綠能公益發展協會開辦第二屆「低碳永續家園綠能屋頂種子培訓」，於臺北及高雄各開辦一期課程，即日起開放報名，預計培育50位以上社區綠領人才，持續擴大低碳永續家園的推動能量。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "環境教育與綠領人才",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14378",
         "source_url_status": "",
         "attach_url": ""
       }
