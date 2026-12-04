@@ -37,9 +37,9 @@
       "name": "氣候與碳定價",
       "kind": "group",
       "category": "氣候與碳定價",
-      "value": 2413,
-      "last30": 98,
-      "delta30": 70
+      "value": 2414,
+      "last30": 99,
+      "delta30": 71
     },
     {
       "id": "group:circular",
@@ -55,27 +55,27 @@
       "name": "污染防制",
       "kind": "group",
       "category": "污染防制",
-      "value": 5104,
-      "last30": 28,
-      "delta30": 22
+      "value": 5105,
+      "last30": 29,
+      "delta30": 23
     },
     {
       "id": "group:governance",
       "name": "治理與制度",
       "kind": "group",
       "category": "治理與制度",
-      "value": 2829,
-      "last30": 35,
-      "delta30": 28
+      "value": 2831,
+      "last30": 37,
+      "delta30": 30
     },
     {
       "id": "group:society",
       "name": "社會溝通與人才",
       "kind": "group",
       "category": "社會溝通與人才",
-      "value": 1436,
-      "last30": 22,
-      "delta30": 3
+      "value": 1437,
+      "last30": 23,
+      "delta30": 4
     },
     {
       "id": "topic:carbon_fee",
@@ -149,10 +149,10 @@
       "kind": "topic",
       "category": "氣候與碳定價",
       "description": "氣候變遷、高溫、熱浪、韌性城市與調適政策。",
-      "value": 760,
-      "last30": 35,
-      "delta30": 23,
-      "pct30": 191.7,
+      "value": 761,
+      "last30": 36,
+      "delta30": 24,
+      "pct30": 200.0,
       "url": "/topics/climate_adaptation"
     },
     {
@@ -214,10 +214,10 @@
       "kind": "topic",
       "category": "污染防制",
       "description": "水污染防治、河川污染、飲用水、放流水與水質監測。",
-      "value": 2411,
-      "last30": 9,
-      "delta30": 6,
-      "pct30": 200.0,
+      "value": 2412,
+      "last30": 10,
+      "delta30": 7,
+      "pct30": 233.3,
       "url": "/topics/water_quality"
     },
     {
@@ -240,10 +240,10 @@
       "kind": "topic",
       "category": "治理與制度",
       "description": "環境影響評估、開發行為、環評審查與環評監督。",
-      "value": 411,
-      "last30": 0,
-      "delta30": 0,
-      "pct30": 0.0,
+      "value": 412,
+      "last30": 1,
+      "delta30": 1,
+      "pct30": 100.0,
       "url": "/topics/eia"
     },
     {
@@ -266,10 +266,10 @@
       "kind": "topic",
       "category": "社會溝通與人才",
       "description": "環境教育、環教場所、綠領人才、證照與人才培育。",
-      "value": 1060,
-      "last30": 16,
-      "delta30": 2,
-      "pct30": 14.3,
+      "value": 1061,
+      "last30": 17,
+      "delta30": 3,
+      "pct30": 21.4,
       "url": "/topics/environmental_education"
     },
     {
@@ -292,10 +292,10 @@
       "kind": "topic",
       "category": "治理與制度",
       "description": "國際合作、COP、UNFCCC、巴黎協定、歐盟與跨國交流。",
-      "value": 507,
-      "last30": 25,
-      "delta30": 23,
-      "pct30": 1150.0,
+      "value": 508,
+      "last30": 26,
+      "delta30": 24,
+      "pct30": 1200.0,
       "url": "/topics/international_cooperation"
     },
     {
@@ -590,7 +590,7 @@
     {
       "source": "topic:resource_circulation",
       "target": "topic:waste_crime",
-      "weight": 2087.2,
+      "weight": 2086.9,
       "cooccurrence": 886,
       "kind": "semantic"
     },
@@ -611,14 +611,14 @@
     {
       "source": "topic:enforcement",
       "target": "topic:water_quality",
-      "weight": 918.1,
+      "weight": 918.0,
       "cooccurrence": 385,
       "kind": "semantic"
     },
     {
       "source": "topic:climate_adaptation",
       "target": "topic:net_zero_transition",
-      "weight": 669.4,
+      "weight": 669.6,
       "cooccurrence": 322,
       "kind": "semantic"
     },
@@ -653,7 +653,7 @@
     {
       "source": "topic:environmental_education",
       "target": "topic:net_zero_transition",
-      "weight": 450.1,
+      "weight": 450.2,
       "cooccurrence": 209,
       "kind": "semantic"
     },
@@ -667,8 +667,8 @@
     {
       "source": "topic:climate_adaptation",
       "target": "topic:international_cooperation",
-      "weight": 341.3,
-      "cooccurrence": 155,
+      "weight": 342.6,
+      "cooccurrence": 156,
       "kind": "semantic"
     },
     {
@@ -723,7 +723,7 @@
     {
       "source": "topic:air_quality",
       "target": "topic:waste_crime",
-      "weight": 271.3,
+      "weight": 271.1,
       "cooccurrence": 113,
       "kind": "semantic"
     },
@@ -737,14 +737,14 @@
     {
       "source": "topic:international_cooperation",
       "target": "topic:net_zero_transition",
-      "weight": 221.7,
+      "weight": 221.8,
       "cooccurrence": 108,
       "kind": "semantic"
     },
     {
       "source": "topic:resource_circulation",
       "target": "topic:water_quality",
-      "weight": 216.3,
+      "weight": 216.4,
       "cooccurrence": 94,
       "kind": "semantic"
     },
@@ -765,7 +765,7 @@
     {
       "source": "topic:climate_adaptation",
       "target": "topic:resource_circulation",
-      "weight": 185.1,
+      "weight": 185.2,
       "cooccurrence": 85,
       "kind": "semantic"
     },
@@ -835,8 +835,8 @@
     {
       "source": "topic:climate_adaptation",
       "target": "topic:environmental_education",
-      "weight": 125.1,
-      "cooccurrence": 59,
+      "weight": 126.2,
+      "cooccurrence": 60,
       "kind": "semantic"
     },
     {
@@ -863,7 +863,7 @@
     {
       "source": "topic:environmental_education",
       "target": "topic:resource_circulation",
-      "weight": 118.4,
+      "weight": 118.5,
       "cooccurrence": 52,
       "kind": "semantic"
     },

@@ -1,12 +1,12 @@
 {
-  "total_news": 11528,
-  "total_relation_edges": 56332,
+  "total_news": 11529,
+  "total_relation_edges": 56339,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
   "date_end": "2026-12-04",
-  "updated_at": "2026-12-04T19:03:20+08:00",
-  "dataset_version": "740619727e316237",
-  "dataset_sha256": "740619727e316237263c9492f2650a30542c7189541037b774cfac134e41b679",
+  "updated_at": "2026-12-05T05:31:49+08:00",
+  "dataset_version": "5845a8123fbf3419",
+  "dataset_sha256": "5845a8123fbf3419f8ff5b18d6f3a3375969b64e00844c50a3f19aab3282bcd2",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,30 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 69,
+  "last_30_days_count": 70,
   "prev_30_days_count": 51,
-  "last_30_days_delta": 18,
-  "last_30_days_pct": 35.3,
+  "last_30_days_delta": 19,
+  "last_30_days_pct": 37.3,
   "latest_news": [
+    {
+      "news_id": "20261204181428",
+      "date": "2026-12-04",
+      "roc_date": "115-12-04",
+      "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
+      "unit": "環境部國家環境研究院",
+      "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
+      "policy_keywords": [
+        "氣候變遷與調適",
+        "水質保護",
+        "環評制度",
+        "環境教育與綠領人才",
+        "國際環境合作"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
+    },
     {
       "news_id": "20261204153905",
       "date": "2026-12-04",
@@ -197,22 +216,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14605",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/euwrvix1.ly0.JPG"
-    },
-    {
-      "news_id": "20261130110433",
-      "date": "2026-11-30",
-      "roc_date": "115-11-30",
-      "title": "2026世界土壤日 讓「土地鬆口氣 環境、糧食更給力！」",
-      "unit": "環境部環境管理署",
-      "summary": "為提升民眾對土壤保護的認識，環境部環境管理署配合115年12月5日世界土壤日(World Soil Day, WSD)，於12月1日至5日在「土淨水清」臉書粉絲專頁辦理系列活動，今年首度推出「走到戶外為土壤比讚」拍照任務，搭配歷年辦理的「土壤知識有獎問答」，邀請民眾透過拍照親近土壤，並藉由答題增進知識，完成指定任務還有機會抽中環保綠點。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "水質保護"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14604",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zaa2iu4w.s3x.jpg"
     }
   ]
 }

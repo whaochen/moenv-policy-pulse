@@ -1263,8 +1263,8 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 760,
-    "last_30_days_count": 35,
+    "total_count": 761,
+    "last_30_days_count": 36,
     "prev_30_days_count": 12,
     "yearly_counts": {
       "2001": 2,
@@ -1292,9 +1292,28 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 182
+      "2026": 183
     },
     "latest_news": [
+      {
+        "news_id": "20261204181428",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
+        "unit": "環境部國家環境研究院",
+        "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "水質保護",
+          "環評制度",
+          "環境教育與綠領人才",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -1461,24 +1480,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
-      },
-      {
-        "news_id": "20261127111107",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "全國景觀園藝產學界連署力挺國土綠蔭政策 環境部攜手專業打造氣候韌性城市",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部26日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環說明會」，由部長彭啓明主持，總統府資政吳晟出席。會中獲全國景觀及園藝相關公協會、學會、聯合會及10所大專院校景觀相關學系共同連署支持國家都市林政策，現場共121名產學代表與會，就都市綠蔭建置、樹木健康管理、專業技術及木質資源循環等議題深度交流，期整合產業實務經驗，全面提升都市林經營品質。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14596",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/1s04egin.esv.jpg"
       }
     ]
   },
@@ -2442,8 +2443,8 @@
       "地下水",
       "污水"
     ],
-    "total_count": 2411,
-    "last_30_days_count": 9,
+    "total_count": 2412,
+    "last_30_days_count": 10,
     "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 30,
@@ -2471,9 +2472,28 @@
       "2023": 41,
       "2024": 53,
       "2025": 70,
-      "2026": 64
+      "2026": 65
     },
     "latest_news": [
+      {
+        "news_id": "20261204181428",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
+        "unit": "環境部國家環境研究院",
+        "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "水質保護",
+          "環評制度",
+          "環境教育與綠領人才",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
+      },
       {
         "news_id": "20261201155435",
         "date": "2026-12-01",
@@ -2631,21 +2651,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14504",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14307",
-        "date": "2026-10-16",
-        "roc_date": "115-10-16",
-        "title": "環境部表揚南區優良水環境巡守隊 公私協力共築永續水環境",
-        "unit": "環境部水質保護司",
-        "summary": "環境部今(16)日舉辦「114年度南區優良水環境巡守隊暨水環境巡守領域楷模表揚交流活動」，公開表揚南區榮獲全國優良水環境巡守隊之隊伍，以及長期深耕地方守護之水環境領域楷模，並透過經驗交流及水環境場域參訪，將中央、地方與民間串聯，共同守護水環境的行動力量。",
-        "policy_keywords": [
-          "水質保護"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14307",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -2874,8 +2879,8 @@
       "開發行為",
       "環評監督"
     ],
-    "total_count": 411,
-    "last_30_days_count": 0,
+    "total_count": 412,
+    "last_30_days_count": 1,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 3,
@@ -2903,9 +2908,28 @@
       "2023": 14,
       "2024": 17,
       "2025": 22,
-      "2026": 7
+      "2026": 8
     },
     "latest_news": [
+      {
+        "news_id": "20261204181428",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
+        "unit": "環境部國家環境研究院",
+        "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "水質保護",
+          "環評制度",
+          "環境教育與綠領人才",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
+      },
       {
         "news_id": "1535",
         "date": "2026-06-08",
@@ -3040,21 +3064,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/1991",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "2024",
-        "date": "2025-12-02",
-        "roc_date": "114-12-02",
-        "title": "總統公布環評法第五條修正條文",
-        "unit": "環境部環境保護司",
-        "summary": "總統於114年11月28日以華總一義字第11400120581號令公布環境影響評估法第五條修正條文。",
-        "policy_keywords": [
-          "環評制度"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2024",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -3284,8 +3293,8 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1060,
-    "last_30_days_count": 16,
+    "total_count": 1061,
+    "last_30_days_count": 17,
     "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
@@ -3313,9 +3322,28 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 103
+      "2026": 104
     },
     "latest_news": [
+      {
+        "news_id": "20261204181428",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
+        "unit": "環境部國家環境研究院",
+        "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "水質保護",
+          "環評制度",
+          "環境教育與綠領人才",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -3492,23 +3520,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14529",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/etwzlyvf.1p3.jpg"
-      },
-      {
-        "news_id": "20261117135816",
-        "date": "2026-11-17",
-        "roc_date": "115-11-17",
-        "title": "用鏡頭記錄你的綠色選擇！ 「第二屆綠影創作獎」開放報名 總獎金50萬元",
-        "unit": "環境部環境保護司",
-        "summary": "綠色生活，食、衣、住、行、育樂、購，來自每日生活的選擇。一個自備的杯子、一件修好再穿的舊衣、一趟改搭大眾運輸的通勤，都是值得被看見的綠色選擇。環境部與財團法人彩晶文教基金會共同主辦的「第二屆綠影創作獎」今(17)日公布簡章並開放報名，以「100種綠色生活的可能」為年度主題，誠摯邀請大家拿起攝影機，透過鏡頭記錄生活中每一項「綠色選擇」的故事，總獎金50萬元，報名至2027年3月31日止。",
-        "policy_keywords": [
-          "淨零轉型",
-          "環境教育與綠領人才",
-          "綠色消費與標章"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14519",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/h3dcmyqv.pz0.png"
       }
     ]
   },
@@ -3747,8 +3758,8 @@
       "日本",
       "國際研討會"
     ],
-    "total_count": 507,
-    "last_30_days_count": 25,
+    "total_count": 508,
+    "last_30_days_count": 26,
     "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 7,
@@ -3776,9 +3787,28 @@
       "2023": 15,
       "2024": 25,
       "2025": 37,
-      "2026": 57
+      "2026": 58
     },
     "latest_news": [
+      {
+        "news_id": "20261204181428",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
+        "unit": "環境部國家環境研究院",
+        "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "水質保護",
+          "環評制度",
+          "環境教育與綠領人才",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -3960,27 +3990,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14535",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yd1z3p3l.wkk.jpeg"
-      },
-      {
-        "news_id": "20261121090641",
-        "date": "2026-11-21",
-        "roc_date": "115-11-21",
-        "title": "呼應 COP31 零廢棄主題 臺灣強化與各國循環經濟合作",
-        "unit": "環境部資源循環署",
-        "summary": "第31屆聯合國氣候變化綱要公約締約方大會（COP31）落幕，主辦國土耳其將「零廢棄」（Zero Waste）與循環經濟列為全球氣候行動的重要主題。環境部長彭啓明今（21）日表示，臺灣高度重視COP31所倡議的零廢棄與循環經濟方向，並將資源循環視為推動淨零轉型、強化資源安全及產業競爭力的重要策略。臺灣不僅將持續深化國內循環經濟政策，也願意分享多年累積的資源回收、技術創新及產業發展經驗，積極與國際夥伴合作，共同推動循環材料應用及跨境循環供應鏈，讓循環經濟成為全球氣候行動與綠色成長的新動力。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "綠色消費與標章",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14539",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },

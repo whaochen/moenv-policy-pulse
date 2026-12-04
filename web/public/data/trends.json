@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:03:20+08:00",
+  "updated_at": "2026-12-05T05:31:49+08:00",
   "yearly_totals": [
     {
       "year": "2001",
@@ -103,7 +103,7 @@
     },
     {
       "year": "2026",
-      "count": 636
+      "count": 637
     }
   ],
   "topic_yearly_matrix": {
@@ -331,7 +331,7 @@
           62,
           90,
           124,
-          182
+          183
         ]
       },
       {
@@ -496,7 +496,7 @@
           41,
           53,
           70,
-          64
+          65
         ]
       },
       {
@@ -562,7 +562,7 @@
           14,
           17,
           22,
-          7
+          8
         ]
       },
       {
@@ -628,7 +628,7 @@
           41,
           51,
           75,
-          103
+          104
         ]
       },
       {
@@ -694,7 +694,7 @@
           15,
           25,
           37,
-          57
+          58
         ]
       },
       {
@@ -803,19 +803,19 @@
     "window_end": "2026-12-04",
     "prev_start": "2026-10-06",
     "prev_end": "2026-11-04",
-    "current_total": 69,
+    "current_total": 70,
     "previous_total": 51,
-    "delta": 18,
-    "pct_change": 35.3,
+    "delta": 19,
+    "pct_change": 37.3,
     "topics": [
       {
         "slug": "climate_adaptation",
         "title": "氣候變遷與調適",
         "group": "氣候與碳定價",
-        "current": 35,
+        "current": 36,
         "previous": 12,
-        "delta": 23,
-        "pct_change": 191.7
+        "delta": 24,
+        "pct_change": 200.0
       },
       {
         "slug": "net_zero_transition",
@@ -827,6 +827,15 @@
         "pct_change": 115.4
       },
       {
+        "slug": "international_cooperation",
+        "title": "國際環境合作",
+        "group": "治理與制度",
+        "current": 26,
+        "previous": 2,
+        "delta": 24,
+        "pct_change": 1200.0
+      },
+      {
         "slug": "resource_circulation",
         "title": "資源循環",
         "group": "資源循環與廢棄物",
@@ -836,22 +845,13 @@
         "pct_change": 62.5
       },
       {
-        "slug": "international_cooperation",
-        "title": "國際環境合作",
-        "group": "治理與制度",
-        "current": 25,
-        "previous": 2,
-        "delta": 23,
-        "pct_change": 1150.0
-      },
-      {
         "slug": "environmental_education",
         "title": "環境教育與綠領人才",
         "group": "社會溝通與人才",
-        "current": 16,
+        "current": 17,
         "previous": 14,
-        "delta": 2,
-        "pct_change": 14.3
+        "delta": 3,
+        "pct_change": 21.4
       },
       {
         "slug": "ghg_inventory",
@@ -890,6 +890,15 @@
         "pct_change": 900.0
       },
       {
+        "slug": "water_quality",
+        "title": "水質保護",
+        "group": "污染防制",
+        "current": 10,
+        "previous": 3,
+        "delta": 7,
+        "pct_change": 233.3
+      },
+      {
         "slug": "bioenergy",
         "title": "生質能與再生能源",
         "group": "資源循環與廢棄物",
@@ -897,15 +906,6 @@
         "previous": 6,
         "delta": 4,
         "pct_change": 66.7
-      },
-      {
-        "slug": "water_quality",
-        "title": "水質保護",
-        "group": "污染防制",
-        "current": 9,
-        "previous": 3,
-        "delta": 6,
-        "pct_change": 200.0
       },
       {
         "slug": "waste_crime",
@@ -983,10 +983,10 @@
         "slug": "eia",
         "title": "環評制度",
         "group": "治理與制度",
-        "current": 0,
+        "current": 1,
         "previous": 0,
-        "delta": 0,
-        "pct_change": 0.0
+        "delta": 1,
+        "pct_change": 100.0
       }
     ],
     "weekly_counts": [
@@ -1028,7 +1028,7 @@
       {
         "week_start": "2026-11-28",
         "week_end": "2026-12-04",
-        "count": 11
+        "count": 12
       }
     ]
   },
@@ -1048,7 +1048,7 @@
       },
       {
         "unit": "環境部國家環境研究院",
-        "count": 60
+        "count": 61
       },
       {
         "unit": "環境部大氣環境司",
@@ -1158,7 +1158,7 @@
       },
       {
         "unit": "環境部國家環境研究院",
-        "count": 148
+        "count": 149
       },
       {
         "unit": "行政院環境保護署南區督察大隊",
