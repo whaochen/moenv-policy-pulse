@@ -1,12 +1,12 @@
 {
-  "total_news": 11527,
-  "total_relation_edges": 56327,
+  "total_news": 11528,
+  "total_relation_edges": 56332,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-03",
-  "updated_at": "2026-12-04T05:33:14+08:00",
-  "dataset_version": "10fc862a16ad8492",
-  "dataset_sha256": "10fc862a16ad8492eceaf0090af9e2ecd7d9fe1df560adcbecaf4aacabac8b32",
+  "date_end": "2026-12-04",
+  "updated_at": "2026-12-04T19:03:20+08:00",
+  "dataset_version": "740619727e316237",
+  "dataset_sha256": "740619727e316237263c9492f2650a30542c7189541037b774cfac134e41b679",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,36 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 68,
-  "prev_30_days_count": 55,
-  "last_30_days_delta": 13,
-  "last_30_days_pct": 23.6,
+  "last_30_days_count": 69,
+  "prev_30_days_count": 51,
+  "last_30_days_delta": 18,
+  "last_30_days_pct": 35.3,
   "latest_news": [
+    {
+      "news_id": "20261204153905",
+      "date": "2026-12-04",
+      "roc_date": "115-12-04",
+      "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+      "unit": "環境部氣候變遷署",
+      "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+      "policy_keywords": [
+        "碳費徵收",
+        "自主減量計畫",
+        "碳定價與ETS",
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "氣候變遷與調適",
+        "資源循環",
+        "廢棄物與環保犯罪",
+        "環境教育與綠領人才",
+        "國際環境合作",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+    },
     {
       "news_id": "20261203180943",
       "date": "2026-12-03",
@@ -188,27 +213,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14604",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zaa2iu4w.s3x.jpg"
-    },
-    {
-      "news_id": "20261130091349",
-      "date": "2026-11-30",
-      "roc_date": "115-11-30",
-      "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
-      "unit": "環境部環境資訊科技司",
-      "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
-      "policy_keywords": [
-        "碳費徵收",
-        "氣候變遷與調適",
-        "資源循環",
-        "減塑與一次用產品",
-        "空氣品質",
-        "水質保護",
-        "化學物質與毒化物"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
     }
   ]
 }

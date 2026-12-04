@@ -10,8 +10,8 @@
       "碳費徵收",
       "碳費申報"
     ],
-    "total_count": 98,
-    "last_30_days_count": 9,
+    "total_count": 99,
+    "last_30_days_count": 10,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -39,9 +39,34 @@
       "2023": 10,
       "2024": 37,
       "2025": 17,
-      "2026": 28
+      "2026": 29
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261201180750",
         "date": "2026-12-01",
@@ -221,24 +246,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14489",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14412",
-        "date": "2026-11-02",
-        "roc_date": "115-11-02",
-        "title": "環境部召開碳費費率審議會 費率是否調整須補充資料再審",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（2）日召開「碳費費率審議會」，就「碳費費率評估檢討」進行報告，檢視國際碳定價最新發展及自主減量計畫預期成效，並針對「暫不調整費率」、「僅調整一般費率」及「一般費率與優惠費率同步調整」三項方案交換意見。本次會議尚無共識，要求環境部依委員所提意見補充相關資料後，續行審議。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -254,8 +261,8 @@
       "指定削減率",
       "優惠費率"
     ],
-    "total_count": 45,
-    "last_30_days_count": 2,
+    "total_count": 46,
+    "last_30_days_count": 3,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -283,9 +290,34 @@
       "2023": 2,
       "2024": 13,
       "2025": 9,
-      "2026": 9
+      "2026": 10
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261122220745",
         "date": "2026-11-22",
@@ -462,23 +494,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/1952",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "1994",
-        "date": "2025-12-18",
-        "roc_date": "114-12-18",
-        "title": "環境部預告「碳費徵收對象申請認定屬高碳洩漏風險者審核原則」草案",
-        "unit": "環境部氣候變遷署",
-        "summary": "我國碳費制度今年正式上路，為避免碳洩漏，「碳費收費辦法」第六條規定，碳費徵收對象如有自主減量計畫經審查通過，且屬高碳洩漏風險者，適用收費排放量調整，初期係數0.2折扣。環境部今(18)日預告訂定「碳費徵收對象申請認定屬高碳洩漏風險者審核原則」，規範申請資格、應檢具文件、審查程序及後續管理事項。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/1994",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -495,8 +510,8 @@
       "碳市場",
       "碳權"
     ],
-    "total_count": 108,
-    "last_30_days_count": 9,
+    "total_count": 109,
+    "last_30_days_count": 10,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -524,9 +539,34 @@
       "2023": 8,
       "2024": 16,
       "2025": 15,
-      "2026": 21
+      "2026": 22
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261201144824",
         "date": "2026-12-01",
@@ -715,24 +755,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14521",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/hhezowhu.4v1.jpg"
-      },
-      {
-        "news_id": "14412",
-        "date": "2026-11-02",
-        "roc_date": "115-11-02",
-        "title": "環境部召開碳費費率審議會 費率是否調整須補充資料再審",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（2）日召開「碳費費率審議會」，就「碳費費率評估檢討」進行報告，檢視國際碳定價最新發展及自主減量計畫預期成效，並針對「暫不調整費率」、「僅調整一般費率」及「一般費率與優惠費率同步調整」三項方案交換意見。本次會議尚無共識，要求環境部依委員所提意見補充相關資料後，續行審議。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -749,8 +771,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 443,
-    "last_30_days_count": 11,
+    "total_count": 444,
+    "last_30_days_count": 12,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 1,
@@ -778,9 +800,34 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 33
+      "2026": 34
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261203180943",
         "date": "2026-12-03",
@@ -955,25 +1002,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14489",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14486",
-        "date": "2026-11-11",
-        "roc_date": "115-11-11",
-        "title": "呼應COP31零廢棄議題　臺灣分享2050循環經濟三大目標",
-        "unit": "環境部資源循環署",
-        "summary": "環境部今（11）日下午舉辦「2026臺灣循環經濟與氣候行動國際論壇」，為環境部響應COP31系列活動的第3場。COP31將「零廢棄」列為行動議程主題之一，聚焦如何透過循環經濟減少廢棄物及相關溫室氣體排放。環境部部長彭啓明致詞以「從氣候行動到循環轉型：打造臺灣循環經濟新競爭力」為題，分享臺灣減碳成果與循環經濟政策方向。論壇並分享臺灣2050循環經濟三大目標，包括提高資源生產力、降低人均物質消費量及擴大再生材料使用。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14486",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -990,9 +1018,9 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 954,
-    "last_30_days_count": 27,
-    "prev_30_days_count": 14,
+    "total_count": 955,
+    "last_30_days_count": 28,
+    "prev_30_days_count": 13,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1019,9 +1047,34 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 176
+      "2026": 177
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261203170529",
         "date": "2026-12-03",
@@ -1193,32 +1246,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14563",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5uqugewy.unq.jpg"
-      },
-      {
-        "news_id": "20261122220745",
-        "date": "2026-11-22",
-        "roc_date": "115-11-22",
-        "title": "COP31 未達共識 臺灣不等待、加速落實　攜手國際推動碳市場、循環經濟與 AI 減碳韌性",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第 31 屆締約方大會(COP31)在土耳其安塔利亞舉行，原訂11月20日閉幕，延長兩日仍因各國對化石燃料轉型等議題立場分歧，主決議「安塔利亞協議（Antalya Pact）」未能達成共識，未通過主要決議。雖然談判受挫，仍通過多項實質議程項目，全球氣候治理「從談判承諾走向具體落實」的趨勢不會改變。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "水質保護",
-          "國際環境合作",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1236,9 +1263,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 759,
-    "last_30_days_count": 34,
-    "prev_30_days_count": 14,
+    "total_count": 760,
+    "last_30_days_count": 35,
+    "prev_30_days_count": 12,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1265,9 +1292,34 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 181
+      "2026": 182
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261202143525",
         "date": "2026-12-02",
@@ -1427,26 +1479,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14596",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/1s04egin.esv.jpg"
-      },
-      {
-        "news_id": "20261124211318",
-        "date": "2026-11-24",
-        "roc_date": "115-11-24",
-        "title": "國際碳移除平台Puro.earth來臺交流 環境部攜手產官學研共探生物炭產業發展",
-        "unit": "環境部資源循環署",
-        "summary": "環境部今（24）日由部長彭啓明主持「國際碳市場趨勢與臺灣產業合作契機」交流會議，邀請國際碳移除平台 Puro.earth 共同創辦人 Antti Vihavainen 來臺，分享生物炭碳移除國際市場實務，並與芬蘭在台辦事處、國內產官學專家，共同探討生質料源永續管理、產製技術、品質要求、多元應用及國際認證等重要議題，從國際經驗與國內實務對話中，尋找臺灣生物炭產業發展及跨國合作契機。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
       }
     ]
   },
@@ -1463,9 +1495,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1599,
-    "last_30_days_count": 25,
-    "prev_30_days_count": 18,
+    "total_count": 1600,
+    "last_30_days_count": 26,
+    "prev_30_days_count": 16,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1492,9 +1524,34 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 194
+      "2026": 195
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261203180943",
         "date": "2026-12-03",
@@ -1657,26 +1714,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14571",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/uoylvy4t.nhm.jpg"
-      },
-      {
-        "news_id": "20261123193317",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "環境部表揚空品淨化區優良認養單位，凝聚公私協力，共同推動國土綠蔭！",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（23）日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會及「115年度空氣品質淨化區優良認養單位頒獎典禮」，由部長彭啓明主持，邀集地方環保局、評審委員及認養單位等線上線下共226人與會，聚焦都市林政策、樹木養護及木質資源循環等議題。環境部期盼以既有空品淨化區為基礎，串聯地方政府、企業與社區資源，將單點綠地擴展為兼具降溫、生態與休憩功能的綠色網絡，強化城市氣候韌性。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "環境教育與綠領人才",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
       }
     ]
   },
@@ -1920,9 +1957,9 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2416,
-    "last_30_days_count": 8,
-    "prev_30_days_count": 8,
+    "total_count": 2417,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -1949,9 +1986,34 @@
       "2023": 59,
       "2024": 82,
       "2025": 107,
-      "2026": 97
+      "2026": 98
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261127152640",
         "date": "2026-11-27",
@@ -2122,22 +2184,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14411",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14400",
-        "date": "2026-10-31",
-        "roc_date": "115-10-31",
-        "title": "「職人之手，專業守護」　環境部表揚 102 位全國模範清潔隊員",
-        "unit": "環境部環境管理署",
-        "summary": "環境部與臺南市政府今 (31) 日於臺南遠東香格里拉飯店共同舉辦「115 年全國模範清潔隊員表揚典禮」，表揚 102 位模範清潔隊員，肯定他們長年投入垃圾清運、資源回收、環境維護及災後復原的專業與付出，並向全國堅守第一線的清潔隊夥伴致上敬意與感謝。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14400",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -2398,7 +2444,7 @@
     ],
     "total_count": 2411,
     "last_30_days_count": 9,
-    "prev_30_days_count": 4,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 30,
       "2002": 53,
@@ -3238,8 +3284,8 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1059,
-    "last_30_days_count": 15,
+    "total_count": 1060,
+    "last_30_days_count": 16,
     "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
@@ -3267,9 +3313,34 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 102
+      "2026": 103
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261203170529",
         "date": "2026-12-03",
@@ -3438,23 +3509,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14519",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/h3dcmyqv.pz0.png"
-      },
-      {
-        "news_id": "14503",
-        "date": "2026-11-14",
-        "roc_date": "115-11-14",
-        "title": "碳費、淨零全入題！全國環境知識競賽盼培養綠色種子　冠軍出爐！",
-        "unit": "環境部環境保護司",
-        "summary": "知識就是力量，為厚植永續新力量，環境部與教育部每年共同主辦全國性環境知識競賽，今(14)日於國立高雄科技大學第一校區舉行115年度競賽，來自全國歷經地方初賽優勝的菁英齊聚南臺灣，爭取國小組、國中組、高中（職）組及社會組等四個組別的最高榮譽。經過一整天緊張刺激的競賽，各組冠軍分別由社會組南投縣、高中職組臺中市、國中組桃園市及國小組連江縣奪得，每位選手表現都很精采，展現環境知識的普及與扎根，匯聚成強大推動永續的力量。",
-        "policy_keywords": [
-          "碳費徵收",
-          "淨零轉型",
-          "環境教育與綠領人才"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14503",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3473,7 +3527,7 @@
     ],
     "total_count": 376,
     "last_30_days_count": 6,
-    "prev_30_days_count": 6,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 5,
       "2002": 3,
@@ -3693,9 +3747,9 @@
       "日本",
       "國際研討會"
     ],
-    "total_count": 506,
-    "last_30_days_count": 24,
-    "prev_30_days_count": 4,
+    "total_count": 507,
+    "last_30_days_count": 25,
+    "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -3722,9 +3776,34 @@
       "2023": 15,
       "2024": 25,
       "2025": 37,
-      "2026": 56
+      "2026": 57
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261203170529",
         "date": "2026-12-03",
@@ -3900,31 +3979,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14539",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "20261120201727",
-        "date": "2026-11-20",
-        "roc_date": "115-11-20",
-        "title": "呼應《安塔利亞 AI承諾》臺灣願以全球 AI 供應鏈核心之力，打造 AI 與氣候共生的未來",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第31屆締約方大會（COP31）即將落幕，在土耳其安塔利亞舉行期間，主席國土耳其與國際電信聯盟（ITU）共同發起《安塔利亞人工智慧承諾》（Antalya Artificial Intelligence Pledge）。環境部長彭啓明今（20）日表示，臺灣歡迎並呼應這項承諾，也認同承諾中「讓 AI 成為氣候解決方案的一部分」的共同抱負，臺灣將以全球 AI 供應鏈核心的角色，協助世界各國創造 AI 與氣候共生的價值。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "空氣品質",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14537",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -4156,8 +4210,8 @@
       "金融資源",
       "永續長"
     ],
-    "total_count": 51,
-    "last_30_days_count": 6,
+    "total_count": 52,
+    "last_30_days_count": 7,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -4185,9 +4239,34 @@
       "2023": 3,
       "2024": 6,
       "2025": 5,
-      "2026": 24
+      "2026": 25
     },
     "latest_news": [
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "roc_date": "115-12-04",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
+      },
       {
         "news_id": "20261124175051",
         "date": "2026-11-24",
@@ -4355,23 +4434,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14148",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "13918",
-        "date": "2026-08-18",
-        "roc_date": "115-08-18",
-        "title": "校園綠蔭聯結綠色城市　環境部攜手市府、成大打造都市林示範場域",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部昨（17）日在國立成功大學舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」第十場說明會，由環境部長彭啓明親自主持，包括成功大學副校長李俊璋、臺南市政府副市長（永續長）趙卿惠、立法委員陳亭妃、臺南市政府環保局長許仁澤及兩位行政院都市林委員成功大學林子平與王驥魁教授等中央、地方、產官學研與民間代表共同參與，現場與線上合計248人參與。會議聚焦中央與地方合作推動台南都市林示範區。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13918",
         "source_url_status": "",
         "attach_url": ""
       }

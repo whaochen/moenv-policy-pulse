@@ -401,7 +401,7 @@
     "title": "國際氣候會議 COP 參與",
     "topic_slug": "international_cooperation",
     "description": "追蹤台灣參與 UNFCCC 氣候變遷大會（COP28～COP31）、NDC 目標提出、巴黎協定第六條碳權合作與國際論壇脈絡。",
-    "total_matched": 38,
+    "total_matched": 39,
     "year_start": "2016",
     "year_end": "2026",
     "stage_counts": {
@@ -566,17 +566,6 @@
         "source_url_status": ""
       },
       {
-        "news_id": "20261118203907",
-        "date": "2026-11-18",
-        "year": "2026",
-        "title": "呼應COP31「以人為本」行動 環境部辦公正轉型論壇　 串聯智庫、原鄉與青年實踐開放治理",
-        "unit": "環境部氣候變遷署",
-        "stage": "研商溝通",
-        "summary": "呼應聯合國氣候變化公約第31次締約方大會(UNFCCC COP31)本(18)日主題「人類、社會發展與性別(Human and Social Development, Gender)」，環境部今(18)日舉辦COP31系列活動「公正轉型、社會溝通與公眾參與」線上論壇。",
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14526",
-        "source_url_status": ""
-      },
-      {
         "news_id": "20261119192059",
         "date": "2026-11-19",
         "year": "2026",
@@ -596,6 +585,17 @@
         "stage": "研商溝通",
         "summary": "聯合國氣候公約第 31 次締約方大會（COP31）於土耳其安塔利亞進入最後協商階段。環境部今（20）日舉辦「從氣候科學到全球碳市場發展：巴黎協定 Article 6」論壇，聚焦國際碳市場談判動態與法規進展，並說明我國國外碳權認可準則，引導產業落實實質減碳與接軌國際規範。",
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14536",
+        "source_url_status": ""
+      },
+      {
+        "news_id": "20261204153905",
+        "date": "2026-12-04",
+        "year": "2026",
+        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
+        "unit": "環境部氣候變遷署",
+        "stage": "研商溝通",
+        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
         "source_url_status": ""
       }
     ]

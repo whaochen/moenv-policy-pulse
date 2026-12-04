@@ -1,14 +1,14 @@
 {
   "project": "環策晧脈（Taiwan Environment Observatory）",
   "license": "資料來源：中華民國環境部（環境部新聞專區及環境資料開放平臺 MNEWS_P_01），依政府資料開放授權條款（OGDL 1.0）引用；原創分類口徑、分析與視覺化歸屬環策晧脈。",
-  "updated_at": "2026-12-04T05:33:14+08:00",
+  "updated_at": "2026-12-04T19:03:20+08:00",
   "coverage": {
     "date_start": "2001-01-01",
-    "date_end": "2026-12-03",
-    "total_news": 11527
+    "date_end": "2026-12-04",
+    "total_news": 11528
   },
-  "dataset_version": "10fc862a16ad8492",
-  "dataset_sha256": "10fc862a16ad8492eceaf0090af9e2ecd7d9fe1df560adcbecaf4aacabac8b32",
+  "dataset_version": "740619727e316237",
+  "dataset_sha256": "740619727e316237263c9492f2650a30542c7189541037b774cfac134e41b679",
   "deduplication": "以 news_id 為主鍵，並搭配正規化日期＋去標點去空白標題指紋（NFKC compact identity key）雙重去重，避免跨來源（官網與開放資料）重複收錄。",
   "multi_label_rule": "採「一文多標籤」口徑：單篇新聞若同時命中多項議題之同義詞表，將於對應議題各自計數 1 次，因此各議題加總高於全站新聞總篇數屬正常現象。",
   "relation_engine": {
@@ -17,7 +17,7 @@
     "layer_2": "選配 Gemini Embedding API（gemini-embedding-001）增量快取語意向量計算 S_embed；若未設 API Key 或遭遇限流，自動降級為 100% TF-IDF 權重。",
     "blend_formula": "w_ij = alpha * S_tfidf(i, j) + (1 - alpha) * S_embed(i, j) + topic_bonus (0.05)",
     "active_meta": {
-      "generated_at": "2026-12-04T12:20:45+08:00",
+      "generated_at": "2026-12-04T19:03:43+08:00",
       "algorithm": "Route 3 Hybrid (TF-IDF + jieba domain dict + optional Gemini Neural Embeddings)",
       "mode": "tfidf_only",
       "alpha": 1.0,
@@ -26,9 +26,9 @@
       "topic_bonus": 0.05,
       "domain_dict_terms": 174,
       "vocab_size": 26627,
-      "total_items": 11527,
-      "total_edges": 56327,
-      "elapsed_seconds": 11.04,
+      "total_items": 11528,
+      "total_edges": 56332,
+      "elapsed_seconds": 16.29,
       "embedding_meta": {
         "mode": "tfidf_only",
         "model": "gemini-embedding-001",
@@ -50,7 +50,7 @@
         "碳費徵收",
         "碳費申報"
       ],
-      "total_count": 98
+      "total_count": 99
     },
     {
       "slug": "voluntary_reduction",
@@ -64,7 +64,7 @@
         "指定削減率",
         "優惠費率"
       ],
-      "total_count": 45
+      "total_count": 46
     },
     {
       "slug": "carbon_pricing_ets",
@@ -79,7 +79,7 @@
         "碳市場",
         "碳權"
       ],
-      "total_count": 108
+      "total_count": 109
     },
     {
       "slug": "ghg_inventory",
@@ -94,7 +94,7 @@
         "範疇三",
         "GHG"
       ],
-      "total_count": 443
+      "total_count": 444
     },
     {
       "slug": "net_zero_transition",
@@ -109,7 +109,7 @@
         "減碳",
         "低碳"
       ],
-      "total_count": 954
+      "total_count": 955
     },
     {
       "slug": "climate_adaptation",
@@ -125,7 +125,7 @@
         "韌性",
         "國土綠蔭"
       ],
-      "total_count": 759
+      "total_count": 760
     },
     {
       "slug": "resource_circulation",
@@ -140,7 +140,7 @@
         "循環標誌",
         "廢棄物再利用"
       ],
-      "total_count": 1599
+      "total_count": 1600
     },
     {
       "slug": "plastic_reduction",
@@ -172,7 +172,7 @@
         "事業廢棄物",
         "有害廢棄物"
       ],
-      "total_count": 2416
+      "total_count": 2417
     },
     {
       "slug": "air_quality",
@@ -266,7 +266,7 @@
         "環境教育人員",
         "證照"
       ],
-      "total_count": 1059
+      "total_count": 1060
     },
     {
       "slug": "green_consumption",
@@ -298,7 +298,7 @@
         "日本",
         "國際研討會"
       ],
-      "total_count": 506
+      "total_count": 507
     },
     {
       "slug": "enforcement",
@@ -329,7 +329,7 @@
         "金融資源",
         "永續長"
       ],
-      "total_count": 51
+      "total_count": 52
     },
     {
       "slug": "bioenergy",
