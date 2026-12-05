@@ -1,12 +1,12 @@
 {
-  "total_news": 11529,
-  "total_relation_edges": 56339,
+  "total_news": 11530,
+  "total_relation_edges": 56345,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-04",
-  "updated_at": "2026-12-05T05:31:49+08:00",
-  "dataset_version": "5845a8123fbf3419",
-  "dataset_sha256": "5845a8123fbf3419f8ff5b18d6f3a3375969b64e00844c50a3f19aab3282bcd2",
+  "date_end": "2026-12-05",
+  "updated_at": "2026-12-05T20:00:11+08:00",
+  "dataset_version": "d263e9c66eaa09a7",
+  "dataset_sha256": "d263e9c66eaa09a7bd32f929befafdc61b9a770e486470349e2a2a8b6ec19330",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,27 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 70,
-  "prev_30_days_count": 51,
-  "last_30_days_delta": 19,
-  "last_30_days_pct": 37.3,
+  "last_30_days_count": 68,
+  "prev_30_days_count": 53,
+  "last_30_days_delta": 15,
+  "last_30_days_pct": 28.3,
   "latest_news": [
+    {
+      "news_id": "20261205134420",
+      "date": "2026-12-05",
+      "roc_date": "115-12-05",
+      "title": "撿垃圾也能代表臺灣出國比賽！ 環境部長攜手運動部長李洋、對決有氧天王潘若迪、大霈",
+      "unit": "環境部環境保護司",
+      "summary": "「PICK UP全臺淨走」示範友誼賽今(5)日在臺北市西本願寺廣場熱血登場，由環境部長彭啓明、運動部長李洋、外交部次長吳志中、歐洲經貿辦事處谷力哲處長及國際扶輪3522地區總監龍明道等人組隊參賽，並由活動大使李霈瑜與藝人潘若迪帶領隊伍約走上街頭，將撿拾垃圾與日常步行，轉化為兼具健康與永續的全民運動。",
+      "policy_keywords": [
+        "廢棄物與環保犯罪",
+        "國際環境合作"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14648",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/izcmde0k.jt4.jpg"
+    },
     {
       "news_id": "20261204181428",
       "date": "2026-12-04",
@@ -200,22 +216,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
-    },
-    {
-      "news_id": "20261130140852",
-      "date": "2026-11-30",
-      "roc_date": "115-11-30",
-      "title": "農田灌溉溝變成豬糞尿漂漂河 環管署強力取締畜牧廢水",
-      "unit": "環境部環境管理署",
-      "summary": "環境管理署近期加強查核屏東縣境內高屏溪流域沿岸的畜牧場，於萬丹鄉某畜牧場後方發現有未經處理的畜牧廢水繞流排出，經督察人員採樣檢驗結果懸浮固體超標69倍、生化需氧量超標46倍、化學需氧量超標19倍，且未依廢水排放地面水體簡易許可文件運作，私自將厭氧池建設於畜牧場隔壁鄰地，嚴重違反水污染防治法第7條第1項、第14條第1項、第18條之1規定，依法可處6萬元以上2,000萬元以下罰鍰。",
-      "policy_keywords": [
-        "水質保護",
-        "環境執法與稽查"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14605",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/euwrvix1.ly0.JPG"
     }
   ]
 }

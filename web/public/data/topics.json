@@ -1019,8 +1019,8 @@
       "低碳"
     ],
     "total_count": 955,
-    "last_30_days_count": 28,
-    "prev_30_days_count": 13,
+    "last_30_days_count": 27,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1264,7 +1264,7 @@
       "國土綠蔭"
     ],
     "total_count": 761,
-    "last_30_days_count": 36,
+    "last_30_days_count": 35,
     "prev_30_days_count": 12,
     "yearly_counts": {
       "2001": 2,
@@ -1497,8 +1497,8 @@
       "廢棄物再利用"
     ],
     "total_count": 1600,
-    "last_30_days_count": 26,
-    "prev_30_days_count": 16,
+    "last_30_days_count": 25,
+    "prev_30_days_count": 17,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1733,8 +1733,8 @@
       "包裝減量"
     ],
     "total_count": 293,
-    "last_30_days_count": 8,
-    "prev_30_days_count": 6,
+    "last_30_days_count": 7,
+    "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1958,8 +1958,8 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2417,
-    "last_30_days_count": 9,
+    "total_count": 2418,
+    "last_30_days_count": 10,
     "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 34,
@@ -1987,9 +1987,25 @@
       "2023": 59,
       "2024": 82,
       "2025": 107,
-      "2026": 98
+      "2026": 99
     },
     "latest_news": [
+      {
+        "news_id": "20261205134420",
+        "date": "2026-12-05",
+        "roc_date": "115-12-05",
+        "title": "撿垃圾也能代表臺灣出國比賽！ 環境部長攜手運動部長李洋、對決有氧天王潘若迪、大霈",
+        "unit": "環境部環境保護司",
+        "summary": "「PICK UP全臺淨走」示範友誼賽今(5)日在臺北市西本願寺廣場熱血登場，由環境部長彭啓明、運動部長李洋、外交部次長吳志中、歐洲經貿辦事處谷力哲處長及國際扶輪3522地區總監龍明道等人組隊參賽，並由活動大使李霈瑜與藝人潘若迪帶領隊伍約走上街頭，將撿拾垃圾與日常步行，轉化為兼具健康與永續的全民運動。",
+        "policy_keywords": [
+          "廢棄物與環保犯罪",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14648",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/izcmde0k.jt4.jpg"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -2169,22 +2185,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14448",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14411",
-        "date": "2026-11-02",
-        "roc_date": "115-11-02",
-        "title": "環境部跨部會舉辦「115年金環獎頒獎典禮暨全國查緝國土保育及環保犯罪績優辦案團隊表揚大會」",
-        "unit": "環境部環境管理署",
-        "summary": "環境部攜手各部會於今(2)日舉辦「115年金環獎頒獎典禮暨全國查緝國土保育及環保犯罪績優辦案團隊表揚大會」，邀請法務部、內政部、農業部、臺灣高等檢察署暨所屬檢察分署、各地方檢察署、內政部警政署、農業部林業及自然保育署及全國環保機關等單位，共計200人出席。典禮由環境部彭啓明部長與法務部鄭銘謙部長共同頒發「查緝環保犯罪金環獎」及「查緝國土保育及環保犯罪績優辦案團隊獎」，展現政府跨部會打擊環保犯罪與推動環境復原的卓越成果。",
-        "policy_keywords": [
-          "廢棄物與環保犯罪",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14411",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -3085,8 +3085,8 @@
       "PFAS"
     ],
     "total_count": 624,
-    "last_30_days_count": 6,
-    "prev_30_days_count": 2,
+    "last_30_days_count": 5,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 8,
       "2002": 6,
@@ -3294,8 +3294,8 @@
       "證照"
     ],
     "total_count": 1061,
-    "last_30_days_count": 17,
-    "prev_30_days_count": 14,
+    "last_30_days_count": 16,
+    "prev_30_days_count": 15,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3537,8 +3537,8 @@
       "友善食力"
     ],
     "total_count": 376,
-    "last_30_days_count": 6,
-    "prev_30_days_count": 5,
+    "last_30_days_count": 5,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 5,
       "2002": 3,
@@ -3758,8 +3758,8 @@
       "日本",
       "國際研討會"
     ],
-    "total_count": 508,
-    "last_30_days_count": 26,
+    "total_count": 509,
+    "last_30_days_count": 27,
     "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 7,
@@ -3787,9 +3787,25 @@
       "2023": 15,
       "2024": 25,
       "2025": 37,
-      "2026": 58
+      "2026": 59
     },
     "latest_news": [
+      {
+        "news_id": "20261205134420",
+        "date": "2026-12-05",
+        "roc_date": "115-12-05",
+        "title": "撿垃圾也能代表臺灣出國比賽！ 環境部長攜手運動部長李洋、對決有氧天王潘若迪、大霈",
+        "unit": "環境部環境保護司",
+        "summary": "「PICK UP全臺淨走」示範友誼賽今(5)日在臺北市西本願寺廣場熱血登場，由環境部長彭啓明、運動部長李洋、外交部次長吳志中、歐洲經貿辦事處谷力哲處長及國際扶輪3522地區總監龍明道等人組隊參賽，並由活動大使李霈瑜與藝人潘若迪帶領隊伍約走上街頭，將撿拾垃圾與日常步行，轉化為兼具健康與永續的全民運動。",
+        "policy_keywords": [
+          "廢棄物與環保犯罪",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14648",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/izcmde0k.jt4.jpg"
+      },
       {
         "news_id": "20261204181428",
         "date": "2026-12-04",
@@ -3974,22 +3990,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261120171557",
-        "date": "2026-11-22",
-        "roc_date": "115-11-22",
-        "title": "臺灣環境教育再度揚名國際！ 永安社區環教中心獲CIFA大獎",
-        "unit": "環境部國家環境研究院",
-        "summary": "臺灣環境教育再傳捷報！獲環境部認證的環教場所「臺東永安社區」，20日在馬來西亞古晉舉行的「亞洲區家庭研究聯盟(CIFA)2026年3A計畫」競賽中傳回捷報。社區憑藉「臺東永安『好料』市集」方案，從香港、新加坡、中國、馬來西亞及臺灣等5地共82件提案中強勢突圍，成為最終8支獲獎隊伍之一。此獎項高度肯定具創新與實踐力的家庭服務計畫，也再次見證臺灣在地社區推動環境教育的軟實力。",
-        "policy_keywords": [
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14535",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yd1z3p3l.wkk.jpeg"
       }
     ]
   },
@@ -4008,8 +4008,8 @@
       "移送法辦"
     ],
     "total_count": 1859,
-    "last_30_days_count": 3,
-    "prev_30_days_count": 4,
+    "last_30_days_count": 2,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 28,
       "2002": 37,
