@@ -1,12 +1,12 @@
 {
-  "total_news": 11530,
-  "total_relation_edges": 56345,
+  "total_news": 11532,
+  "total_relation_edges": 56354,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-05",
-  "updated_at": "2026-12-05T20:00:11+08:00",
-  "dataset_version": "d263e9c66eaa09a7",
-  "dataset_sha256": "d263e9c66eaa09a7bd32f929befafdc61b9a770e486470349e2a2a8b6ec19330",
+  "date_end": "2026-12-06",
+  "updated_at": "2026-12-06T19:57:59+08:00",
+  "dataset_version": "91dd186e7655a711",
+  "dataset_sha256": "91dd186e7655a711d368b231834bafa29cdab6352d0d5bc2a6557790e9297be7",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,48 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 68,
-  "prev_30_days_count": 53,
-  "last_30_days_delta": 15,
-  "last_30_days_pct": 28.3,
+  "last_30_days_count": 69,
+  "prev_30_days_count": 51,
+  "last_30_days_delta": 18,
+  "last_30_days_pct": 35.3,
   "latest_news": [
+    {
+      "news_id": "20261206141333",
+      "date": "2026-12-06",
+      "roc_date": "115-12-06",
+      "title": "環境部釋出近1.4萬本研究報告　讓AI更懂臺灣人怎麼談環境",
+      "unit": "環境部環境資訊科技司",
+      "summary": "環境部參加數位發展部推動的「臺灣主權AI訓練語料庫」，將二十多年來累積的近1.4萬本環境研究報告，整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約35億詞元，佔整體AI訓練語料數量超過一半，居全國政府機關第一名。環境部表示，希望讓AI從臺灣的環境經驗學習在地用語，未來民眾用日常生活中的說法詢問環境問題，AI也能理解提問的意思，用大家熟悉的語言把專業資訊說清楚。",
+      "policy_keywords": [
+        "氣候變遷與調適",
+        "資源循環",
+        "空氣品質",
+        "水質保護",
+        "化學物質與毒化物"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650",
+      "source_url_status": "",
+      "attach_url": ""
+    },
+    {
+      "news_id": "20261205160746",
+      "date": "2026-12-06",
+      "roc_date": "115-12-06",
+      "title": "國環院響應「世界土壤日」！ 15年培育逾千名「土地偵探」",
+      "unit": "環境部國家環境研究院",
+      "summary": "每年的12月5日是「世界土壤日」(World Soil Day)，為響應其倡導土壤資源的永續管理的核心宗旨，國家環境研究院（國環院）自100年起開辦「土壤污染評估調查人員」訓練，迄今已有超過1,100人取得合格證書。這群如同「土地偵探」的專業人員，從土地使用歷史、工廠製程及現場跡證中尋找污染線索，為土地進行健康檢查。",
+      "policy_keywords": [
+        "空氣品質",
+        "水質保護",
+        "土壤及地下水",
+        "環境教育與綠領人才"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14649",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/r50ggok0.faw.JPG"
+    },
     {
       "news_id": "20261205134420",
       "date": "2026-12-05",
@@ -181,41 +218,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
-    },
-    {
-      "news_id": "20261201155435",
-      "date": "2026-12-01",
-      "roc_date": "115-12-01",
-      "title": "企業分享防污好方法　共同守護土壤與地下水",
-      "unit": "環境部環境管理署",
-      "summary": "如何讓工廠的污染預防措施落實在日常維運管理，環境部環境管理署於12月1日辦理「115年事業土地污染預防管理跨部會經驗分享會議」，邀集經濟部、國科會及農業部等目的事業主管機關及地方環保局、事業單位與專家學者，一起交流廠區巡檢、缺失改善及土壤地下水污染預防經驗，讓各單位實務作法成為事業優化管理參考方向。",
-      "policy_keywords": [
-        "水質保護",
-        "土壤及地下水"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14621",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnwhclwn.end.jpg"
-    },
-    {
-      "news_id": "20261201144824",
-      "date": "2026-12-01",
-      "roc_date": "115-12-01",
-      "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
-      "unit": "環境部氣候變遷署",
-      "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
-      "policy_keywords": [
-        "碳費徵收",
-        "碳定價與ETS",
-        "溫室氣體盤查登錄",
-        "淨零轉型",
-        "氣候變遷與調適"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
     }
   ]
 }
