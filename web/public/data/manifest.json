@@ -1,12 +1,12 @@
 {
-  "total_news": 11532,
-  "total_relation_edges": 56354,
+  "total_news": 11534,
+  "total_relation_edges": 56365,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-06",
-  "updated_at": "2026-12-06T19:57:59+08:00",
-  "dataset_version": "91dd186e7655a711",
-  "dataset_sha256": "91dd186e7655a711d368b231834bafa29cdab6352d0d5bc2a6557790e9297be7",
+  "date_end": "2026-12-07",
+  "updated_at": "2026-12-07T21:31:21+08:00",
+  "dataset_version": "1948c70a60b5c803",
+  "dataset_sha256": "1948c70a60b5c803643b8649d680fdc8ef06b86ca8bf653eb6edec239ec2b22e",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,47 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 69,
-  "prev_30_days_count": 51,
-  "last_30_days_delta": 18,
-  "last_30_days_pct": 35.3,
+  "last_30_days_count": 68,
+  "prev_30_days_count": 53,
+  "last_30_days_delta": 15,
+  "last_30_days_pct": 28.3,
   "latest_news": [
+    {
+      "news_id": "20261207171635",
+      "date": "2026-12-07",
+      "roc_date": "115-12-07",
+      "title": "跨部會攜手深耕環境教育　共創全民永續行動新篇章",
+      "unit": "環境部環境保護司",
+      "summary": "環境部今（7）日召開國家環境教育審議會115年第2次委員會議，由彭啓明部長主持，並頒獎表揚114年「國家環境教育行動方案執行成果」績優部會，肯定各部會結合施政特色及專業資源，持續深耕環境教育，帶動全民參與環境保護及永續行動。",
+      "policy_keywords": [
+        "淨零轉型",
+        "氣候變遷與調適",
+        "資源循環",
+        "環境教育與綠領人才",
+        "國際環境合作"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14654",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/if3zv41m.nbp.jpg"
+    },
+    {
+      "news_id": "20261207093233",
+      "date": "2026-12-07",
+      "roc_date": "115-12-07",
+      "title": "焚化飛灰的微量戴奧辛無所遁形 國環院檢測實力再登國際舞台",
+      "unit": "環境部國家環境研究院",
+      "summary": "焚化爐飛灰裡究竟有多少微量戴奧辛？國環院今年在義大利舉辦的國際檢測能力試驗中，與全球20國、50家實驗室同場較勁，順利完成 54項次高難度分析，獲選為「表現優異實驗室」。連同飲用水、土壤等其他項目，國環院今年參加的8場國際能力試驗更寫下「全數過關」的超強紀錄，用世界級的科學實力，幫我國國人把關環境與健康！",
+      "policy_keywords": [
+        "廢棄物與環保犯罪",
+        "水質保護",
+        "化學物質與毒化物"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14651",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/id1pt5to.o2h.png"
+    },
     {
       "news_id": "20261206141333",
       "date": "2026-12-06",
@@ -186,38 +222,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14631",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/b3bsflii.xxn.JPG"
-    },
-    {
-      "news_id": "20261202143525",
-      "date": "2026-12-02",
-      "roc_date": "115-12-02",
-      "title": "打遊戲也能學抗洪降溫！環境部攜手PaGamO，讓氣候調適知識走進校園",
-      "unit": "環境部氣候變遷署",
-      "summary": "面對極端氣候帶來的短延時強降雨與都市高溫挑戰，環境部氣候變遷署今(115)年首度攜手多人線上遊戲化學習平台 PaGamO，推出「綠色基礎韌性設施」氣候調適素養教材，針對國小、國中及高中學生設計分齡學習內容。教材結合今年 6 月強降雨事件及國小雨水花園平均降溫 1.4℃ 的實測數據，讓學生透過遊戲中的領地攻佔任務，從生活情境認識海綿城市，理解城市如何提升氣候韌性。",
-      "policy_keywords": [
-        "氣候變遷與調適"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14624",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5j240ken.hfq.jpg"
-    },
-    {
-      "news_id": "20261201180750",
-      "date": "2026-12-01",
-      "roc_date": "115-12-01",
-      "title": "環境部列管事業114年度溫室氣體排放量結果出爐",
-      "unit": "環境部氣候變遷署",
-      "summary": "環境部114年度公告列管應盤查事業總共1,088家，包含第1、2批列管事業579廠以及今年首年上路無須查驗之擴大盤查事業509家，均已於法定期限（應於4月30日前完成盤查登錄，須查驗者應於10月31日前上傳查驗結果）內完成申報，環境部今（1）日公布溫室氣體排放量結果，並公開於「事業溫室氣體排放量資訊平台」（網址： https://gov.tw/qDe ）。",
-      "policy_keywords": [
-        "碳費徵收",
-        "溫室氣體盤查登錄",
-        "氣候變遷與調適"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
     }
   ]
 }
