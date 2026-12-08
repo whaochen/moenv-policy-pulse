@@ -24,7 +24,7 @@ waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2022,36
 waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2023,59
 waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2024,82
 waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2025,107
-waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2026,100
+waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2026,102
 water_quality,水質保護,污染防制,2001,30
 water_quality,水質保護,污染防制,2002,53
 water_quality,水質保護,污染防制,2003,32
@@ -50,7 +50,7 @@ water_quality,水質保護,污染防制,2022,36
 water_quality,水質保護,污染防制,2023,41
 water_quality,水質保護,污染防制,2024,53
 water_quality,水質保護,污染防制,2025,70
-water_quality,水質保護,污染防制,2026,68
+water_quality,水質保護,污染防制,2026,69
 enforcement,環境執法與稽查,治理與制度,2001,28
 enforcement,環境執法與稽查,治理與制度,2002,37
 enforcement,環境執法與稽查,治理與制度,2003,32
@@ -76,7 +76,7 @@ enforcement,環境執法與稽查,治理與制度,2022,38
 enforcement,環境執法與稽查,治理與制度,2023,56
 enforcement,環境執法與稽查,治理與制度,2024,44
 enforcement,環境執法與稽查,治理與制度,2025,56
-enforcement,環境執法與稽查,治理與制度,2026,49
+enforcement,環境執法與稽查,治理與制度,2026,51
 resource_circulation,資源循環,資源循環與廢棄物,2001,13
 resource_circulation,資源循環,資源循環與廢棄物,2002,20
 resource_circulation,資源循環,資源循環與廢棄物,2003,24
@@ -102,7 +102,7 @@ resource_circulation,資源循環,資源循環與廢棄物,2022,63
 resource_circulation,資源循環,資源循環與廢棄物,2023,92
 resource_circulation,資源循環,資源循環與廢棄物,2024,110
 resource_circulation,資源循環,資源循環與廢棄物,2025,128
-resource_circulation,資源循環,資源循環與廢棄物,2026,197
+resource_circulation,資源循環,資源循環與廢棄物,2026,199
 air_quality,空氣品質,污染防制,2001,36
 air_quality,空氣品質,污染防制,2002,20
 air_quality,空氣品質,污染防制,2003,16
@@ -154,7 +154,7 @@ environmental_education,環境教育與綠領人才,社會溝通與人才,2022,3
 environmental_education,環境教育與綠領人才,社會溝通與人才,2023,41
 environmental_education,環境教育與綠領人才,社會溝通與人才,2024,51
 environmental_education,環境教育與綠領人才,社會溝通與人才,2025,75
-environmental_education,環境教育與綠領人才,社會溝通與人才,2026,106
+environmental_education,環境教育與綠領人才,社會溝通與人才,2026,107
 net_zero_transition,淨零轉型,氣候與碳定價,2007,1
 net_zero_transition,淨零轉型,氣候與碳定價,2008,35
 net_zero_transition,淨零轉型,氣候與碳定價,2009,48
@@ -200,7 +200,7 @@ climate_adaptation,氣候變遷與調適,氣候與碳定價,2022,32
 climate_adaptation,氣候變遷與調適,氣候與碳定價,2023,62
 climate_adaptation,氣候變遷與調適,氣候與碳定價,2024,90
 climate_adaptation,氣候變遷與調適,氣候與碳定價,2025,124
-climate_adaptation,氣候變遷與調適,氣候與碳定價,2026,185
+climate_adaptation,氣候變遷與調適,氣候與碳定價,2026,186
 chemical_management,化學物質與毒化物,污染防制,2001,8
 chemical_management,化學物質與毒化物,污染防制,2002,6
 chemical_management,化學物質與毒化物,污染防制,2003,3
@@ -226,7 +226,7 @@ chemical_management,化學物質與毒化物,污染防制,2022,26
 chemical_management,化學物質與毒化物,污染防制,2023,22
 chemical_management,化學物質與毒化物,污染防制,2024,37
 chemical_management,化學物質與毒化物,污染防制,2025,30
-chemical_management,化學物質與毒化物,污染防制,2026,46
+chemical_management,化學物質與毒化物,污染防制,2026,48
 international_cooperation,國際環境合作,治理與制度,2001,7
 international_cooperation,國際環境合作,治理與制度,2002,8
 international_cooperation,國際環境合作,治理與制度,2003,1

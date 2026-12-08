@@ -1,14 +1,14 @@
 {
   "project": "環策晧脈（Taiwan Environment Observatory）",
   "license": "資料來源：中華民國環境部（環境部新聞專區及環境資料開放平臺 MNEWS_P_01），依政府資料開放授權條款（OGDL 1.0）引用；原創分類口徑、分析與視覺化歸屬環策晧脈。",
-  "updated_at": "2026-12-07T21:31:21+08:00",
+  "updated_at": "2026-12-08T15:40:38+08:00",
   "coverage": {
     "date_start": "2001-01-01",
-    "date_end": "2026-12-07",
-    "total_news": 11534
+    "date_end": "2026-12-08",
+    "total_news": 11538
   },
-  "dataset_version": "1948c70a60b5c803",
-  "dataset_sha256": "1948c70a60b5c803643b8649d680fdc8ef06b86ca8bf653eb6edec239ec2b22e",
+  "dataset_version": "aa0e5469182481ce",
+  "dataset_sha256": "aa0e5469182481cedc05352d7b6ae29a67f0127cf540b6992045c377cab50858",
   "deduplication": "以 news_id 為主鍵，並搭配正規化日期＋去標點去空白標題指紋（NFKC compact identity key）雙重去重，避免跨來源（官網與開放資料）重複收錄。",
   "multi_label_rule": "採「一文多標籤」口徑：單篇新聞若同時命中多項議題之同義詞表，將於對應議題各自計數 1 次，因此各議題加總高於全站新聞總篇數屬正常現象。",
   "relation_engine": {
@@ -17,7 +17,7 @@
     "layer_2": "選配 Gemini Embedding API（gemini-embedding-001）增量快取語意向量計算 S_embed；若未設 API Key 或遭遇限流，自動降級為 100% TF-IDF 權重。",
     "blend_formula": "w_ij = alpha * S_tfidf(i, j) + (1 - alpha) * S_embed(i, j) + topic_bonus (0.05)",
     "active_meta": {
-      "generated_at": "2026-12-08T11:02:53+08:00",
+      "generated_at": "2026-12-08T15:41:00+08:00",
       "algorithm": "Route 3 Hybrid (TF-IDF + jieba domain dict + optional Gemini Neural Embeddings)",
       "mode": "tfidf_only",
       "alpha": 1.0,
@@ -25,10 +25,10 @@
       "min_score": 0.16,
       "topic_bonus": 0.05,
       "domain_dict_terms": 174,
-      "vocab_size": 26639,
-      "total_items": 11534,
-      "total_edges": 56365,
-      "elapsed_seconds": 16.95,
+      "vocab_size": 26640,
+      "total_items": 11538,
+      "total_edges": 56385,
+      "elapsed_seconds": 16.14,
       "embedding_meta": {
         "mode": "tfidf_only",
         "model": "gemini-embedding-001",
@@ -125,7 +125,7 @@
         "韌性",
         "國土綠蔭"
       ],
-      "total_count": 763
+      "total_count": 764
     },
     {
       "slug": "resource_circulation",
@@ -140,7 +140,7 @@
         "循環標誌",
         "廢棄物再利用"
       ],
-      "total_count": 1602
+      "total_count": 1604
     },
     {
       "slug": "plastic_reduction",
@@ -172,7 +172,7 @@
         "事業廢棄物",
         "有害廢棄物"
       ],
-      "total_count": 2419
+      "total_count": 2421
     },
     {
       "slug": "air_quality",
@@ -205,7 +205,7 @@
         "地下水",
         "污水"
       ],
-      "total_count": 2415
+      "total_count": 2416
     },
     {
       "slug": "soil_groundwater",
@@ -251,7 +251,7 @@
         "石綿",
         "PFAS"
       ],
-      "total_count": 626
+      "total_count": 628
     },
     {
       "slug": "environmental_education",
@@ -266,7 +266,7 @@
         "環境教育人員",
         "證照"
       ],
-      "total_count": 1063
+      "total_count": 1064
     },
     {
       "slug": "green_consumption",
@@ -314,7 +314,7 @@
         "檢警環",
         "移送法辦"
       ],
-      "total_count": 1859
+      "total_count": 1861
     },
     {
       "slug": "esg_finance",

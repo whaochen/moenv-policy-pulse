@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:02:53+08:00",
+  "generated_at": "2026-12-08T15:41:00+08:00",
   "algorithm": "Route 3 Hybrid (TF-IDF + jieba domain dict + optional Gemini Neural Embeddings)",
   "mode": "tfidf_only",
   "alpha": 1.0,
@@ -7,10 +7,10 @@
   "min_score": 0.16,
   "topic_bonus": 0.05,
   "domain_dict_terms": 174,
-  "vocab_size": 26639,
-  "total_items": 11534,
-  "total_edges": 56365,
-  "elapsed_seconds": 16.95,
+  "vocab_size": 26640,
+  "total_items": 11538,
+  "total_edges": 56385,
+  "elapsed_seconds": 16.14,
   "embedding_meta": {
     "mode": "tfidf_only",
     "model": "gemini-embedding-001",

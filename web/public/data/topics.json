@@ -1020,7 +1020,7 @@
     ],
     "total_count": 956,
     "last_30_days_count": 27,
-    "prev_30_days_count": 12,
+    "prev_30_days_count": 11,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1261,9 +1261,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 763,
+    "total_count": 764,
     "last_30_days_count": 36,
-    "prev_30_days_count": 12,
+    "prev_30_days_count": 13,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1290,9 +1290,27 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 185
+      "2026": 186
     },
     "latest_news": [
+      {
+        "news_id": "20261208113947",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "環境部攜手中興大學深化跨域合作 聚焦氣候調適、資源循環及都市環境衛生生物治理",
+        "unit": "環境部化學物質管理署",
+        "summary": "為強化環境政策與學術研究的連結，環境部與國立中興大學今(8)日簽署合作備忘錄，將整合政府政策推動與大學科研能量，聚焦氣候調適、資源循環，以及都市生態與有害環境衛生生物綜合管理等議題，透過跨領域研究、技術交流及人才培育，促進科研成果實務應用，共同提升國家環境治理效能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "資源循環",
+          "化學物質與毒化物",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
+      },
       {
         "news_id": "20261207171635",
         "date": "2026-12-07",
@@ -1462,21 +1480,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
-      },
-      {
-        "news_id": "20261127194207",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "40℃高溫即時調適行動四部曲完成　環境部攜中央地方檢討成果",
-        "unit": "環境部氣候變遷署",
-        "summary": "為強化我國因應極端高溫的調適與應變能力，環境部今（27）日辦理「115年40℃高溫即時調適行動檢討會」，由環境部次長謝燕儒主持，新北市副市長劉和然、新北市政府消防局局長陳崇岳、環保局副局長朱益君出席，邀集參與演練的中央部會、新北市政府各局處、事業單位及亞東紀念醫院約100人與會，會中彙整今年研討會、兵棋推演及實兵演練成果，檢視跨機關協作缺口，作為建立高溫應變常態化機制的依據。",
-        "policy_keywords": [
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14602",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yneag0kq.5gs.jpg"
       }
     ]
   },
@@ -1493,9 +1496,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1602,
+    "total_count": 1604,
     "last_30_days_count": 26,
-    "prev_30_days_count": 17,
+    "prev_30_days_count": 19,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1522,9 +1525,44 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 197
+      "2026": 199
     },
     "latest_news": [
+      {
+        "news_id": "20261208113947",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "環境部攜手中興大學深化跨域合作 聚焦氣候調適、資源循環及都市環境衛生生物治理",
+        "unit": "環境部化學物質管理署",
+        "summary": "為強化環境政策與學術研究的連結，環境部與國立中興大學今(8)日簽署合作備忘錄，將整合政府政策推動與大學科研能量，聚焦氣候調適、資源循環，以及都市生態與有害環境衛生生物綜合管理等議題，透過跨領域研究、技術交流及人才培育，促進科研成果實務應用，共同提升國家環境治理效能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "資源循環",
+          "化學物質與毒化物",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
+      },
+      {
+        "news_id": "20261208094804",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "破獲假再利用真棄置混雜廢棄物管路土 向法院聲請沒收不肖集團不法獲利9,200萬元",
+        "unit": "環境部環境管理署",
+        "summary": "環境部環境管理署中區環境管理中心與臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之司法警察機關組成專案小組，破獲合法再利用機構假藉再利用，實則非法棄置廢棄物之環保犯罪集團。臺中地檢署近日偵結，依犯廢棄物清理法及詐欺得利等罪嫌，起訴6人及2家法人，並向法院聲請沒收高達新臺幣9,200萬餘元之犯罪所得。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
+      },
       {
         "news_id": "20261207171635",
         "date": "2026-12-07",
@@ -1682,38 +1720,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14596",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/1s04egin.esv.jpg"
-      },
-      {
-        "news_id": "20261126160042",
-        "date": "2026-11-26",
-        "roc_date": "115-11-26",
-        "title": "啟動制服循環再生案例 循環署攜手國防部與紡織產業共創循環衣流循環 採購量能達11萬件！",
-        "unit": "環境部資源循環署",
-        "summary": "環境部資源循環署11月25日舉辦「115年紡織循環推動成果說明會暨紡織循環聯盟成員大會」，表揚積極投入循環制服供應的產業夥伴。今年不僅國內循環制服年供應量能已達11萬件，循環署更跨部會攜手國防部、經濟部與產業界，啟動首波約1公噸退役軍服及寢具再生試驗，展現公私協力推動臺灣紡織循環的具體成果。",
-        "policy_keywords": [
-          "資源循環"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14591",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/h54zq4pg.wpb.jpg"
-      },
-      {
-        "news_id": "20261126142846",
-        "date": "2026-11-26",
-        "roc_date": "115-11-26",
-        "title": "歲末整理捐好袋　企業持續響應「袋袋箱傳」支持日常減塑",
-        "unit": "環境部資源循環署",
-        "summary": "環境部資源循環署推動「袋袋箱傳」二手袋循環平台，已串聯逾200個企業募集袋源與市場、商圈及鄰里店家的用袋需求，透過員工募集、分批供袋及平台媒合，讓閒置提袋重新找到使用機會。其中，聯華電子累計登錄供袋11次、募集1.4萬個；兆豐金控亦延續前期踴躍響應的成果，近期再度啟動第二波企業募袋行動，號召同仁於歲末盤點捐出好袋，展現企業持續參與日常減塑的行動力。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14590",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4vfyvqeg.cng.jpg"
       }
     ]
   },
@@ -1957,8 +1963,8 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2419,
-    "last_30_days_count": 10,
+    "total_count": 2421,
+    "last_30_days_count": 12,
     "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 34,
@@ -1986,9 +1992,42 @@
       "2023": 59,
       "2024": 82,
       "2025": 107,
-      "2026": 100
+      "2026": 102
     },
     "latest_news": [
+      {
+        "news_id": "20261208095330",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "臺中檢環警出擊 查獲非法貯存廢棄物伺機棄置犯罪集團 並向法院聲請沒收破億暴利",
+        "unit": "環境部環境管理署",
+        "summary": "環境部環境管理署中區環境管理中心，偕同臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之法務部調查局臺中市調查處與內政部警政署保安警察第七總隊第三大隊中區中隊等機關組成專案小組，透過智慧勾稽與科技監控，破獲非法廢棄物棄置集團，非法傾倒營建廢棄物及廢塑膠混合物等廢棄物於多縣市。全案經專案小組密集追查，近日由臺中地方檢察署偵結，依犯廢棄物清理法及公共危險等罪嫌起訴14人及2家法人，並查扣犯罪工具及向法院聲請沒收犯罪所得新臺幣1.1億餘元。",
+        "policy_keywords": [
+          "廢棄物與環保犯罪",
+          "環境執法與稽查"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14656",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnnsrou5.fa5.jpg"
+      },
+      {
+        "news_id": "20261208094804",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "破獲假再利用真棄置混雜廢棄物管路土 向法院聲請沒收不肖集團不法獲利9,200萬元",
+        "unit": "環境部環境管理署",
+        "summary": "環境部環境管理署中區環境管理中心與臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之司法警察機關組成專案小組，破獲合法再利用機構假藉再利用，實則非法棄置廢棄物之環保犯罪集團。臺中地檢署近日偵結，依犯廢棄物清理法及詐欺得利等罪嫌，起訴6人及2家法人，並向法院聲請沒收高達新臺幣9,200萬餘元之犯罪所得。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
+      },
       {
         "news_id": "20261207093233",
         "date": "2026-12-07",
@@ -2149,42 +2188,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14537",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14486",
-        "date": "2026-11-11",
-        "roc_date": "115-11-11",
-        "title": "呼應COP31零廢棄議題　臺灣分享2050循環經濟三大目標",
-        "unit": "環境部資源循環署",
-        "summary": "環境部今（11）日下午舉辦「2026臺灣循環經濟與氣候行動國際論壇」，為環境部響應COP31系列活動的第3場。COP31將「零廢棄」列為行動議程主題之一，聚焦如何透過循環經濟減少廢棄物及相關溫室氣體排放。環境部部長彭啓明致詞以「從氣候行動到循環轉型：打造臺灣循環經濟新競爭力」為題，分享臺灣減碳成果與循環經濟政策方向。論壇並分享臺灣2050循環經濟三大目標，包括提高資源生產力、降低人均物質消費量及擴大再生材料使用。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14486",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14450",
-        "date": "2026-11-09",
-        "roc_date": "115-11-09",
-        "title": "環境部公告修正「一般廢棄物清除處理方式」公告事項附表一廚餘再利用管理方式",
-        "unit": "環境部環境管理署",
-        "summary": "為配合農業部將集中供膳之學校、國防部所屬軍事及軍事教育機關、法務部所屬矯正機關產生之廚餘，納為動物性循環原料，環境部公告修正「一般廢棄物清除處理方式」公告事項附表一，增訂廚餘再利用於動物飼料原料用途者，應依飼料管理法相關規定辦理；再利用於動物性循環原料者，其清除機構及再利用機構應每日作成營運紀錄，再利用機構之營運紀錄及相關證明文件應妥善保存5年，不適用一般廢棄物回收清除處理辦法第34條第3項規定，以周延實務管理需求，掌握廚餘來源及流向。\n本次修正公告已依行政程序法完成草案預告、研商等行政程序，相關資料詳細內容請參閱本新聞附加檔案，或至行政院公報資訊網([https://gazette.nat.gov.tw/egFront/](https://gazette.nat.gov.tw/egFront/))下載，歡迎各界瀏覽參閱。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14450",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -2450,8 +2453,8 @@
       "地下水",
       "污水"
     ],
-    "total_count": 2415,
-    "last_30_days_count": 13,
+    "total_count": 2416,
+    "last_30_days_count": 14,
     "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 30,
@@ -2479,9 +2482,25 @@
       "2023": 41,
       "2024": 53,
       "2025": 70,
-      "2026": 68
+      "2026": 69
     },
     "latest_news": [
+      {
+        "news_id": "20261208110029",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "從源頭水庫到家戶　環境部一條龍把關飲用水安全",
+        "unit": "環境部水質保護司",
+        "summary": "為讓國人掌握飲用水把關全貌，環境部今(7)日公開從「水庫、取水口、河川、淨水場至配水端」之一條龍長期水質監測成果。科學數據顯示，我國水庫水質穩定、河川水質大幅改善，自來水合格率逾99%，新興污染物濃度亦遠低於國際健康限值，全民飲用水安全無虞。",
+        "policy_keywords": [
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14657",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/n5sytv15.ks4.png"
+      },
       {
         "news_id": "20261207093233",
         "date": "2026-12-07",
@@ -2640,23 +2659,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14562",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/idu5ezic.qit.jpg"
-      },
-      {
-        "news_id": "20261123150624",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "臺灣環保技術輸出新里程碑！ 臺菲簽署土水合作備忘錄 打造綠色技術「國際通行證」",
-        "unit": "環境部環境管理署",
-        "summary": "臺灣環保技術國際合作再傳捷報！為協助國內優質環境科技拓展東南亞市場，環境部特別邀請菲律賓科技部工業技術發展研究院(ITDI)代表團來臺，於11月2日至6日展開為期一週的「2026臺菲土壤及地下水環境技術合作與交流活動」，並於11月5日在環境部完成「臺菲土壤及地下水保護技術暨科學合作瞭解備忘錄（MOU）」簽署儀式，讓臺灣環保技術輸出邁入新的里程碑。",
-        "policy_keywords": [
-          "水質保護",
-          "土壤及地下水",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14561",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/cpb3tkdc.5uh.jpg"
       }
     ]
   },
@@ -3090,9 +3092,9 @@
       "石綿",
       "PFAS"
     ],
-    "total_count": 626,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 3,
+    "total_count": 628,
+    "last_30_days_count": 8,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 8,
       "2002": 6,
@@ -3119,9 +3121,43 @@
       "2023": 22,
       "2024": 37,
       "2025": 30,
-      "2026": 46
+      "2026": 48
     },
     "latest_news": [
+      {
+        "news_id": "20261208113947",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "環境部攜手中興大學深化跨域合作 聚焦氣候調適、資源循環及都市環境衛生生物治理",
+        "unit": "環境部化學物質管理署",
+        "summary": "為強化環境政策與學術研究的連結，環境部與國立中興大學今(8)日簽署合作備忘錄，將整合政府政策推動與大學科研能量，聚焦氣候調適、資源循環，以及都市生態與有害環境衛生生物綜合管理等議題，透過跨領域研究、技術交流及人才培育，促進科研成果實務應用，共同提升國家環境治理效能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "資源循環",
+          "化學物質與毒化物",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
+      },
+      {
+        "news_id": "20261208110029",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "從源頭水庫到家戶　環境部一條龍把關飲用水安全",
+        "unit": "環境部水質保護司",
+        "summary": "為讓國人掌握飲用水把關全貌，環境部今(7)日公開從「水庫、取水口、河川、淨水場至配水端」之一條龍長期水質監測成果。科學數據顯示，我國水庫水質穩定、河川水質大幅改善，自來水合格率逾99%，新興污染物濃度亦遠低於國際健康限值，全民飲用水安全無虞。",
+        "policy_keywords": [
+          "水質保護",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14657",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/n5sytv15.ks4.png"
+      },
       {
         "news_id": "20261207093233",
         "date": "2026-12-07",
@@ -3257,38 +3293,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14435",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14365",
-        "date": "2026-10-28",
-        "roc_date": "115-10-28",
-        "title": "環境部舉辦「115年度全國環境事故案例研討會」 強化聯防體系與智慧科技防救災量能",
-        "unit": "環境部化學物質管理署",
-        "summary": "",
-        "policy_keywords": [
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14365",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14352",
-        "date": "2026-10-22",
-        "roc_date": "115-10-22",
-        "title": "限量好康看過來 環境部推淨零綠領加值專案 過關即通識級應變人員享考照半價優惠",
-        "unit": "環境部化學物質管理署",
-        "summary": "",
-        "policy_keywords": [
-          "淨零轉型",
-          "化學物質與毒化物",
-          "環境教育與綠領人才"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14352",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3305,9 +3309,9 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1063,
-    "last_30_days_count": 16,
-    "prev_30_days_count": 15,
+    "total_count": 1064,
+    "last_30_days_count": 17,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3334,9 +3338,27 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 106
+      "2026": 107
     },
     "latest_news": [
+      {
+        "news_id": "20261208113947",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "環境部攜手中興大學深化跨域合作 聚焦氣候調適、資源循環及都市環境衛生生物治理",
+        "unit": "環境部化學物質管理署",
+        "summary": "為強化環境政策與學術研究的連結，環境部與國立中興大學今(8)日簽署合作備忘錄，將整合政府政策推動與大學科研能量，聚焦氣候調適、資源循環，以及都市生態與有害環境衛生生物綜合管理等議題，透過跨領域研究、技術交流及人才培育，促進科研成果實務應用，共同提升國家環境治理效能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "資源循環",
+          "化學物質與毒化物",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
+      },
       {
         "news_id": "20261207171635",
         "date": "2026-12-07",
@@ -3510,27 +3532,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14540",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/li452ghb.zcv.jpg"
-      },
-      {
-        "news_id": "20261121090641",
-        "date": "2026-11-21",
-        "roc_date": "115-11-21",
-        "title": "呼應 COP31 零廢棄主題 臺灣強化與各國循環經濟合作",
-        "unit": "環境部資源循環署",
-        "summary": "第31屆聯合國氣候變化綱要公約締約方大會（COP31）落幕，主辦國土耳其將「零廢棄」（Zero Waste）與循環經濟列為全球氣候行動的重要主題。環境部長彭啓明今（21）日表示，臺灣高度重視COP31所倡議的零廢棄與循環經濟方向，並將資源循環視為推動淨零轉型、強化資源安全及產業競爭力的重要策略。臺灣不僅將持續深化國內循環經濟政策，也願意分享多年累積的資源回收、技術創新及產業發展經驗，積極與國際夥伴合作，共同推動循環材料應用及跨境循環供應鏈，讓循環經濟成為全球氣候行動與綠色成長的新動力。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "綠色消費與標章",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14539",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -4011,8 +4012,8 @@
       "檢警環",
       "移送法辦"
     ],
-    "total_count": 1859,
-    "last_30_days_count": 2,
+    "total_count": 1861,
+    "last_30_days_count": 4,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 28,
@@ -4040,9 +4041,42 @@
       "2023": 56,
       "2024": 44,
       "2025": 56,
-      "2026": 49
+      "2026": 51
     },
     "latest_news": [
+      {
+        "news_id": "20261208095330",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "臺中檢環警出擊 查獲非法貯存廢棄物伺機棄置犯罪集團 並向法院聲請沒收破億暴利",
+        "unit": "環境部環境管理署",
+        "summary": "環境部環境管理署中區環境管理中心，偕同臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之法務部調查局臺中市調查處與內政部警政署保安警察第七總隊第三大隊中區中隊等機關組成專案小組，透過智慧勾稽與科技監控，破獲非法廢棄物棄置集團，非法傾倒營建廢棄物及廢塑膠混合物等廢棄物於多縣市。全案經專案小組密集追查，近日由臺中地方檢察署偵結，依犯廢棄物清理法及公共危險等罪嫌起訴14人及2家法人，並查扣犯罪工具及向法院聲請沒收犯罪所得新臺幣1.1億餘元。",
+        "policy_keywords": [
+          "廢棄物與環保犯罪",
+          "環境執法與稽查"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14656",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnnsrou5.fa5.jpg"
+      },
+      {
+        "news_id": "20261208094804",
+        "date": "2026-12-08",
+        "roc_date": "115-12-08",
+        "title": "破獲假再利用真棄置混雜廢棄物管路土 向法院聲請沒收不肖集團不法獲利9,200萬元",
+        "unit": "環境部環境管理署",
+        "summary": "環境部環境管理署中區環境管理中心與臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之司法警察機關組成專案小組，破獲合法再利用機構假藉再利用，實則非法棄置廢棄物之環保犯罪集團。臺中地檢署近日偵結，依犯廢棄物清理法及詐欺得利等罪嫌，起訴6人及2家法人，並向法院聲請沒收高達新臺幣9,200萬餘元之犯罪所得。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
+      },
       {
         "news_id": "20261130140852",
         "date": "2026-11-30",
@@ -4171,40 +4205,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14156",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14030",
-        "date": "2026-09-01",
-        "roc_date": "115-09-01",
-        "title": "環境管理署科技執法 查獲烤漆廠排放甲苯超標16倍 並沒收犯罪所得5,900餘萬元",
-        "unit": "環境部環境管理署",
-        "summary": "環境部環境管理署中區環境管理中心運用智能分析及監控，發現臺中市某大型建材烤漆業者，有不當排放揮發性有機物廢氣並逃漏繳空氣污染防制費情事，經報請臺灣臺中地方檢察署偵辦，近期偵結，以犯空氣污染防制法申報不實及刑法詐欺得利等罪，將包含法人在內共3人提起公訴，並向法院聲請沒收犯罪所得新臺幣5,900餘萬元。",
-        "policy_keywords": [
-          "廢棄物與環保犯罪",
-          "空氣品質",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14030",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14003",
-        "date": "2026-08-27",
-        "roc_date": "115-08-27",
-        "title": "環境盃AI大賽圓滿落幕 12強歷經極限實作展現智慧治理即戰力",
-        "unit": "環境部環境資訊科技司",
-        "summary": "環境稽查人員在成堆的廢棄物聯單中眼花撩亂？水質比對資料龐雜到比考大學還繁複？這些第一線環境守護者的行政痛點，如今有了最強的「科技神隊友」！環境部今（26）日舉行「115年環境盃AI創新應用大賽」決審，從12強團隊正式揭曉獲獎團隊。環境部長彭啓明特別強調，政府推動AI不是為了秀酷炫技術，而是讓它當業務助手，把時間省下來做主動化的環境治理工作！",
-        "policy_keywords": [
-          "廢棄物與環保犯罪",
-          "水質保護",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14003",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -4467,8 +4467,8 @@
       "能源化"
     ],
     "total_count": 411,
-    "last_30_days_count": 10,
-    "prev_30_days_count": 4,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 3,
       "2002": 2,
