@@ -55,18 +55,18 @@
       "name": "污染防制",
       "kind": "group",
       "category": "污染防制",
-      "value": 5116,
-      "last30": 38,
-      "delta30": 31
+      "value": 5117,
+      "last30": 39,
+      "delta30": 32
     },
     {
       "id": "group:governance",
       "name": "治理與制度",
       "kind": "group",
       "category": "治理與制度",
-      "value": 2835,
-      "last30": 39,
-      "delta30": 31
+      "value": 2836,
+      "last30": 40,
+      "delta30": 32
     },
     {
       "id": "group:society",
@@ -214,10 +214,10 @@
       "kind": "topic",
       "category": "污染防制",
       "description": "水污染防治、河川污染、飲用水、放流水與水質監測。",
-      "value": 2416,
-      "last30": 14,
-      "delta30": 12,
-      "pct30": 600.0,
+      "value": 2417,
+      "last30": 15,
+      "delta30": 13,
+      "pct30": 650.0,
       "url": "/topics/water_quality"
     },
     {
@@ -305,10 +305,10 @@
       "kind": "topic",
       "category": "治理與制度",
       "description": "稽查、督察、裁罰、罰鍰、違規與檢警環合作。",
-      "value": 1861,
-      "last30": 4,
-      "delta30": -1,
-      "pct30": -20.0,
+      "value": 1862,
+      "last30": 5,
+      "delta30": 0,
+      "pct30": 0.0,
       "url": "/topics/enforcement"
     },
     {
@@ -590,7 +590,7 @@
     {
       "source": "topic:resource_circulation",
       "target": "topic:waste_crime",
-      "weight": 2090.0,
+      "weight": 2090.3,
       "cooccurrence": 887,
       "kind": "semantic"
     },
@@ -604,15 +604,15 @@
     {
       "source": "topic:soil_groundwater",
       "target": "topic:water_quality",
-      "weight": 999.7,
+      "weight": 999.8,
       "cooccurrence": 447,
       "kind": "semantic"
     },
     {
       "source": "topic:enforcement",
       "target": "topic:water_quality",
-      "weight": 918.0,
-      "cooccurrence": 385,
+      "weight": 920.0,
+      "cooccurrence": 386,
       "kind": "semantic"
     },
     {
@@ -639,7 +639,7 @@
     {
       "source": "topic:enforcement",
       "target": "topic:resource_circulation",
-      "weight": 475.2,
+      "weight": 475.3,
       "cooccurrence": 206,
       "kind": "semantic"
     },
@@ -653,7 +653,7 @@
     {
       "source": "topic:environmental_education",
       "target": "topic:net_zero_transition",
-      "weight": 452.1,
+      "weight": 452.3,
       "cooccurrence": 210,
       "kind": "semantic"
     },
@@ -849,7 +849,7 @@
     {
       "source": "topic:environmental_education",
       "target": "topic:resource_circulation",
-      "weight": 121.7,
+      "weight": 121.8,
       "cooccurrence": 54,
       "kind": "semantic"
     },

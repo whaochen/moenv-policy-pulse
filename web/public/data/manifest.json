@@ -1,12 +1,12 @@
 {
-  "total_news": 11538,
-  "total_relation_edges": 56385,
+  "total_news": 11539,
+  "total_relation_edges": 56390,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
   "date_end": "2026-12-08",
-  "updated_at": "2026-12-08T15:40:38+08:00",
-  "dataset_version": "aa0e5469182481ce",
-  "dataset_sha256": "aa0e5469182481cedc05352d7b6ae29a67f0127cf540b6992045c377cab50858",
+  "updated_at": "2026-12-08T22:29:57+08:00",
+  "dataset_version": "54a18b91ef94bd96",
+  "dataset_sha256": "54a18b91ef94bd96cd90eaede8b89c32599cf49c23b0165a953a3f7d6071fd7b",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,27 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 70,
+  "last_30_days_count": 71,
   "prev_30_days_count": 54,
-  "last_30_days_delta": 16,
-  "last_30_days_pct": 29.6,
+  "last_30_days_delta": 17,
+  "last_30_days_pct": 31.5,
   "latest_news": [
+    {
+      "news_id": "20261208151952",
+      "date": "2026-12-08",
+      "roc_date": "115-12-08",
+      "title": "電鍍業者排放有害健康物質超標廢水 環管署移送嚴懲",
+      "unit": "環境部環境管理署",
+      "summary": "環境管理署加強查核南部地區從事電鍍及金屬表面加工業者，查獲高雄市湖內區某電鍍公司排放含有害健康物質硝酸鹽氮電鍍廢水，檢驗結果超過放流水標準，且未依廢水排放地面水體許可證運作，私自不定時不定量添加脫硝劑以規避查驗，嚴重違反水污染防治法第7條第1項、第14條第1項規定，依法可處 6 萬元以上 2,000 萬元以下罰鍰，並依涉犯同法第36條第1項刑責規定移送偵辦，經審理後法院判處該電鍍公司罰金新臺幣20萬元，公司負責人判處6個月有期徒刑，現場主管及廢水處理專責人員則判處5個月有期徒刑。",
+      "policy_keywords": [
+        "水質保護",
+        "環境執法與稽查"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14659",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/woayluyi.g35.JPG"
+    },
     {
       "news_id": "20261208113947",
       "date": "2026-12-08",
@@ -196,25 +212,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14648",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/izcmde0k.jt4.jpg"
-    },
-    {
-      "news_id": "20261204181428",
-      "date": "2026-12-04",
-      "roc_date": "115-12-04",
-      "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
-      "unit": "環境部國家環境研究院",
-      "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "水質保護",
-        "環評制度",
-        "環境教育與綠領人才",
-        "國際環境合作"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
     }
   ]
 }

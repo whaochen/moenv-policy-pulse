@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:40:38+08:00",
+  "updated_at": "2026-12-08T22:29:57+08:00",
   "yearly_totals": [
     {
       "year": "2001",
@@ -103,7 +103,7 @@
     },
     {
       "year": "2026",
-      "count": 646
+      "count": 647
     }
   ],
   "topic_yearly_matrix": {
@@ -496,7 +496,7 @@
           41,
           53,
           70,
-          69
+          70
         ]
       },
       {
@@ -727,7 +727,7 @@
           56,
           44,
           56,
-          51
+          52
         ]
       },
       {
@@ -803,10 +803,10 @@
     "window_end": "2026-12-08",
     "prev_start": "2026-10-10",
     "prev_end": "2026-11-08",
-    "current_total": 70,
+    "current_total": 71,
     "previous_total": 54,
-    "delta": 16,
-    "pct_change": 29.6,
+    "delta": 17,
+    "pct_change": 31.5,
     "topics": [
       {
         "slug": "climate_adaptation",
@@ -857,10 +857,10 @@
         "slug": "water_quality",
         "title": "水質保護",
         "group": "污染防制",
-        "current": 14,
+        "current": 15,
         "previous": 2,
-        "delta": 12,
-        "pct_change": 600.0
+        "delta": 13,
+        "pct_change": 650.0
       },
       {
         "slug": "ghg_inventory",
@@ -944,6 +944,15 @@
         "pct_change": 16.7
       },
       {
+        "slug": "enforcement",
+        "title": "環境執法與稽查",
+        "group": "治理與制度",
+        "current": 5,
+        "previous": 5,
+        "delta": 0,
+        "pct_change": 0.0
+      },
+      {
         "slug": "green_consumption",
         "title": "綠色消費與標章",
         "group": "社會溝通與人才",
@@ -960,15 +969,6 @@
         "previous": 0,
         "delta": 4,
         "pct_change": 100.0
-      },
-      {
-        "slug": "enforcement",
-        "title": "環境執法與稽查",
-        "group": "治理與制度",
-        "current": 4,
-        "previous": 5,
-        "delta": -1,
-        "pct_change": -20.0
       },
       {
         "slug": "voluntary_reduction",
@@ -1028,7 +1028,7 @@
       {
         "week_start": "2026-12-02",
         "week_end": "2026-12-08",
-        "count": 15
+        "count": 16
       }
     ]
   },
@@ -1044,7 +1044,7 @@
       },
       {
         "unit": "環境部環境管理署",
-        "count": 100
+        "count": 101
       },
       {
         "unit": "環境部國家環境研究院",
@@ -1130,7 +1130,7 @@
       },
       {
         "unit": "環境部環境管理署",
-        "count": 353
+        "count": 354
       },
       {
         "unit": "行政院環境保護署環管處",
