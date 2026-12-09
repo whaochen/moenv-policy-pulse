@@ -1,12 +1,12 @@
 {
-  "total_news": 11539,
-  "total_relation_edges": 56390,
+  "total_news": 11541,
+  "total_relation_edges": 56401,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-08",
-  "updated_at": "2026-12-08T22:29:57+08:00",
-  "dataset_version": "54a18b91ef94bd96",
-  "dataset_sha256": "54a18b91ef94bd96cd90eaede8b89c32599cf49c23b0165a953a3f7d6071fd7b",
+  "date_end": "2026-12-09",
+  "updated_at": "2026-12-10T00:48:57+08:00",
+  "dataset_version": "6fdcfd4656a83d70",
+  "dataset_sha256": "6fdcfd4656a83d70d486947b90af546dc6cf35af071c346ff53d3ded6df3ba2c",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,32 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 71,
-  "prev_30_days_count": 54,
-  "last_30_days_delta": 17,
-  "last_30_days_pct": 31.5,
+  "last_30_days_count": 69,
+  "prev_30_days_count": 58,
+  "last_30_days_delta": 11,
+  "last_30_days_pct": 19.0,
   "latest_news": [
+    {
+      "news_id": "20261209175229",
+      "date": "2026-12-09",
+      "roc_date": "115-12-09",
+      "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+      "unit": "環境部綜合規劃司",
+      "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "氣候變遷與調適",
+        "資源循環",
+        "綠色消費與標章",
+        "ESG與永續金融",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+    },
     {
       "news_id": "20261208151952",
       "date": "2026-12-08",
@@ -125,6 +146,23 @@
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
     },
     {
+      "news_id": "20261209175011",
+      "date": "2026-12-07",
+      "roc_date": "115-12-07",
+      "title": "跨部會攜手推動環境教育，讓永續走進全民日常！",
+      "unit": "環境部環境保護司",
+      "summary": "12月7日，環境部舉辦114年「國家環境教育行動方案執行成果」績效評比頒獎典禮，由彭啓明部長表揚15個績優部會，共頒發18個獎項！",
+      "policy_keywords": [
+        "淨零轉型",
+        "氣候變遷與調適",
+        "環境教育與綠領人才"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14671",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/rdr3k2xj.zo2.jpg"
+    },
+    {
       "news_id": "20261207171635",
       "date": "2026-12-07",
       "roc_date": "115-12-07",
@@ -178,40 +216,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650",
       "source_url_status": "",
       "attach_url": ""
-    },
-    {
-      "news_id": "20261205160746",
-      "date": "2026-12-06",
-      "roc_date": "115-12-06",
-      "title": "國環院響應「世界土壤日」！ 15年培育逾千名「土地偵探」",
-      "unit": "環境部國家環境研究院",
-      "summary": "每年的12月5日是「世界土壤日」(World Soil Day)，為響應其倡導土壤資源的永續管理的核心宗旨，國家環境研究院（國環院）自100年起開辦「土壤污染評估調查人員」訓練，迄今已有超過1,100人取得合格證書。這群如同「土地偵探」的專業人員，從土地使用歷史、工廠製程及現場跡證中尋找污染線索，為土地進行健康檢查。",
-      "policy_keywords": [
-        "空氣品質",
-        "水質保護",
-        "土壤及地下水",
-        "環境教育與綠領人才"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14649",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/r50ggok0.faw.JPG"
-    },
-    {
-      "news_id": "20261205134420",
-      "date": "2026-12-05",
-      "roc_date": "115-12-05",
-      "title": "撿垃圾也能代表臺灣出國比賽！ 環境部長攜手運動部長李洋、對決有氧天王潘若迪、大霈",
-      "unit": "環境部環境保護司",
-      "summary": "「PICK UP全臺淨走」示範友誼賽今(5)日在臺北市西本願寺廣場熱血登場，由環境部長彭啓明、運動部長李洋、外交部次長吳志中、歐洲經貿辦事處谷力哲處長及國際扶輪3522地區總監龍明道等人組隊參賽，並由活動大使李霈瑜與藝人潘若迪帶領隊伍約走上街頭，將撿拾垃圾與日常步行，轉化為兼具健康與永續的全民運動。",
-      "policy_keywords": [
-        "廢棄物與環保犯罪",
-        "國際環境合作"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14648",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/izcmde0k.jt4.jpg"
     }
   ]
 }

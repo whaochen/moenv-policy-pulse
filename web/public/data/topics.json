@@ -771,8 +771,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 444,
-    "last_30_days_count": 12,
+    "total_count": 445,
+    "last_30_days_count": 13,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 1,
@@ -800,9 +800,30 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 34
+      "2026": 35
     },
     "latest_news": [
+      {
+        "news_id": "20261209175229",
+        "date": "2026-12-09",
+        "roc_date": "115-12-09",
+        "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+        "unit": "環境部綜合規劃司",
+        "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "綠色消費與標章",
+          "ESG與永續金融",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -984,24 +1005,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14528",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kmzt00fp.uql.jpg"
-      },
-      {
-        "news_id": "14489",
-        "date": "2026-11-12",
-        "roc_date": "115-11-12",
-        "title": "接軌《巴黎協定》，環境部預告訂定「國外減量額度認可準則」草案",
-        "unit": "環境部氣候變遷署",
-        "summary": "臺灣已進入「碳排有價」時代！依據氣候變遷因應法第27條規定，企業以國外溫室氣體減量額度來扣抵國內碳費或總量管制義務，必須符合環境部所訂定之認可準則，爰環境部於今(12)日預告訂定「國外減量額度認可準則」草案。",
-        "policy_keywords": [
-          "碳費徵收",
-          "溫室氣體盤查登錄",
-          "氣候變遷與調適",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14489",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1018,8 +1021,8 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 956,
-    "last_30_days_count": 27,
+    "total_count": 958,
+    "last_30_days_count": 29,
     "prev_30_days_count": 11,
     "yearly_counts": {
       "2001": 0,
@@ -1047,9 +1050,47 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 178
+      "2026": 180
     },
     "latest_news": [
+      {
+        "news_id": "20261209175229",
+        "date": "2026-12-09",
+        "roc_date": "115-12-09",
+        "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+        "unit": "環境部綜合規劃司",
+        "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "綠色消費與標章",
+          "ESG與永續金融",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+      },
+      {
+        "news_id": "20261209175011",
+        "date": "2026-12-07",
+        "roc_date": "115-12-07",
+        "title": "跨部會攜手推動環境教育，讓永續走進全民日常！",
+        "unit": "環境部環境保護司",
+        "summary": "12月7日，環境部舉辦114年「國家環境教育行動方案執行成果」績效評比頒獎典禮，由彭啓明部長表揚15個績優部會，共頒發18個獎項！",
+        "policy_keywords": [
+          "淨零轉型",
+          "氣候變遷與調適",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14671",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/rdr3k2xj.zo2.jpg"
+      },
       {
         "news_id": "20261207171635",
         "date": "2026-12-07",
@@ -1207,43 +1248,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14573",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/deusdzd2.aqq.jpg"
-      },
-      {
-        "news_id": "20261124175051",
-        "date": "2026-11-24",
-        "roc_date": "115-11-24",
-        "title": "環境部與BSI深化交流　推動臺灣產業接軌國際減碳標準",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部長彭啓明於二十四日會見英國標準協會(BSI)全球驗證部門總裁Harold Pradal，BSI為全球首家國家級標準機構，也是國際標準組織(ISO)的創始成員之一。本次會晤，雙方就去碳電力認定、碳捕捉與封存(CCS)、永續金融及人工智慧(AI)環境影響等新興永續議題深入交流。彭部長表示，未來將與BSI保持密切聯繫，借重其國際標準制定及推動經驗，協助臺灣產業接軌國際，兼顧產業競爭力與淨零永續發展。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14572",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "20261123193317",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "環境部表揚空品淨化區優良認養單位，凝聚公私協力，共同推動國土綠蔭！",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（23）日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會及「115年度空氣品質淨化區優良認養單位頒獎典禮」，由部長彭啓明主持，邀集地方環保局、評審委員及認養單位等線上線下共226人與會，聚焦都市林政策、樹木養護及木質資源循環等議題。環境部期盼以既有空品淨化區為基礎，串聯地方政府、企業與社區資源，將單點綠地擴展為兼具降溫、生態與休憩功能的綠色網絡，強化城市氣候韌性。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "環境教育與綠領人才",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
       }
     ]
   },
@@ -1261,9 +1265,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 764,
-    "last_30_days_count": 36,
-    "prev_30_days_count": 13,
+    "total_count": 766,
+    "last_30_days_count": 37,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1290,9 +1294,30 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 186
+      "2026": 188
     },
     "latest_news": [
+      {
+        "news_id": "20261209175229",
+        "date": "2026-12-09",
+        "roc_date": "115-12-09",
+        "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+        "unit": "環境部綜合規劃司",
+        "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "綠色消費與標章",
+          "ESG與永續金融",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+      },
       {
         "news_id": "20261208113947",
         "date": "2026-12-08",
@@ -1310,6 +1335,23 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
+      },
+      {
+        "news_id": "20261209175011",
+        "date": "2026-12-07",
+        "roc_date": "115-12-07",
+        "title": "跨部會攜手推動環境教育，讓永續走進全民日常！",
+        "unit": "環境部環境保護司",
+        "summary": "12月7日，環境部舉辦114年「國家環境教育行動方案執行成果」績效評比頒獎典禮，由彭啓明部長表揚15個績優部會，共頒發18個獎項！",
+        "policy_keywords": [
+          "淨零轉型",
+          "氣候變遷與調適",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14671",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/rdr3k2xj.zo2.jpg"
       },
       {
         "news_id": "20261207171635",
@@ -1443,43 +1485,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
-      },
-      {
-        "news_id": "20261130110433",
-        "date": "2026-11-30",
-        "roc_date": "115-11-30",
-        "title": "2026世界土壤日 讓「土地鬆口氣 環境、糧食更給力！」",
-        "unit": "環境部環境管理署",
-        "summary": "為提升民眾對土壤保護的認識，環境部環境管理署配合115年12月5日世界土壤日(World Soil Day, WSD)，於12月1日至5日在「土淨水清」臉書粉絲專頁辦理系列活動，今年首度推出「走到戶外為土壤比讚」拍照任務，搭配歷年辦理的「土壤知識有獎問答」，邀請民眾透過拍照親近土壤，並藉由答題增進知識，完成指定任務還有機會抽中環保綠點。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "水質保護"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14604",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zaa2iu4w.s3x.jpg"
-      },
-      {
-        "news_id": "20261130091349",
-        "date": "2026-11-30",
-        "roc_date": "115-11-30",
-        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
-        "unit": "環境部環境資訊科技司",
-        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
-        "policy_keywords": [
-          "碳費徵收",
-          "氣候變遷與調適",
-          "資源循環",
-          "減塑與一次用產品",
-          "空氣品質",
-          "水質保護",
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
       }
     ]
   },
@@ -1496,9 +1501,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1604,
+    "total_count": 1605,
     "last_30_days_count": 26,
-    "prev_30_days_count": 19,
+    "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1525,9 +1530,30 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 199
+      "2026": 200
     },
     "latest_news": [
+      {
+        "news_id": "20261209175229",
+        "date": "2026-12-09",
+        "roc_date": "115-12-09",
+        "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+        "unit": "環境部綜合規劃司",
+        "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "綠色消費與標章",
+          "ESG與永續金融",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+      },
       {
         "news_id": "20261208113947",
         "date": "2026-12-08",
@@ -1702,24 +1728,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
-      },
-      {
-        "news_id": "20261127111107",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "全國景觀園藝產學界連署力挺國土綠蔭政策 環境部攜手專業打造氣候韌性城市",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部26日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環說明會」，由部長彭啓明主持，總統府資政吳晟出席。會中獲全國景觀及園藝相關公協會、學會、聯合會及10所大專院校景觀相關學系共同連署支持國家都市林政策，現場共121名產學代表與會，就都市綠蔭建置、樹木健康管理、專業技術及木質資源循環等議題深度交流，期整合產業實務經驗，全面提升都市林經營品質。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14596",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/1s04egin.esv.jpg"
       }
     ]
   },
@@ -1964,8 +1972,8 @@
       "有害廢棄物"
     ],
     "total_count": 2421,
-    "last_30_days_count": 12,
-    "prev_30_days_count": 8,
+    "last_30_days_count": 11,
+    "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -2209,8 +2217,8 @@
       "移動污染源"
     ],
     "total_count": 1579,
-    "last_30_days_count": 12,
-    "prev_30_days_count": 1,
+    "last_30_days_count": 11,
+    "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 36,
       "2002": 20,
@@ -3308,9 +3316,9 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1064,
+    "total_count": 1065,
     "last_30_days_count": 17,
-    "prev_30_days_count": 14,
+    "prev_30_days_count": 15,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3337,7 +3345,7 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 107
+      "2026": 108
     },
     "latest_news": [
       {
@@ -3357,6 +3365,23 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
+      },
+      {
+        "news_id": "20261209175011",
+        "date": "2026-12-07",
+        "roc_date": "115-12-07",
+        "title": "跨部會攜手推動環境教育，讓永續走進全民日常！",
+        "unit": "環境部環境保護司",
+        "summary": "12月7日，環境部舉辦114年「國家環境教育行動方案執行成果」績效評比頒獎典禮，由彭啓明部長表揚15個績優部會，共頒發18個獎項！",
+        "policy_keywords": [
+          "淨零轉型",
+          "氣候變遷與調適",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14671",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/rdr3k2xj.zo2.jpg"
       },
       {
         "news_id": "20261207171635",
@@ -3513,24 +3538,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14535",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yd1z3p3l.wkk.jpeg"
-      },
-      {
-        "news_id": "20261121180111",
-        "date": "2026-11-21",
-        "roc_date": "115-11-21",
-        "title": "環境部舉辦「企業ESG人才培育」階段實習成果分享會 攜手青年企業共創永續新亮點",
-        "unit": "環境部環境保護司",
-        "summary": "為回應全球淨零轉型與ESG發展趨勢，環境部積極推動「企業ESG人才培育計畫」，並於今（21）日舉辦「青年企業實習：階段實習成果分享會」。本次活動以「企業 × 青年 × 永續行動」為核心理念，邀請參與企業代表與青年齊聚一堂，展示青年提早進入企業實習的豐碩成果。",
-        "policy_keywords": [
-          "淨零轉型",
-          "環境教育與綠領人才",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14540",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/li452ghb.zcv.jpg"
       }
     ]
   },
@@ -3547,8 +3554,8 @@
       "淨零綠生活",
       "友善食力"
     ],
-    "total_count": 376,
-    "last_30_days_count": 5,
+    "total_count": 377,
+    "last_30_days_count": 6,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 5,
@@ -3576,9 +3583,30 @@
       "2023": 20,
       "2024": 20,
       "2025": 36,
-      "2026": 48
+      "2026": 49
     },
     "latest_news": [
+      {
+        "news_id": "20261209175229",
+        "date": "2026-12-09",
+        "roc_date": "115-12-09",
+        "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+        "unit": "環境部綜合規劃司",
+        "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "綠色消費與標章",
+          "ESG與永續金融",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+      },
       {
         "news_id": "20261127160741",
         "date": "2026-11-27",
@@ -3735,22 +3763,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14332",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14318",
-        "date": "2026-10-17",
-        "roc_date": "115-10-17",
-        "title": "時空藝陣熱鬧登場！ 來大稻埕尋寶、找小人體驗淨零綠生活",
-        "unit": "環境部環境保護司",
-        "summary": "環境部跨界結合「2026大稻埕國際藝術節」推出「大稻埕綠生活漫遊」系列活動，於今(17)日配合「時空藝陣1920變裝遊行」熱鬧登場！活動吸引民眾換上可愛復古裝扮走入街區，享受大稻埕獨特的文化氛圍，同時參與綠食飯桌拼圖尋寶、逛遊「可愛臺灣・綠生活營業中」社會創新成果展，將「淨零綠生活」理念透過吃喝玩樂，自然地融入週末休閒與日常消費中。",
-        "policy_keywords": [
-          "淨零轉型",
-          "綠色消費與標章"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14318",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3770,8 +3782,8 @@
       "國際研討會"
     ],
     "total_count": 510,
-    "last_30_days_count": 27,
-    "prev_30_days_count": 3,
+    "last_30_days_count": 26,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -4222,8 +4234,8 @@
       "金融資源",
       "永續長"
     ],
-    "total_count": 52,
-    "last_30_days_count": 7,
+    "total_count": 53,
+    "last_30_days_count": 8,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 0,
@@ -4251,9 +4263,30 @@
       "2023": 3,
       "2024": 6,
       "2025": 5,
-      "2026": 25
+      "2026": 26
     },
     "latest_news": [
+      {
+        "news_id": "20261209175229",
+        "date": "2026-12-09",
+        "roc_date": "115-12-09",
+        "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+        "unit": "環境部綜合規劃司",
+        "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "綠色消費與標章",
+          "ESG與永續金融",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -4431,23 +4464,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14180",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14148",
-        "date": "2026-09-21",
-        "roc_date": "115-09-21",
-        "title": "環境部串聯企業分享低碳辦公解方　「淨零綠生活大聯盟」打造職場永續新日常！",
-        "unit": "環境部環境保護司",
-        "summary": "環境部號召的「淨零綠生活大聯盟」於上周五(9/18)舉辦「低碳辦公神隊友對接交流會」，邀集群光電能、凱鈿行動、正隆及緯詠智能等4家優質會員企業，不藏私的向與會企業夥伴們分享自己在職場上的永續作法。透過交流，與會者也全方位的掌握多種辦公室中可以簡單達成的綠色解方，不僅能透過節能減碳協助企業減少浪費，也能讓企業在ESG方面做出具體的成效。",
-        "policy_keywords": [
-          "淨零轉型",
-          "綠色消費與標章",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14148",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -4465,9 +4481,9 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 411,
+    "total_count": 412,
     "last_30_days_count": 9,
-    "prev_30_days_count": 5,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
       "2002": 2,
@@ -4494,9 +4510,30 @@
       "2023": 13,
       "2024": 21,
       "2025": 43,
-      "2026": 36
+      "2026": 37
     },
     "latest_news": [
+      {
+        "news_id": "20261209175229",
+        "date": "2026-12-09",
+        "roc_date": "115-12-09",
+        "title": "公部門帶頭示範！環境部推動「政府永續長聯盟」 榮獲 115 年國家永續發展獎「政府機關類」殊榮",
+        "unit": "環境部綜合規劃司",
+        "summary": "行政院卓榮泰院長今（9）日親自頒發 115 年國家永續發展獎，環境部以「永續長聯盟」專案獲得殊榮。面對 2050 淨零挑戰，環境部本於政府一體思維，推動各機關設立永續長並成立聯盟，使臺灣成為亞洲第 2 個成立政府永續長體系的國家；在行政院副院長率領、環境部長擔任秘書長下，將永續治理拉升至副首長層級，建立常態協調機制，連結各部會以身作則展現實踐淨零轉型的強大執行力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "資源循環",
+          "綠色消費與標章",
+          "ESG與永續金融",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
+      },
       {
         "news_id": "20261203170529",
         "date": "2026-12-03",
@@ -4677,23 +4714,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14450",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14446",
-        "date": "2026-11-08",
-        "roc_date": "115-11-08",
-        "title": "國環院邀集產官學對話水資源永續 聚焦PFAS、廢水稀有及有價資源回收、綠能轉型",
-        "unit": "環境部國家環境研究院",
-        "summary": "環境部國家環境研究院（國環院)3日邀集產官學研近百人，聚焦節能創能、資源循環、新興污染物PFAS管理及再生水供需等議題，透過專題交流與綜合座談，探討有價資源回收及綠色創能技術，促進產業轉型與跨域合作，共同推動水資源永續利用。",
-        "policy_keywords": [
-          "資源循環",
-          "化學物質與毒化物",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14446",
         "source_url_status": "",
         "attach_url": ""
       }
