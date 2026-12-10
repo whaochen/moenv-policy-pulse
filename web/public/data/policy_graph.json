@@ -590,7 +590,7 @@
     {
       "source": "topic:resource_circulation",
       "target": "topic:waste_crime",
-      "weight": 2090.3,
+      "weight": 2090.1,
       "cooccurrence": 887,
       "kind": "semantic"
     },
@@ -723,7 +723,7 @@
     {
       "source": "topic:air_quality",
       "target": "topic:waste_crime",
-      "weight": 270.8,
+      "weight": 271.0,
       "cooccurrence": 113,
       "kind": "semantic"
     },
