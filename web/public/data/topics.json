@@ -10,8 +10,8 @@
       "碳費徵收",
       "碳費申報"
     ],
-    "total_count": 99,
-    "last_30_days_count": 10,
+    "total_count": 100,
+    "last_30_days_count": 11,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -39,9 +39,31 @@
       "2023": 10,
       "2024": 37,
       "2025": 17,
-      "2026": 29
+      "2026": 30
     },
     "latest_news": [
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -226,24 +248,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14503",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14489",
-        "date": "2026-11-12",
-        "roc_date": "115-11-12",
-        "title": "接軌《巴黎協定》，環境部預告訂定「國外減量額度認可準則」草案",
-        "unit": "環境部氣候變遷署",
-        "summary": "臺灣已進入「碳排有價」時代！依據氣候變遷因應法第27條規定，企業以國外溫室氣體減量額度來扣抵國內碳費或總量管制義務，必須符合環境部所訂定之認可準則，爰環境部於今(12)日預告訂定「國外減量額度認可準則」草案。",
-        "policy_keywords": [
-          "碳費徵收",
-          "溫室氣體盤查登錄",
-          "氣候變遷與調適",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14489",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -771,8 +775,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 445,
-    "last_30_days_count": 13,
+    "total_count": 447,
+    "last_30_days_count": 15,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 1,
@@ -800,9 +804,49 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 35
+      "2026": 37
     },
     "latest_news": [
+      {
+        "news_id": "20261210193413",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "「袋袋箱傳」新增捐袋證明下載功能　企業投入資源循環留下行動紀錄",
+        "unit": "環境部資源循環署",
+        "summary": "「袋袋箱傳」平台將於115年12月24日新增「捐袋證明」下載功能，協助企業留存參與二手袋循環的行動紀錄。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14683",
+        "source_url_status": "",
+        "attach_url": ""
+      },
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261209175229",
         "date": "2026-12-09",
@@ -963,48 +1007,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261120201727",
-        "date": "2026-11-20",
-        "roc_date": "115-11-20",
-        "title": "呼應《安塔利亞 AI承諾》臺灣願以全球 AI 供應鏈核心之力，打造 AI 與氣候共生的未來",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第31屆締約方大會（COP31）即將落幕，在土耳其安塔利亞舉行期間，主席國土耳其與國際電信聯盟（ITU）共同發起《安塔利亞人工智慧承諾》（Antalya Artificial Intelligence Pledge）。環境部長彭啓明今（20）日表示，臺灣歡迎並呼應這項承諾，也認同承諾中「讓 AI 成為氣候解決方案的一部分」的共同抱負，臺灣將以全球 AI 供應鏈核心的角色，協助世界各國創造 AI 與氣候共生的價值。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "空氣品質",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14537",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "20261119153708",
-        "date": "2026-11-19",
-        "roc_date": "115-11-19",
-        "title": "「袋袋箱傳」走進離島　4地49處二手袋取用點接力減塑",
-        "unit": "環境部資源循環署",
-        "summary": "馬祖結合市場減塑與企業募集、金門透過「袋袋箱傳」平台媒合店家需求、澎湖設置二手紙袋循環櫃，小琉球則推動「袋袋琉傳」。截至115年11月止，4個離島地區已累積設置共49處二手袋取用點（包含澎湖縣24處、金門縣10處、連江縣9處、屏東縣小琉球6處），依照居民日常採買及旅客購物需求，發展各具特色的減塑循環模式。環境部資源循環署表示，透過「在地募集、在地使用」與平台媒合，讓閒置好袋在島內找到合適去處，落實「自備袋優先、忘帶再取用」。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14528",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kmzt00fp.uql.jpg"
       }
     ]
   },
@@ -1021,8 +1023,8 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 958,
-    "last_30_days_count": 29,
+    "total_count": 959,
+    "last_30_days_count": 30,
     "prev_30_days_count": 11,
     "yearly_counts": {
       "2001": 0,
@@ -1050,9 +1052,31 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 180
+      "2026": 181
     },
     "latest_news": [
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261209175229",
         "date": "2026-12-09",
@@ -1231,23 +1255,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
-      },
-      {
-        "news_id": "20261124184219",
-        "date": "2026-11-24",
-        "roc_date": "115-11-24",
-        "title": "SBTi亞洲區主管訪台交流　攜手台灣打造AI供應鏈減碳標準、接軌NDC目標",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部長彭啟明今日下午接見科學基礎減量目標倡議（SBTi）亞洲區主管⁠Nate Aden，安永聯合會計師事務所執業會計師曾于哲及其亞太地區夥伴亦陪同與會。雙方針對協助台灣產業達成國家自定貢獻（NDC）目標、防範「漂綠」行為深入交換意見，並聚焦台灣在全球 AI 供應鏈的核心地位，研議以台灣為基地建立 AI 產業減碳標準。",
-        "policy_keywords": [
-          "碳費徵收",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14573",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/deusdzd2.aqq.jpg"
       }
     ]
   },
@@ -1265,9 +1272,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 766,
+    "total_count": 767,
     "last_30_days_count": 37,
-    "prev_30_days_count": 14,
+    "prev_30_days_count": 15,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1294,9 +1301,31 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 188
+      "2026": 189
     },
     "latest_news": [
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261209175229",
         "date": "2026-12-09",
@@ -1466,25 +1495,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
-      },
-      {
-        "news_id": "20261201144824",
-        "date": "2026-12-01",
-        "roc_date": "115-12-01",
-        "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
       }
     ]
   },
@@ -1501,8 +1511,8 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1605,
-    "last_30_days_count": 26,
+    "total_count": 1606,
+    "last_30_days_count": 27,
     "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 13,
@@ -1530,9 +1540,27 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 200
+      "2026": 201
     },
     "latest_news": [
+      {
+        "news_id": "20261210193413",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "「袋袋箱傳」新增捐袋證明下載功能　企業投入資源循環留下行動紀錄",
+        "unit": "環境部資源循環署",
+        "summary": "「袋袋箱傳」平台將於115年12月24日新增「捐袋證明」下載功能，協助企業留存參與二手袋循環的行動紀錄。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14683",
+        "source_url_status": "",
+        "attach_url": ""
+      },
       {
         "news_id": "20261209175229",
         "date": "2026-12-09",
@@ -1708,26 +1736,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14599",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wwk2dnaj.bke.JPG"
-      },
-      {
-        "news_id": "20261127152640",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "從知識到行動！環境部攜手亞太夥伴將永續理念轉化為具體區域行動",
-        "unit": "環境部環境保護司",
-        "summary": "為深化亞太地區環境教育跨國合作，環境部（全球環境教育夥伴亞太中心，GEEP APRC）今（27）日舉辦「2026年環境教育線上國際研討會」。本次研討會以「從知識到行動」為主題，深入探討「氣候調適與韌性環境」、「資源循環與永續生活」、「綠色創新與行動」及「亞太青年實習與國際交流沙龍」等四大面向，吸引來自臺灣、不丹、印度、印尼、日本、南韓、泰國及菲律賓等亞太國家環境教育專家、政府代表、民間實務推動者及青年行動者齊聚線上，進行深度跨國對談，共同將永續理念轉化為具體區域行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
       }
     ]
   },
@@ -1745,8 +1753,8 @@
       "袋袋箱傳",
       "包裝減量"
     ],
-    "total_count": 293,
-    "last_30_days_count": 7,
+    "total_count": 294,
+    "last_30_days_count": 8,
     "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
@@ -1774,9 +1782,27 @@
       "2023": 21,
       "2024": 20,
       "2025": 14,
-      "2026": 64
+      "2026": 65
     },
     "latest_news": [
+      {
+        "news_id": "20261210193413",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "「袋袋箱傳」新增捐袋證明下載功能　企業投入資源循環留下行動紀錄",
+        "unit": "環境部資源循環署",
+        "summary": "「袋袋箱傳」平台將於115年12月24日新增「捐袋證明」下載功能，協助企業留存參與二手袋循環的行動紀錄。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14683",
+        "source_url_status": "",
+        "attach_url": ""
+      },
       {
         "news_id": "20261203180943",
         "date": "2026-12-03",
@@ -1936,22 +1962,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14393",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14389",
-        "date": "2026-10-29",
-        "roc_date": "115-10-29",
-        "title": "買菜一趟好幾袋，哪些可以省？　市場減塑從裝提方式開始",
-        "unit": "環境部資源循環署",
-        "summary": "傳統市場買菜，從蔬菜、肉品到熟食，一趟採買往往會用上好幾個塑膠袋，其中用來集中裝提商品的外提袋，就是可以先嘗試減量的環節。環境部資源循環署表示，從民眾自備購物袋、攤商將堪用袋子再次利用，到使用「袋袋箱傳」二手袋作為外提袋，新北市三重區中央公有零售市場及新莊第一公有零售市場等場域，正從實際採買與營運需求找出可行做法，讓好袋多用一次，少用一個新塑膠袋。",
-        "policy_keywords": [
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14389",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -3099,8 +3109,8 @@
       "石綿",
       "PFAS"
     ],
-    "total_count": 628,
-    "last_30_days_count": 8,
+    "total_count": 629,
+    "last_30_days_count": 9,
     "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 8,
@@ -3128,9 +3138,31 @@
       "2023": 22,
       "2024": 37,
       "2025": 30,
-      "2026": 48
+      "2026": 49
     },
     "latest_news": [
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261208113947",
         "date": "2026-12-08",
@@ -3284,22 +3316,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14446",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14435",
-        "date": "2026-11-05",
-        "roc_date": "115-11-05",
-        "title": "偽藥不買、環境用藥安心購！環境部攜手跨部會及電商平臺強化聯防",
-        "unit": "環境部化學物質管理署",
-        "summary": "為防堵未經核准的環境用藥流入市面，環境部今(5)日舉辦「偽藥不買環境用藥安心購」記者會，攜手數位發展部數位產業署，以及蝦皮、酷澎、網家(PChome)等知名電商平台共同宣示合作。本次聚焦「嚴格把關」、「公私協力」、「識偽防騙」及「全民舉報」四大核心重點，藉由源頭管理、網路稽查與消費者教育，結合政府、產業與民眾三方力量，共同守護國人健康與生活環境安全。",
-        "policy_keywords": [
-          "化學物質與毒化物",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14435",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3316,9 +3332,9 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1065,
-    "last_30_days_count": 17,
-    "prev_30_days_count": 15,
+    "total_count": 1066,
+    "last_30_days_count": 18,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3345,9 +3361,31 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 108
+      "2026": 109
     },
     "latest_news": [
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261208113947",
         "date": "2026-12-08",
@@ -3522,22 +3560,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
-      },
-      {
-        "news_id": "20261120171557",
-        "date": "2026-11-22",
-        "roc_date": "115-11-22",
-        "title": "臺灣環境教育再度揚名國際！ 永安社區環教中心獲CIFA大獎",
-        "unit": "環境部國家環境研究院",
-        "summary": "臺灣環境教育再傳捷報！獲環境部認證的環教場所「臺東永安社區」，20日在馬來西亞古晉舉行的「亞洲區家庭研究聯盟(CIFA)2026年3A計畫」競賽中傳回捷報。社區憑藉「臺東永安『好料』市集」方案，從香港、新加坡、中國、馬來西亞及臺灣等5地共82件提案中強勢突圍，成為最終8支獲獎隊伍之一。此獎項高度肯定具創新與實踐力的家庭服務計畫，也再次見證臺灣在地社區推動環境教育的軟實力。",
-        "policy_keywords": [
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14535",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yd1z3p3l.wkk.jpeg"
       }
     ]
   },
@@ -3554,8 +3576,8 @@
       "淨零綠生活",
       "友善食力"
     ],
-    "total_count": 377,
-    "last_30_days_count": 6,
+    "total_count": 378,
+    "last_30_days_count": 7,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 5,
@@ -3583,9 +3605,31 @@
       "2023": 20,
       "2024": 20,
       "2025": 36,
-      "2026": 49
+      "2026": 50
     },
     "latest_news": [
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261209175229",
         "date": "2026-12-09",
@@ -3748,21 +3792,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14333",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14332",
-        "date": "2026-10-20",
-        "roc_date": "115-10-20",
-        "title": "環境部表揚114年機關綠採績優單位 公私協力共創逾千億綠色經濟效益",
-        "unit": "環境部綜合規劃司",
-        "summary": "環境部昨（19）日舉辦「114年機關綠色採購績優單位頒獎典禮」，表揚114年績效評核榮獲滿分及優等的59處績優機關，合計綠色採購金額達188億元，帶動民間企業與團體綠色採購金額首度突破千億大關。前十名績優機關包含教育部、經濟部、國防部、交通部及六都，申報金額即占全國機關65%（約122億元），成為推動政府綠色採購的核心主力。",
-        "policy_keywords": [
-          "綠色消費與標章"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14332",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3782,8 +3811,8 @@
       "國際研討會"
     ],
     "total_count": 510,
-    "last_30_days_count": 26,
-    "prev_30_days_count": 4,
+    "last_30_days_count": 25,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -4234,8 +4263,8 @@
       "金融資源",
       "永續長"
     ],
-    "total_count": 53,
-    "last_30_days_count": 8,
+    "total_count": 55,
+    "last_30_days_count": 10,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 0,
@@ -4263,9 +4292,49 @@
       "2023": 3,
       "2024": 6,
       "2025": 5,
-      "2026": 26
+      "2026": 28
     },
     "latest_news": [
+      {
+        "news_id": "20261210193413",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "「袋袋箱傳」新增捐袋證明下載功能　企業投入資源循環留下行動紀錄",
+        "unit": "環境部資源循環署",
+        "summary": "「袋袋箱傳」平台將於115年12月24日新增「捐袋證明」下載功能，協助企業留存參與二手袋循環的行動紀錄。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14683",
+        "source_url_status": "",
+        "attach_url": ""
+      },
+      {
+        "news_id": "20261210155610",
+        "date": "2026-12-10",
+        "roc_date": "115-12-10",
+        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+        "unit": "環境部化學物質管理署",
+        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "化學物質與毒化物",
+          "環境教育與綠領人才",
+          "綠色消費與標章",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+      },
       {
         "news_id": "20261209175229",
         "date": "2026-12-09",
@@ -4424,44 +4493,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14494",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14260",
-        "date": "2026-10-07",
-        "roc_date": "115-10-07",
-        "title": "翻轉校園綠能！環境部攜手教育部與經濟部 打造大專校院淨零轉型新引擎",
-        "unit": "環境部綜合規劃司",
-        "summary": "為加速邁向國家「2050淨零排放」願景，環境部、教育部與經濟部於10月7日聯手舉辦「115年大學永續長研討會」。本次吸引全國133所大專校院響應。會中針對「大學永續治理」、「校園太陽光電」及「氣候調適」三大核心議題展開深度研討，跨部會攜手全臺大專校院，共同開創「淨零韌性校園」的全新里程碑。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "環境教育與綠領人才",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14260",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14180",
-        "date": "2026-09-23",
-        "roc_date": "115-09-23",
-        "title": "環境部攜手金管會推動「永續協作五大面向」 務實協助企業永續轉型",
-        "unit": "環境部氣候變遷署",
-        "summary": "為順應歐盟永續綜合套案（EU Omnibus I）簡化趨勢並減輕企業申報負擔，環境部與金管會展開跨部會協商，在「國家永續目標不變」的前提下推動「永續協作五大面向」。透過調和盤查規範、建置本土碳排放係數及訂定反漂綠指引等具體作為，政府將協助企業降低重工成本，並引導資源投入真實減碳行動，鞏固臺灣資本市場的永續競爭力。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14180",
         "source_url_status": "",
         "attach_url": ""
       }

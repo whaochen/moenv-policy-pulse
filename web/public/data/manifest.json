@@ -1,12 +1,12 @@
 {
-  "total_news": 11541,
-  "total_relation_edges": 56401,
+  "total_news": 11543,
+  "total_relation_edges": 56411,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-09",
-  "updated_at": "2026-12-10T00:48:57+08:00",
-  "dataset_version": "6fdcfd4656a83d70",
-  "dataset_sha256": "6fdcfd4656a83d70d486947b90af546dc6cf35af071c346ff53d3ded6df3ba2c",
+  "date_end": "2026-12-10",
+  "updated_at": "2026-12-11T02:16:43+08:00",
+  "dataset_version": "83f15cb66f3538ab",
+  "dataset_sha256": "83f15cb66f3538ab679087ef8eeca0efa7ec0232e62cbc57b872c75b32e7243f",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,51 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 69,
+  "last_30_days_count": 70,
   "prev_30_days_count": 58,
-  "last_30_days_delta": 11,
-  "last_30_days_pct": 19.0,
+  "last_30_days_delta": 12,
+  "last_30_days_pct": 20.7,
   "latest_news": [
+    {
+      "news_id": "20261210193413",
+      "date": "2026-12-10",
+      "roc_date": "115-12-10",
+      "title": "「袋袋箱傳」新增捐袋證明下載功能　企業投入資源循環留下行動紀錄",
+      "unit": "環境部資源循環署",
+      "summary": "「袋袋箱傳」平台將於115年12月24日新增「捐袋證明」下載功能，協助企業留存參與二手袋循環的行動紀錄。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "資源循環",
+        "減塑與一次用產品",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14683",
+      "source_url_status": "",
+      "attach_url": ""
+    },
+    {
+      "news_id": "20261210155610",
+      "date": "2026-12-10",
+      "roc_date": "115-12-10",
+      "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
+      "unit": "環境部化學物質管理署",
+      "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
+      "policy_keywords": [
+        "碳費徵收",
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "氣候變遷與調適",
+        "化學物質與毒化物",
+        "環境教育與綠領人才",
+        "綠色消費與標章",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
+    },
     {
       "news_id": "20261209175229",
       "date": "2026-12-09",
@@ -180,42 +220,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14654",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/if3zv41m.nbp.jpg"
-    },
-    {
-      "news_id": "20261207093233",
-      "date": "2026-12-07",
-      "roc_date": "115-12-07",
-      "title": "焚化飛灰的微量戴奧辛無所遁形 國環院檢測實力再登國際舞台",
-      "unit": "環境部國家環境研究院",
-      "summary": "焚化爐飛灰裡究竟有多少微量戴奧辛？國環院今年在義大利舉辦的國際檢測能力試驗中，與全球20國、50家實驗室同場較勁，順利完成 54項次高難度分析，獲選為「表現優異實驗室」。連同飲用水、土壤等其他項目，國環院今年參加的8場國際能力試驗更寫下「全數過關」的超強紀錄，用世界級的科學實力，幫我國國人把關環境與健康！",
-      "policy_keywords": [
-        "廢棄物與環保犯罪",
-        "水質保護",
-        "化學物質與毒化物"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14651",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/id1pt5to.o2h.png"
-    },
-    {
-      "news_id": "20261206141333",
-      "date": "2026-12-06",
-      "roc_date": "115-12-06",
-      "title": "環境部釋出近1.4萬本研究報告　讓AI更懂臺灣人怎麼談環境",
-      "unit": "環境部環境資訊科技司",
-      "summary": "環境部參加數位發展部推動的「臺灣主權AI訓練語料庫」，將二十多年來累積的近1.4萬本環境研究報告，整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約35億詞元，佔整體AI訓練語料數量超過一半，居全國政府機關第一名。環境部表示，希望讓AI從臺灣的環境經驗學習在地用語，未來民眾用日常生活中的說法詢問環境問題，AI也能理解提問的意思，用大家熟悉的語言把專業資訊說清楚。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "資源循環",
-        "空氣品質",
-        "水質保護",
-        "化學物質與毒化物"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650",
-      "source_url_status": "",
-      "attach_url": ""
     }
   ]
 }
