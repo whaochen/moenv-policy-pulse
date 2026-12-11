@@ -1,12 +1,12 @@
 {
-  "total_news": 11543,
-  "total_relation_edges": 56411,
+  "total_news": 11545,
+  "total_relation_edges": 56422,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-10",
-  "updated_at": "2026-12-11T02:16:43+08:00",
-  "dataset_version": "83f15cb66f3538ab",
-  "dataset_sha256": "83f15cb66f3538ab679087ef8eeca0efa7ec0232e62cbc57b872c75b32e7243f",
+  "date_end": "2026-12-11",
+  "updated_at": "2026-12-12T03:39:04+08:00",
+  "dataset_version": "d7a3f32b7bdce279",
+  "dataset_sha256": "d7a3f32b7bdce2791f628a1cb7db24da485f8f763f88014d7a00360bcc43f113",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,52 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 70,
-  "prev_30_days_count": 58,
-  "last_30_days_delta": 12,
-  "last_30_days_pct": 20.7,
+  "last_30_days_count": 67,
+  "prev_30_days_count": 62,
+  "last_30_days_delta": 5,
+  "last_30_days_pct": 8.1,
   "latest_news": [
+    {
+      "news_id": "20261211201746",
+      "date": "2026-12-11",
+      "roc_date": "115-12-11",
+      "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
+      "unit": "環境部氣候變遷署",
+      "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
+      "policy_keywords": [
+        "碳費徵收",
+        "自主減量計畫",
+        "碳定價與ETS",
+        "淨零轉型",
+        "氣候變遷與調適",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
+    },
+    {
+      "news_id": "20261211183627",
+      "date": "2026-12-11",
+      "roc_date": "115-12-11",
+      "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+      "unit": "環境部氣候變遷署",
+      "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+      "policy_keywords": [
+        "碳費徵收",
+        "自主減量計畫",
+        "碳定價與ETS",
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "氣候變遷與調適",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+    },
     {
       "news_id": "20261210193413",
       "date": "2026-12-10",
@@ -184,42 +225,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
-    },
-    {
-      "news_id": "20261209175011",
-      "date": "2026-12-07",
-      "roc_date": "115-12-07",
-      "title": "跨部會攜手推動環境教育，讓永續走進全民日常！",
-      "unit": "環境部環境保護司",
-      "summary": "12月7日，環境部舉辦114年「國家環境教育行動方案執行成果」績效評比頒獎典禮，由彭啓明部長表揚15個績優部會，共頒發18個獎項！",
-      "policy_keywords": [
-        "淨零轉型",
-        "氣候變遷與調適",
-        "環境教育與綠領人才"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14671",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/rdr3k2xj.zo2.jpg"
-    },
-    {
-      "news_id": "20261207171635",
-      "date": "2026-12-07",
-      "roc_date": "115-12-07",
-      "title": "跨部會攜手深耕環境教育　共創全民永續行動新篇章",
-      "unit": "環境部環境保護司",
-      "summary": "環境部今（7）日召開國家環境教育審議會115年第2次委員會議，由彭啓明部長主持，並頒獎表揚114年「國家環境教育行動方案執行成果」績優部會，肯定各部會結合施政特色及專業資源，持續深耕環境教育，帶動全民參與環境保護及永續行動。",
-      "policy_keywords": [
-        "淨零轉型",
-        "氣候變遷與調適",
-        "資源循環",
-        "環境教育與綠領人才",
-        "國際環境合作"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14654",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/if3zv41m.nbp.jpg"
     }
   ]
 }

@@ -10,8 +10,8 @@
       "碳費徵收",
       "碳費申報"
     ],
-    "total_count": 100,
-    "last_30_days_count": 11,
+    "total_count": 102,
+    "last_30_days_count": 13,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -39,9 +39,50 @@
       "2023": 10,
       "2024": 37,
       "2025": 17,
-      "2026": 30
+      "2026": 32
     },
     "latest_news": [
+      {
+        "news_id": "20261211201746",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
+        "unit": "環境部氣候變遷署",
+        "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
+      },
+      {
+        "news_id": "20261211183627",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+        "unit": "環境部氣候變遷署",
+        "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+      },
       {
         "news_id": "20261210155610",
         "date": "2026-12-10",
@@ -213,43 +254,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14537",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261118203907",
-        "date": "2026-11-18",
-        "roc_date": "115-11-18",
-        "title": "呼應COP31「以人為本」行動 環境部辦公正轉型論壇　 串聯智庫、原鄉與青年實踐開放治理",
-        "unit": "環境部氣候變遷署",
-        "summary": "呼應聯合國氣候變化公約第31次締約方大會(UNFCCC COP31)本(18)日主題「人類、社會發展與性別(Human and Social Development, Gender)」，環境部今(18)日舉辦COP31系列活動「公正轉型、社會溝通與公眾參與」線上論壇。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14526",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zfnzzzdx.4ks.jpg"
-      },
-      {
-        "news_id": "14503",
-        "date": "2026-11-14",
-        "roc_date": "115-11-14",
-        "title": "碳費、淨零全入題！全國環境知識競賽盼培養綠色種子　冠軍出爐！",
-        "unit": "環境部環境保護司",
-        "summary": "知識就是力量，為厚植永續新力量，環境部與教育部每年共同主辦全國性環境知識競賽，今(14)日於國立高雄科技大學第一校區舉行115年度競賽，來自全國歷經地方初賽優勝的菁英齊聚南臺灣，爭取國小組、國中組、高中（職）組及社會組等四個組別的最高榮譽。經過一整天緊張刺激的競賽，各組冠軍分別由社會組南投縣、高中職組臺中市、國中組桃園市及國小組連江縣奪得，每位選手表現都很精采，展現環境知識的普及與扎根，匯聚成強大推動永續的力量。",
-        "policy_keywords": [
-          "碳費徵收",
-          "淨零轉型",
-          "環境教育與綠領人才"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14503",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -265,8 +269,8 @@
       "指定削減率",
       "優惠費率"
     ],
-    "total_count": 46,
-    "last_30_days_count": 3,
+    "total_count": 48,
+    "last_30_days_count": 5,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -294,9 +298,50 @@
       "2023": 2,
       "2024": 13,
       "2025": 9,
-      "2026": 10
+      "2026": 12
     },
     "latest_news": [
+      {
+        "news_id": "20261211201746",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
+        "unit": "環境部氣候變遷署",
+        "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
+      },
+      {
+        "news_id": "20261211183627",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+        "unit": "環境部氣候變遷署",
+        "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -462,42 +507,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/1876",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "1875",
-        "date": "2026-02-12",
-        "roc_date": "115-02-12",
-        "title": "碳費費率審議會肯定碳費制度上路帶動之減碳成效",
-        "unit": "環境部氣候變遷署",
-        "summary": "我國碳費制度去(114)年正式上路，碳費費率審議會今日聽取高碳洩漏風險事業審核原則，以及徵收對象所提自主減量計畫之減量成效與成本分析，審議會委員皆對於碳費制度預期帶來的減碳成效表示肯定。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/1875",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "1952",
-        "date": "2026-01-12",
-        "roc_date": "115-01-12",
-        "title": "環境部公告訂定「碳費徵收對象申請認定屬高碳洩漏風險者審核原則」",
-        "unit": "環境部氣候變遷署",
-        "summary": "為完善我國碳費制度，並確保國內產業在淨零轉型過渡期間之國際競爭力，環境部於今日正式公告「碳費徵收對象申請認定屬高碳洩漏風險者審核原則」，本原則明定「類別一、行業別認定」及「類別二、維護產業國際競爭力」申請認定屬高碳洩漏風險者之資格條件。環境部強調，高碳洩漏風險之認定並非無條件豁免，業者必須提出自主減量計畫並達成減量指定目標，方可適用排放量調整係數，以驅動實質減碳。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/1952",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -514,8 +523,8 @@
       "碳市場",
       "碳權"
     ],
-    "total_count": 109,
-    "last_30_days_count": 10,
+    "total_count": 111,
+    "last_30_days_count": 12,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 0,
@@ -543,9 +552,50 @@
       "2023": 8,
       "2024": 16,
       "2025": 15,
-      "2026": 22
+      "2026": 24
     },
     "latest_news": [
+      {
+        "news_id": "20261211201746",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
+        "unit": "環境部氣候變遷署",
+        "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
+      },
+      {
+        "news_id": "20261211183627",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+        "unit": "環境部氣候變遷署",
+        "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+      },
       {
         "news_id": "20261204153905",
         "date": "2026-12-04",
@@ -720,45 +770,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14529",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/etwzlyvf.1p3.jpg"
-      },
-      {
-        "news_id": "20261118203907",
-        "date": "2026-11-18",
-        "roc_date": "115-11-18",
-        "title": "呼應COP31「以人為本」行動 環境部辦公正轉型論壇　 串聯智庫、原鄉與青年實踐開放治理",
-        "unit": "環境部氣候變遷署",
-        "summary": "呼應聯合國氣候變化公約第31次締約方大會(UNFCCC COP31)本(18)日主題「人類、社會發展與性別(Human and Social Development, Gender)」，環境部今(18)日舉辦COP31系列活動「公正轉型、社會溝通與公眾參與」線上論壇。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14526",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zfnzzzdx.4ks.jpg"
-      },
-      {
-        "news_id": "20261117190624",
-        "date": "2026-11-17",
-        "roc_date": "115-11-17",
-        "title": "串聯歐亞碳移除經驗 環境部COP31系列論壇探討臺灣生物炭循環新價值",
-        "unit": "環境部氣候變遷署",
-        "summary": "響應聯合國氣候變化綱要公約第31次締約方大會(COP31)「海洋、自然與土地利用」主題日，環境部 今(17)日舉辦「歐洲與亞洲碳移除(CDR)發展策略與生物炭」國際線上論壇。會議邀集芬蘭國際認證平台 Puro.earth、歐洲碳移除政策智庫 Carbonfuture 及國內產學專家，探討借鏡歐盟「碳移除認證架構(CRCF)」等國際標準，將本土農林剩餘資材轉化為具國際公信力的高品質碳資產，為我國 2050 淨零轉型奠定基石。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14521",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/hhezowhu.4v1.jpg"
       }
     ]
   },
@@ -775,9 +786,9 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 447,
-    "last_30_days_count": 15,
-    "prev_30_days_count": 0,
+    "total_count": 448,
+    "last_30_days_count": 14,
+    "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 1,
       "2002": 4,
@@ -804,9 +815,30 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 37
+      "2026": 38
     },
     "latest_news": [
+      {
+        "news_id": "20261211183627",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+        "unit": "環境部氣候變遷署",
+        "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+      },
       {
         "news_id": "20261210193413",
         "date": "2026-12-10",
@@ -981,32 +1013,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14590",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4vfyvqeg.cng.jpg"
-      },
-      {
-        "news_id": "20261122220745",
-        "date": "2026-11-22",
-        "roc_date": "115-11-22",
-        "title": "COP31 未達共識 臺灣不等待、加速落實　攜手國際推動碳市場、循環經濟與 AI 減碳韌性",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第 31 屆締約方大會(COP31)在土耳其安塔利亞舉行，原訂11月20日閉幕，延長兩日仍因各國對化石燃料轉型等議題立場分歧，主決議「安塔利亞協議（Antalya Pact）」未能達成共識，未通過主要決議。雖然談判受挫，仍通過多項實質議程項目，全球氣候治理「從談判承諾走向具體落實」的趨勢不會改變。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "水質保護",
-          "國際環境合作",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1023,9 +1029,9 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 959,
+    "total_count": 961,
     "last_30_days_count": 30,
-    "prev_30_days_count": 11,
+    "prev_30_days_count": 13,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1052,9 +1058,50 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 181
+      "2026": 183
     },
     "latest_news": [
+      {
+        "news_id": "20261211201746",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
+        "unit": "環境部氣候變遷署",
+        "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
+      },
+      {
+        "news_id": "20261211183627",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+        "unit": "環境部氣候變遷署",
+        "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+      },
       {
         "news_id": "20261210155610",
         "date": "2026-12-10",
@@ -1215,46 +1262,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14599",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wwk2dnaj.bke.JPG"
-      },
-      {
-        "news_id": "20261127152640",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "從知識到行動！環境部攜手亞太夥伴將永續理念轉化為具體區域行動",
-        "unit": "環境部環境保護司",
-        "summary": "為深化亞太地區環境教育跨國合作，環境部（全球環境教育夥伴亞太中心，GEEP APRC）今（27）日舉辦「2026年環境教育線上國際研討會」。本次研討會以「從知識到行動」為主題，深入探討「氣候調適與韌性環境」、「資源循環與永續生活」、「綠色創新與行動」及「亞太青年實習與國際交流沙龍」等四大面向，吸引來自臺灣、不丹、印度、印尼、日本、南韓、泰國及菲律賓等亞太國家環境教育專家、政府代表、民間實務推動者及青年行動者齊聚線上，進行深度跨國對談，共同將永續理念轉化為具體區域行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
-      },
-      {
-        "news_id": "20261124211318",
-        "date": "2026-11-24",
-        "roc_date": "115-11-24",
-        "title": "國際碳移除平台Puro.earth來臺交流 環境部攜手產官學研共探生物炭產業發展",
-        "unit": "環境部資源循環署",
-        "summary": "環境部今（24）日由部長彭啓明主持「國際碳市場趨勢與臺灣產業合作契機」交流會議，邀請國際碳移除平台 Puro.earth 共同創辦人 Antti Vihavainen 來臺，分享生物炭碳移除國際市場實務，並與芬蘭在台辦事處、國內產官學專家，共同探討生質料源永續管理、產製技術、品質要求、多元應用及國際認證等重要議題，從國際經驗與國內實務對話中，尋找臺灣生物炭產業發展及跨國合作契機。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
       }
     ]
   },
@@ -1272,9 +1279,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 767,
+    "total_count": 769,
     "last_30_days_count": 37,
-    "prev_30_days_count": 15,
+    "prev_30_days_count": 17,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1301,9 +1308,50 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 189
+      "2026": 191
     },
     "latest_news": [
+      {
+        "news_id": "20261211201746",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
+        "unit": "環境部氣候變遷署",
+        "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
+      },
+      {
+        "news_id": "20261211183627",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+        "unit": "環境部氣候變遷署",
+        "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+      },
       {
         "news_id": "20261210155610",
         "date": "2026-12-10",
@@ -1463,38 +1511,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
-      },
-      {
-        "news_id": "20261202143525",
-        "date": "2026-12-02",
-        "roc_date": "115-12-02",
-        "title": "打遊戲也能學抗洪降溫！環境部攜手PaGamO，讓氣候調適知識走進校園",
-        "unit": "環境部氣候變遷署",
-        "summary": "面對極端氣候帶來的短延時強降雨與都市高溫挑戰，環境部氣候變遷署今(115)年首度攜手多人線上遊戲化學習平台 PaGamO，推出「綠色基礎韌性設施」氣候調適素養教材，針對國小、國中及高中學生設計分齡學習內容。教材結合今年 6 月強降雨事件及國小雨水花園平均降溫 1.4℃ 的實測數據，讓學生透過遊戲中的領地攻佔任務，從生活情境認識海綿城市，理解城市如何提升氣候韌性。",
-        "policy_keywords": [
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14624",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5j240ken.hfq.jpg"
-      },
-      {
-        "news_id": "20261201180750",
-        "date": "2026-12-01",
-        "roc_date": "115-12-01",
-        "title": "環境部列管事業114年度溫室氣體排放量結果出爐",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部114年度公告列管應盤查事業總共1,088家，包含第1、2批列管事業579廠以及今年首年上路無須查驗之擴大盤查事業509家，均已於法定期限（應於4月30日前完成盤查登錄，須查驗者應於10月31日前上傳查驗結果）內完成申報，環境部今（1）日公布溫室氣體排放量結果，並公開於「事業溫室氣體排放量資訊平台」（網址： https://gov.tw/qDe ）。",
-        "policy_keywords": [
-          "碳費徵收",
-          "溫室氣體盤查登錄",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
       }
     ]
   },
@@ -1512,7 +1528,7 @@
       "廢棄物再利用"
     ],
     "total_count": 1606,
-    "last_30_days_count": 27,
+    "last_30_days_count": 26,
     "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 13,
@@ -1982,8 +1998,8 @@
       "有害廢棄物"
     ],
     "total_count": 2421,
-    "last_30_days_count": 11,
-    "prev_30_days_count": 9,
+    "last_30_days_count": 10,
+    "prev_30_days_count": 10,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -2227,8 +2243,8 @@
       "移動污染源"
     ],
     "total_count": 1579,
-    "last_30_days_count": 11,
-    "prev_30_days_count": 2,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 36,
       "2002": 20,
@@ -2473,7 +2489,7 @@
     ],
     "total_count": 2417,
     "last_30_days_count": 15,
-    "prev_30_days_count": 2,
+    "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 30,
       "2002": 53,
@@ -3110,8 +3126,8 @@
       "PFAS"
     ],
     "total_count": 629,
-    "last_30_days_count": 9,
-    "prev_30_days_count": 4,
+    "last_30_days_count": 8,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 8,
       "2002": 6,
@@ -3811,8 +3827,8 @@
       "國際研討會"
     ],
     "total_count": 510,
-    "last_30_days_count": 25,
-    "prev_30_days_count": 5,
+    "last_30_days_count": 23,
+    "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -4263,8 +4279,8 @@
       "金融資源",
       "永續長"
     ],
-    "total_count": 55,
-    "last_30_days_count": 10,
+    "total_count": 56,
+    "last_30_days_count": 11,
     "prev_30_days_count": 0,
     "yearly_counts": {
       "2001": 0,
@@ -4292,9 +4308,29 @@
       "2023": 3,
       "2024": 6,
       "2025": 5,
-      "2026": 28
+      "2026": 29
     },
     "latest_news": [
+      {
+        "news_id": "20261211201746",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
+        "unit": "環境部氣候變遷署",
+        "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
+      },
       {
         "news_id": "20261210193413",
         "date": "2026-12-10",
@@ -4478,23 +4514,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14501",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14494",
-        "date": "2026-11-13",
-        "roc_date": "115-11-13",
-        "title": "環境部攜手國際扶輪社推動國土綠蔭，串聯公益服務與企業力量，共築氣候韌性城市！",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部昨（12）日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環說明會」，由環境部長彭啓明主持，國際扶輪社五位地區總監及社友182人共同參與。此次說明會聚焦都市林推動、社區綠化、企業永續及民間參與等議題，期盼結合國際扶輪長期深耕地方、投入公益服務及串聯跨領域資源的優勢，擴大社會參與國土綠蔭的力量，讓綠蔭從公共空間延伸至社區、校園與企業場域，共同打造更涼適、健康且具氣候韌性的生活環境。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14494",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -4512,9 +4531,9 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 412,
-    "last_30_days_count": 9,
-    "prev_30_days_count": 6,
+    "total_count": 413,
+    "last_30_days_count": 10,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 3,
       "2002": 2,
@@ -4541,9 +4560,30 @@
       "2023": 13,
       "2024": 21,
       "2025": 43,
-      "2026": 37
+      "2026": 38
     },
     "latest_news": [
+      {
+        "news_id": "20261211183627",
+        "date": "2026-12-11",
+        "roc_date": "115-12-11",
+        "title": "助力產業淨零轉型！「溫管基金專案貸款信用保證與利息補貼」今日正式上路 最高9成信保、補貼年息1% 歡迎企業踴躍申請",
+        "unit": "環境部氣候變遷署",
+        "summary": "為協助國內企業取得推動溫室氣體減量措施所需之資金，環境部訂定之「溫室氣體管理基金專案貸款信用保證及利息補貼實施要點」於115年11月30日正式生效上路。環境部攜手財團法人中小企業信用保證基金，透過提供最高9成信用保證成數及年利率1%利息補貼，實質降低企業綠色融資門檻與資金成本，加速產業設備升級與低碳轉型。",
+        "policy_keywords": [
+          "碳費徵收",
+          "自主減量計畫",
+          "碳定價與ETS",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "氣候變遷與調適",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
+      },
       {
         "news_id": "20261209175229",
         "date": "2026-12-09",
@@ -4730,23 +4770,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14526",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zfnzzzdx.4ks.jpg"
-      },
-      {
-        "news_id": "14450",
-        "date": "2026-11-09",
-        "roc_date": "115-11-09",
-        "title": "環境部公告修正「一般廢棄物清除處理方式」公告事項附表一廚餘再利用管理方式",
-        "unit": "環境部環境管理署",
-        "summary": "為配合農業部將集中供膳之學校、國防部所屬軍事及軍事教育機關、法務部所屬矯正機關產生之廚餘，納為動物性循環原料，環境部公告修正「一般廢棄物清除處理方式」公告事項附表一，增訂廚餘再利用於動物飼料原料用途者，應依飼料管理法相關規定辦理；再利用於動物性循環原料者，其清除機構及再利用機構應每日作成營運紀錄，再利用機構之營運紀錄及相關證明文件應妥善保存5年，不適用一般廢棄物回收清除處理辦法第34條第3項規定，以周延實務管理需求，掌握廚餘來源及流向。\n本次修正公告已依行政程序法完成草案預告、研商等行政程序，相關資料詳細內容請參閱本新聞附加檔案，或至行政院公報資訊網([https://gazette.nat.gov.tw/egFront/](https://gazette.nat.gov.tw/egFront/))下載，歡迎各界瀏覽參閱。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14450",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   }

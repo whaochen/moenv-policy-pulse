@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:16:43+08:00",
+  "updated_at": "2026-12-12T03:39:04+08:00",
   "yearly_totals": [
     {
       "year": "2001",
@@ -103,7 +103,7 @@
     },
     {
       "year": "2026",
-      "count": 651
+      "count": 653
     }
   ],
   "topic_yearly_matrix": {
@@ -166,7 +166,7 @@
           10,
           37,
           17,
-          30
+          32
         ]
       },
       {
@@ -199,7 +199,7 @@
           2,
           13,
           9,
-          10
+          12
         ]
       },
       {
@@ -232,7 +232,7 @@
           8,
           16,
           15,
-          22
+          24
         ]
       },
       {
@@ -265,7 +265,7 @@
           32,
           36,
           28,
-          37
+          38
         ]
       },
       {
@@ -298,7 +298,7 @@
           71,
           92,
           133,
-          181
+          183
         ]
       },
       {
@@ -331,7 +331,7 @@
           62,
           90,
           124,
-          189
+          191
         ]
       },
       {
@@ -760,7 +760,7 @@
           3,
           6,
           5,
-          28
+          29
         ]
       },
       {
@@ -793,56 +793,56 @@
           13,
           21,
           43,
-          37
+          38
         ]
       }
     ]
   },
   "last_30_days": {
-    "window_start": "2026-11-11",
-    "window_end": "2026-12-10",
-    "prev_start": "2026-10-12",
-    "prev_end": "2026-11-10",
-    "current_total": 70,
-    "previous_total": 58,
-    "delta": 12,
-    "pct_change": 20.7,
+    "window_start": "2026-11-12",
+    "window_end": "2026-12-11",
+    "prev_start": "2026-10-13",
+    "prev_end": "2026-11-11",
+    "current_total": 67,
+    "previous_total": 62,
+    "delta": 5,
+    "pct_change": 8.1,
     "topics": [
       {
         "slug": "climate_adaptation",
         "title": "氣候變遷與調適",
         "group": "氣候與碳定價",
         "current": 37,
-        "previous": 15,
-        "delta": 22,
-        "pct_change": 146.7
+        "previous": 17,
+        "delta": 20,
+        "pct_change": 117.6
       },
       {
         "slug": "net_zero_transition",
         "title": "淨零轉型",
         "group": "氣候與碳定價",
         "current": 30,
-        "previous": 11,
-        "delta": 19,
-        "pct_change": 172.7
+        "previous": 13,
+        "delta": 17,
+        "pct_change": 130.8
       },
       {
         "slug": "resource_circulation",
         "title": "資源循環",
         "group": "資源循環與廢棄物",
-        "current": 27,
+        "current": 26,
         "previous": 20,
-        "delta": 7,
-        "pct_change": 35.0
+        "delta": 6,
+        "pct_change": 30.0
       },
       {
         "slug": "international_cooperation",
         "title": "國際環境合作",
         "group": "治理與制度",
-        "current": 25,
-        "previous": 5,
-        "delta": 20,
-        "pct_change": 400.0
+        "current": 23,
+        "previous": 7,
+        "delta": 16,
+        "pct_change": 228.6
       },
       {
         "slug": "environmental_education",
@@ -854,71 +854,71 @@
         "pct_change": 28.6
       },
       {
-        "slug": "ghg_inventory",
-        "title": "溫室氣體盤查登錄",
-        "group": "氣候與碳定價",
-        "current": 15,
-        "previous": 0,
-        "delta": 15,
-        "pct_change": 100.0
-      },
-      {
         "slug": "water_quality",
         "title": "水質保護",
         "group": "污染防制",
         "current": 15,
+        "previous": 1,
+        "delta": 14,
+        "pct_change": 1400.0
+      },
+      {
+        "slug": "ghg_inventory",
+        "title": "溫室氣體盤查登錄",
+        "group": "氣候與碳定價",
+        "current": 14,
         "previous": 2,
-        "delta": 13,
-        "pct_change": 650.0
+        "delta": 12,
+        "pct_change": 600.0
       },
       {
         "slug": "carbon_fee",
         "title": "碳費徵收",
         "group": "氣候與碳定價",
-        "current": 11,
+        "current": 13,
         "previous": 1,
-        "delta": 10,
-        "pct_change": 1000.0
-      },
-      {
-        "slug": "air_quality",
-        "title": "空氣品質",
-        "group": "污染防制",
-        "current": 11,
-        "previous": 2,
-        "delta": 9,
-        "pct_change": 450.0
-      },
-      {
-        "slug": "waste_crime",
-        "title": "廢棄物與環保犯罪",
-        "group": "資源循環與廢棄物",
-        "current": 11,
-        "previous": 9,
-        "delta": 2,
-        "pct_change": 22.2
-      },
-      {
-        "slug": "esg_finance",
-        "title": "ESG與永續金融",
-        "group": "治理與制度",
-        "current": 10,
-        "previous": 0,
-        "delta": 10,
-        "pct_change": 100.0
+        "delta": 12,
+        "pct_change": 1200.0
       },
       {
         "slug": "carbon_pricing_ets",
         "title": "碳定價與ETS",
         "group": "氣候與碳定價",
-        "current": 10,
+        "current": 12,
         "previous": 1,
-        "delta": 9,
-        "pct_change": 900.0
+        "delta": 11,
+        "pct_change": 1100.0
       },
       {
-        "slug": "chemical_management",
-        "title": "化學物質與毒化物",
+        "slug": "esg_finance",
+        "title": "ESG與永續金融",
+        "group": "治理與制度",
+        "current": 11,
+        "previous": 0,
+        "delta": 11,
+        "pct_change": 100.0
+      },
+      {
+        "slug": "bioenergy",
+        "title": "生質能與再生能源",
+        "group": "資源循環與廢棄物",
+        "current": 10,
+        "previous": 5,
+        "delta": 5,
+        "pct_change": 100.0
+      },
+      {
+        "slug": "waste_crime",
+        "title": "廢棄物與環保犯罪",
+        "group": "資源循環與廢棄物",
+        "current": 10,
+        "previous": 10,
+        "delta": 0,
+        "pct_change": 0.0
+      },
+      {
+        "slug": "air_quality",
+        "title": "空氣品質",
         "group": "污染防制",
         "current": 9,
         "previous": 4,
@@ -926,13 +926,13 @@
         "pct_change": 125.0
       },
       {
-        "slug": "bioenergy",
-        "title": "生質能與再生能源",
-        "group": "資源循環與廢棄物",
-        "current": 9,
-        "previous": 6,
+        "slug": "chemical_management",
+        "title": "化學物質與毒化物",
+        "group": "污染防制",
+        "current": 8,
+        "previous": 5,
         "delta": 3,
-        "pct_change": 50.0
+        "pct_change": 60.0
       },
       {
         "slug": "plastic_reduction",
@@ -953,6 +953,15 @@
         "pct_change": 40.0
       },
       {
+        "slug": "voluntary_reduction",
+        "title": "自主減量計畫",
+        "group": "氣候與碳定價",
+        "current": 5,
+        "previous": 1,
+        "delta": 4,
+        "pct_change": 400.0
+      },
+      {
         "slug": "enforcement",
         "title": "環境執法與稽查",
         "group": "治理與制度",
@@ -971,15 +980,6 @@
         "pct_change": 100.0
       },
       {
-        "slug": "voluntary_reduction",
-        "title": "自主減量計畫",
-        "group": "氣候與碳定價",
-        "current": 3,
-        "previous": 1,
-        "delta": 2,
-        "pct_change": 200.0
-      },
-      {
         "slug": "eia",
         "title": "環評制度",
         "group": "治理與制度",
@@ -991,43 +991,43 @@
     ],
     "weekly_counts": [
       {
-        "week_start": "2026-10-16",
-        "week_end": "2026-10-22",
-        "count": 17
+        "week_start": "2026-10-17",
+        "week_end": "2026-10-23",
+        "count": 16
       },
       {
-        "week_start": "2026-10-23",
-        "week_end": "2026-10-29",
-        "count": 7
+        "week_start": "2026-10-24",
+        "week_end": "2026-10-30",
+        "count": 11
       },
       {
-        "week_start": "2026-10-30",
-        "week_end": "2026-11-05",
-        "count": 17
-      },
-      {
-        "week_start": "2026-11-06",
-        "week_end": "2026-11-12",
-        "count": 19
-      },
-      {
-        "week_start": "2026-11-13",
-        "week_end": "2026-11-19",
+        "week_start": "2026-10-31",
+        "week_end": "2026-11-06",
         "count": 14
       },
       {
-        "week_start": "2026-11-20",
-        "week_end": "2026-11-26",
+        "week_start": "2026-11-07",
+        "week_end": "2026-11-13",
+        "count": 22
+      },
+      {
+        "week_start": "2026-11-14",
+        "week_end": "2026-11-20",
+        "count": 14
+      },
+      {
+        "week_start": "2026-11-21",
+        "week_end": "2026-11-27",
         "count": 18
       },
       {
-        "week_start": "2026-11-27",
-        "week_end": "2026-12-03",
-        "count": 14
+        "week_start": "2026-11-28",
+        "week_end": "2026-12-04",
+        "count": 12
       },
       {
-        "week_start": "2026-12-04",
-        "week_end": "2026-12-10",
+        "week_start": "2026-12-05",
+        "week_end": "2026-12-11",
         "count": 16
       }
     ]
@@ -1040,7 +1040,7 @@
       },
       {
         "unit": "環境部氣候變遷署",
-        "count": 131
+        "count": 133
       },
       {
         "unit": "環境部環境管理署",
@@ -1142,7 +1142,7 @@
       },
       {
         "unit": "環境部氣候變遷署",
-        "count": 324
+        "count": 326
       },
       {
         "unit": "行政院環境保護署土污基管會",
