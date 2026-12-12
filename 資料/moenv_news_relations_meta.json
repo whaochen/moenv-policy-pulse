@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:29:53+08:00",
+  "generated_at": "2026-12-12T14:37:52+08:00",
   "algorithm": "Route 3 Hybrid (TF-IDF + jieba domain dict + optional Gemini Neural Embeddings)",
   "mode": "tfidf_only",
   "alpha": 1.0,
@@ -10,7 +10,7 @@
   "vocab_size": 26655,
   "total_items": 11545,
   "total_edges": 56422,
-  "elapsed_seconds": 12.41,
+  "elapsed_seconds": 12.16,
   "embedding_meta": {
     "mode": "tfidf_only",
     "model": "gemini-embedding-001",
