@@ -1,12 +1,12 @@
 {
-  "total_news": 11545,
-  "total_relation_edges": 56422,
+  "total_news": 11547,
+  "total_relation_edges": 56433,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-11",
-  "updated_at": "2026-12-12T03:39:04+08:00",
-  "dataset_version": "d7a3f32b7bdce279",
-  "dataset_sha256": "d7a3f32b7bdce2791f628a1cb7db24da485f8f763f88014d7a00360bcc43f113",
+  "date_end": "2026-12-12",
+  "updated_at": "2026-12-12T19:51:52+08:00",
+  "dataset_version": "00c3c2e26047ca5f",
+  "dataset_sha256": "00c3c2e26047ca5f11066d8527a1bd685be992897b5d3f399e7ee9c28a4abf4b",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,47 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 67,
-  "prev_30_days_count": 62,
-  "last_30_days_delta": 5,
-  "last_30_days_pct": 8.1,
+  "last_30_days_count": 66,
+  "prev_30_days_count": 63,
+  "last_30_days_delta": 3,
+  "last_30_days_pct": 4.8,
   "latest_news": [
+    {
+      "news_id": "20261212173808",
+      "date": "2026-12-12",
+      "roc_date": "115-12-12",
+      "title": "環境部攜手荒野保護協會推動國土綠蔭，串聯生態保育與公民行動，共築人與自然共融的韌性城市！",
+      "unit": "環境部氣候變遷署",
+      "summary": "環境部今（12）日與荒野保護協會共同舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會，由環境部彭啓明部長主持，邀集荒野保護協會李騏廷理事長及荒野保護協會夥伴進行交流，現場共143人與會，透過政策說明、都市林素養、公園生態化專題分享及綜合座談，探討如何結合民間團體的生態保育專業與公民參與力量，共同打造兼具氣候韌性、生物多樣性及健康生活品質的都市環境。",
+      "policy_keywords": [
+        "氣候變遷與調適",
+        "資源循環",
+        "環境教育與綠領人才"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14692",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xy5snymi.aqa.jpg"
+    },
+    {
+      "news_id": "20261212172727",
+      "date": "2026-12-12",
+      "roc_date": "115-12-12",
+      "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
+      "unit": "環境部水質保護司",
+      "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
+      "policy_keywords": [
+        "淨零轉型",
+        "資源循環",
+        "水質保護",
+        "環境教育與綠領人才",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
+    },
     {
       "news_id": "20261211201746",
       "date": "2026-12-11",
@@ -192,39 +228,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14657",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/n5sytv15.ks4.png"
-    },
-    {
-      "news_id": "20261208095330",
-      "date": "2026-12-08",
-      "roc_date": "115-12-08",
-      "title": "臺中檢環警出擊 查獲非法貯存廢棄物伺機棄置犯罪集團 並向法院聲請沒收破億暴利",
-      "unit": "環境部環境管理署",
-      "summary": "環境部環境管理署中區環境管理中心，偕同臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之法務部調查局臺中市調查處與內政部警政署保安警察第七總隊第三大隊中區中隊等機關組成專案小組，透過智慧勾稽與科技監控，破獲非法廢棄物棄置集團，非法傾倒營建廢棄物及廢塑膠混合物等廢棄物於多縣市。全案經專案小組密集追查，近日由臺中地方檢察署偵結，依犯廢棄物清理法及公共危險等罪嫌起訴14人及2家法人，並查扣犯罪工具及向法院聲請沒收犯罪所得新臺幣1.1億餘元。",
-      "policy_keywords": [
-        "廢棄物與環保犯罪",
-        "環境執法與稽查"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14656",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnnsrou5.fa5.jpg"
-    },
-    {
-      "news_id": "20261208094804",
-      "date": "2026-12-08",
-      "roc_date": "115-12-08",
-      "title": "破獲假再利用真棄置混雜廢棄物管路土 向法院聲請沒收不肖集團不法獲利9,200萬元",
-      "unit": "環境部環境管理署",
-      "summary": "環境部環境管理署中區環境管理中心與臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之司法警察機關組成專案小組，破獲合法再利用機構假藉再利用，實則非法棄置廢棄物之環保犯罪集團。臺中地檢署近日偵結，依犯廢棄物清理法及詐欺得利等罪嫌，起訴6人及2家法人，並向法院聲請沒收高達新臺幣9,200萬餘元之犯罪所得。",
-      "policy_keywords": [
-        "資源循環",
-        "廢棄物與環保犯罪",
-        "環境執法與稽查"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
     }
   ]
 }

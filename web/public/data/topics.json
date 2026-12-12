@@ -11,8 +11,8 @@
       "碳費申報"
     ],
     "total_count": 102,
-    "last_30_days_count": 13,
-    "prev_30_days_count": 1,
+    "last_30_days_count": 12,
+    "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -787,8 +787,8 @@
       "GHG"
     ],
     "total_count": 448,
-    "last_30_days_count": 14,
-    "prev_30_days_count": 2,
+    "last_30_days_count": 13,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 1,
       "2002": 4,
@@ -1029,8 +1029,8 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 961,
-    "last_30_days_count": 30,
+    "total_count": 962,
+    "last_30_days_count": 31,
     "prev_30_days_count": 13,
     "yearly_counts": {
       "2001": 0,
@@ -1058,9 +1058,28 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 183
+      "2026": 184
     },
     "latest_news": [
+      {
+        "news_id": "20261212172727",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
+        "unit": "環境部水質保護司",
+        "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
+        "policy_keywords": [
+          "淨零轉型",
+          "資源循環",
+          "水質保護",
+          "環境教育與綠領人才",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
+      },
       {
         "news_id": "20261211201746",
         "date": "2026-12-11",
@@ -1243,25 +1262,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
-      },
-      {
-        "news_id": "20261127160741",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "小小環境記者大哉問！彭啓明與臺北歐洲學校學童暢談永續飲食",
-        "unit": "環境部環境保護司",
-        "summary": "每天吃的午餐和氣候變遷有什麼關係？學校午餐可以更環保嗎？我們又能為地球做些什麼？環境部長彭啓明今（27）日迎來一群特別的訪客——臺北歐洲學校（Taipei European School, TES）小學部「青年環境記者社團（Young Reporters for the Environment, YRE）」師生一行。小小記者們帶著滿滿的好奇心，與彭部長交流低碳飲食、糧食安全及食物浪費等議題，發表「食物永續：我們的聲音，我們的未來」專題簡報，彭部長也透過生活化的例子，一一回應孩子們的提問，分享環境部正在推動的各項永續行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "綠色消費與標章",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14599",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wwk2dnaj.bke.JPG"
       }
     ]
   },
@@ -1279,9 +1279,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 769,
+    "total_count": 770,
     "last_30_days_count": 37,
-    "prev_30_days_count": 17,
+    "prev_30_days_count": 18,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1308,9 +1308,26 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 191
+      "2026": 192
     },
     "latest_news": [
+      {
+        "news_id": "20261212173808",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手荒野保護協會推動國土綠蔭，串聯生態保育與公民行動，共築人與自然共融的韌性城市！",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（12）日與荒野保護協會共同舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會，由環境部彭啓明部長主持，邀集荒野保護協會李騏廷理事長及荒野保護協會夥伴進行交流，現場共143人與會，透過政策說明、都市林素養、公園生態化專題分享及綜合座談，探討如何結合民間團體的生態保育專業與公民參與力量，共同打造兼具氣候韌性、生物多樣性及健康生活品質的都市環境。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "資源循環",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14692",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xy5snymi.aqa.jpg"
+      },
       {
         "news_id": "20261211201746",
         "date": "2026-12-11",
@@ -1486,31 +1503,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
-      },
-      {
-        "news_id": "20261204153905",
-        "date": "2026-12-04",
-        "roc_date": "115-12-04",
-        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
       }
     ]
   },
@@ -1527,8 +1519,8 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1606,
-    "last_30_days_count": 26,
+    "total_count": 1608,
+    "last_30_days_count": 27,
     "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 13,
@@ -1556,9 +1548,45 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 201
+      "2026": 203
     },
     "latest_news": [
+      {
+        "news_id": "20261212173808",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手荒野保護協會推動國土綠蔭，串聯生態保育與公民行動，共築人與自然共融的韌性城市！",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（12）日與荒野保護協會共同舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會，由環境部彭啓明部長主持，邀集荒野保護協會李騏廷理事長及荒野保護協會夥伴進行交流，現場共143人與會，透過政策說明、都市林素養、公園生態化專題分享及綜合座談，探討如何結合民間團體的生態保育專業與公民參與力量，共同打造兼具氣候韌性、生物多樣性及健康生活品質的都市環境。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "資源循環",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14692",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xy5snymi.aqa.jpg"
+      },
+      {
+        "news_id": "20261212172727",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
+        "unit": "環境部水質保護司",
+        "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
+        "policy_keywords": [
+          "淨零轉型",
+          "資源循環",
+          "水質保護",
+          "環境教育與綠領人才",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
+      },
       {
         "news_id": "20261210193413",
         "date": "2026-12-10",
@@ -1712,46 +1740,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14636",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/cvvru4qy.pno.png"
-      },
-      {
-        "news_id": "20261130091349",
-        "date": "2026-11-30",
-        "roc_date": "115-11-30",
-        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
-        "unit": "環境部環境資訊科技司",
-        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
-        "policy_keywords": [
-          "碳費徵收",
-          "氣候變遷與調適",
-          "資源循環",
-          "減塑與一次用產品",
-          "空氣品質",
-          "水質保護",
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
-      },
-      {
-        "news_id": "20261127160741",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "小小環境記者大哉問！彭啓明與臺北歐洲學校學童暢談永續飲食",
-        "unit": "環境部環境保護司",
-        "summary": "每天吃的午餐和氣候變遷有什麼關係？學校午餐可以更環保嗎？我們又能為地球做些什麼？環境部長彭啓明今（27）日迎來一群特別的訪客——臺北歐洲學校（Taipei European School, TES）小學部「青年環境記者社團（Young Reporters for the Environment, YRE）」師生一行。小小記者們帶著滿滿的好奇心，與彭部長交流低碳飲食、糧食安全及食物浪費等議題，發表「食物永續：我們的聲音，我們的未來」專題簡報，彭部長也透過生活化的例子，一一回應孩子們的提問，分享環境部正在推動的各項永續行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "綠色消費與標章",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14599",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wwk2dnaj.bke.JPG"
       }
     ]
   },
@@ -1770,8 +1758,8 @@
       "包裝減量"
     ],
     "total_count": 294,
-    "last_30_days_count": 8,
-    "prev_30_days_count": 6,
+    "last_30_days_count": 7,
+    "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1999,7 +1987,7 @@
     ],
     "total_count": 2421,
     "last_30_days_count": 10,
-    "prev_30_days_count": 10,
+    "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -2487,8 +2475,8 @@
       "地下水",
       "污水"
     ],
-    "total_count": 2417,
-    "last_30_days_count": 15,
+    "total_count": 2418,
+    "last_30_days_count": 16,
     "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 30,
@@ -2516,9 +2504,28 @@
       "2023": 41,
       "2024": 53,
       "2025": 70,
-      "2026": 70
+      "2026": 71
     },
     "latest_news": [
+      {
+        "news_id": "20261212172727",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
+        "unit": "環境部水質保護司",
+        "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
+        "policy_keywords": [
+          "淨零轉型",
+          "資源循環",
+          "水質保護",
+          "環境教育與綠領人才",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
+      },
       {
         "news_id": "20261208151952",
         "date": "2026-12-08",
@@ -2671,27 +2678,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14604",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zaa2iu4w.s3x.jpg"
-      },
-      {
-        "news_id": "20261130091349",
-        "date": "2026-11-30",
-        "roc_date": "115-11-30",
-        "title": "環境部官網11月30日換新裝！不用猜、隨時問、環境新知每天掌握！",
-        "unit": "環境部環境資訊科技司",
-        "summary": "機車排氣定檢怎麼查？家裡的保麗龍能不能回收？廢鋰電池該怎麼處理？以前要找這些答案，常常得先猜「這件事歸哪個單位管」，再一層一層點進去。從今（30）日起，環境部全球資訊網（以下簡稱官網）全新改版上線，您可以依關心的「主題」找，也可以依「想辦的事」找；有問題，隨時可以問24小時在線的「AI智慧客服」（官網首頁問啓明）；想天天掌握環境部最新消息，還可以使用免費的「AI訂閱提示詞」，讓AI幫您整理每日新聞重點。",
-        "policy_keywords": [
-          "碳費徵收",
-          "氣候變遷與調適",
-          "資源循環",
-          "減塑與一次用產品",
-          "空氣品質",
-          "水質保護",
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
       }
     ]
   },
@@ -3126,8 +3112,8 @@
       "PFAS"
     ],
     "total_count": 629,
-    "last_30_days_count": 8,
-    "prev_30_days_count": 5,
+    "last_30_days_count": 7,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 8,
       "2002": 6,
@@ -3348,8 +3334,8 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1066,
-    "last_30_days_count": 18,
+    "total_count": 1068,
+    "last_30_days_count": 20,
     "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
@@ -3377,9 +3363,45 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 109
+      "2026": 111
     },
     "latest_news": [
+      {
+        "news_id": "20261212173808",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手荒野保護協會推動國土綠蔭，串聯生態保育與公民行動，共築人與自然共融的韌性城市！",
+        "unit": "環境部氣候變遷署",
+        "summary": "環境部今（12）日與荒野保護協會共同舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會，由環境部彭啓明部長主持，邀集荒野保護協會李騏廷理事長及荒野保護協會夥伴進行交流，現場共143人與會，透過政策說明、都市林素養、公園生態化專題分享及綜合座談，探討如何結合民間團體的生態保育專業與公民參與力量，共同打造兼具氣候韌性、生物多樣性及健康生活品質的都市環境。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "資源循環",
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14692",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xy5snymi.aqa.jpg"
+      },
+      {
+        "news_id": "20261212172727",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
+        "unit": "環境部水質保護司",
+        "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
+        "policy_keywords": [
+          "淨零轉型",
+          "資源循環",
+          "水質保護",
+          "環境教育與綠領人才",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
+      },
       {
         "news_id": "20261210155610",
         "date": "2026-12-10",
@@ -3536,46 +3558,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
-      },
-      {
-        "news_id": "20261127152640",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "從知識到行動！環境部攜手亞太夥伴將永續理念轉化為具體區域行動",
-        "unit": "環境部環境保護司",
-        "summary": "為深化亞太地區環境教育跨國合作，環境部（全球環境教育夥伴亞太中心，GEEP APRC）今（27）日舉辦「2026年環境教育線上國際研討會」。本次研討會以「從知識到行動」為主題，深入探討「氣候調適與韌性環境」、「資源循環與永續生活」、「綠色創新與行動」及「亞太青年實習與國際交流沙龍」等四大面向，吸引來自臺灣、不丹、印度、印尼、日本、南韓、泰國及菲律賓等亞太國家環境教育專家、政府代表、民間實務推動者及青年行動者齊聚線上，進行深度跨國對談，共同將永續理念轉化為具體區域行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
-      },
-      {
-        "news_id": "20261123193317",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "環境部表揚空品淨化區優良認養單位，凝聚公私協力，共同推動國土綠蔭！",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（23）日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會及「115年度空氣品質淨化區優良認養單位頒獎典禮」，由部長彭啓明主持，邀集地方環保局、評審委員及認養單位等線上線下共226人與會，聚焦都市林政策、樹木養護及木質資源循環等議題。環境部期盼以既有空品淨化區為基礎，串聯地方政府、企業與社區資源，將單點綠地擴展為兼具降溫、生態與休憩功能的綠色網絡，強化城市氣候韌性。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "環境教育與綠領人才",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
       }
     ]
   },
@@ -3827,8 +3809,8 @@
       "國際研討會"
     ],
     "total_count": 510,
-    "last_30_days_count": 23,
-    "prev_30_days_count": 7,
+    "last_30_days_count": 22,
+    "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -4531,8 +4513,8 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 413,
-    "last_30_days_count": 10,
+    "total_count": 414,
+    "last_30_days_count": 11,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 3,
@@ -4560,9 +4542,28 @@
       "2023": 13,
       "2024": 21,
       "2025": 43,
-      "2026": 38
+      "2026": 39
     },
     "latest_news": [
+      {
+        "news_id": "20261212172727",
+        "date": "2026-12-12",
+        "roc_date": "115-12-12",
+        "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
+        "unit": "環境部水質保護司",
+        "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
+        "policy_keywords": [
+          "淨零轉型",
+          "資源循環",
+          "水質保護",
+          "環境教育與綠領人才",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
+      },
       {
         "news_id": "20261211183627",
         "date": "2026-12-11",
@@ -4750,26 +4751,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14536",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/lpgfftbv.joq.jpg"
-      },
-      {
-        "news_id": "20261118203907",
-        "date": "2026-11-18",
-        "roc_date": "115-11-18",
-        "title": "呼應COP31「以人為本」行動 環境部辦公正轉型論壇　 串聯智庫、原鄉與青年實踐開放治理",
-        "unit": "環境部氣候變遷署",
-        "summary": "呼應聯合國氣候變化公約第31次締約方大會(UNFCCC COP31)本(18)日主題「人類、社會發展與性別(Human and Social Development, Gender)」，環境部今(18)日舉辦COP31系列活動「公正轉型、社會溝通與公眾參與」線上論壇。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14526",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zfnzzzdx.4ks.jpg"
       }
     ]
   }
