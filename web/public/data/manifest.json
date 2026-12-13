@@ -1,12 +1,12 @@
 {
-  "total_news": 11547,
-  "total_relation_edges": 56433,
+  "total_news": 11549,
+  "total_relation_edges": 56446,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-12",
-  "updated_at": "2026-12-12T19:51:52+08:00",
-  "dataset_version": "00c3c2e26047ca5f",
-  "dataset_sha256": "00c3c2e26047ca5f11066d8527a1bd685be992897b5d3f399e7ee9c28a4abf4b",
+  "date_end": "2026-12-13",
+  "updated_at": "2026-12-14T01:48:43+08:00",
+  "dataset_version": "8277eb49dbe0a98b",
+  "dataset_sha256": "8277eb49dbe0a98bbf739bc91a7df928a6cf9ebbd5aa460cb265df16c7fe6366",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,46 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 66,
-  "prev_30_days_count": 63,
-  "last_30_days_delta": 3,
-  "last_30_days_pct": 4.8,
+  "last_30_days_count": 64,
+  "prev_30_days_count": 66,
+  "last_30_days_delta": -2,
+  "last_30_days_pct": -3.0,
   "latest_news": [
+    {
+      "news_id": "20261213155135",
+      "date": "2026-12-13",
+      "roc_date": "115-12-13",
+      "title": "畜牧糞尿變綠能、資源循環創永續！ 「臺南市八翁里畜牧糞尿資源化處理中心（二期）」 正式啟用",
+      "unit": "環境部水質保護司",
+      "summary": "「臺南市八翁里畜牧糞尿資源化處理中心（二期）」，今(12/13)日在臺南市副市長殷世熙及環境部彭啓明部長的共同見證下，正式啟用。環境部與臺南市政府攜手合作，延續八翁里一期畜牧糞尿資源化推動成果，彭啓明部長表示，自己也是臺南的女婿，對臺南有著深厚的情感。牛奶是民眾日常喜愛的飲品，透過畜牧糞尿資源化及循環經濟模式，不僅能讓民眾享用優質乳品，也能兼顧畜牧產業發展與環境污染改善，創造環境與產業雙贏。未來環境部也將積極推動資源循環產業與金融市場接軌，規劃推出資源循環產業ETF，期盼於未來一年內上市發行，引導民間資金投入資源循環產業發展；同時也期待未來能與米其林餐廳結合，將資源循環理念融入餐飲及日常生活，從產地到餐桌，打造兼具環境永續與經濟價值的循環經濟模式。",
+      "policy_keywords": [
+        "淨零轉型",
+        "資源循環",
+        "水質保護",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14694",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xir3xfnh.ien.JPG"
+    },
+    {
+      "news_id": "20261213144623",
+      "date": "2026-12-13",
+      "roc_date": "115-12-13",
+      "title": "告別歷史包袱! 環境部補助13億元 攜手南高二市啟動二仁溪廢棄物清理",
+      "unit": "環境部環境管理署",
+      "summary": "環境部彭部長啓明今(13)日參加臺南市政府於南萣橋下舉辦之「二仁溪河道廢棄物清理第二期專案計畫」開工典禮，與地方各界及在地鄉親共同見證二仁溪揮別歷史包袱、走向蛻變重生的重要里程碑。",
+      "policy_keywords": [
+        "廢棄物與環保犯罪",
+        "空氣品質",
+        "水質保護"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14693",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/iypeg1aw.sil.jpg"
+    },
     {
       "news_id": "20261212173808",
       "date": "2026-12-12",
@@ -194,40 +229,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14659",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/woayluyi.g35.JPG"
-    },
-    {
-      "news_id": "20261208113947",
-      "date": "2026-12-08",
-      "roc_date": "115-12-08",
-      "title": "環境部攜手中興大學深化跨域合作 聚焦氣候調適、資源循環及都市環境衛生生物治理",
-      "unit": "環境部化學物質管理署",
-      "summary": "為強化環境政策與學術研究的連結，環境部與國立中興大學今(8)日簽署合作備忘錄，將整合政府政策推動與大學科研能量，聚焦氣候調適、資源循環，以及都市生態與有害環境衛生生物綜合管理等議題，透過跨領域研究、技術交流及人才培育，促進科研成果實務應用，共同提升國家環境治理效能。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "資源循環",
-        "化學物質與毒化物",
-        "環境教育與綠領人才"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
-    },
-    {
-      "news_id": "20261208110029",
-      "date": "2026-12-08",
-      "roc_date": "115-12-08",
-      "title": "從源頭水庫到家戶　環境部一條龍把關飲用水安全",
-      "unit": "環境部水質保護司",
-      "summary": "為讓國人掌握飲用水把關全貌，環境部今(7)日公開從「水庫、取水口、河川、淨水場至配水端」之一條龍長期水質監測成果。科學數據顯示，我國水庫水質穩定、河川水質大幅改善，自來水合格率逾99%，新興污染物濃度亦遠低於國際健康限值，全民飲用水安全無虞。",
-      "policy_keywords": [
-        "水質保護",
-        "化學物質與毒化物"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14657",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/n5sytv15.ks4.png"
     }
   ]
 }
