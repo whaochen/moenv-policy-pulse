@@ -11,8 +11,8 @@
       "碳費申報"
     ],
     "total_count": 102,
-    "last_30_days_count": 12,
-    "prev_30_days_count": 2,
+    "last_30_days_count": 11,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1030,8 +1030,8 @@
       "低碳"
     ],
     "total_count": 963,
-    "last_30_days_count": 30,
-    "prev_30_days_count": 15,
+    "last_30_days_count": 28,
+    "prev_30_days_count": 17,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1278,8 +1278,8 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 770,
-    "last_30_days_count": 35,
+    "total_count": 772,
+    "last_30_days_count": 37,
     "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 2,
@@ -1307,9 +1307,42 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 192
+      "2026": 194
     },
     "latest_news": [
+      {
+        "news_id": "20261214165123",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "科技防疫再升級 無人機築起空中防線",
+        "unit": "環境部化學物質管理署",
+        "summary": "為克服屋頂天溝等高處登革熱病媒蚊的人力防治死角，保障第一線人員作業安全，環境部化學物質管理署（下稱化學署），參考高雄市等地方政府實戰經驗及執行方式，擬訂「無人機輔助高空病媒蚊防治作業實務參考資料（草案）」，並於今（14）日在高雄市果菜市場辦理實地觀摩交流說明會，邀集各縣市衛生、環保局處代表與會。透過現場飛行投藥演練與指引解析，廣納地方建議，完善防治方法，提升全國登革熱精準防疫量能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14701",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/b1bemxc4.wpz.jpg"
+      },
+      {
+        "news_id": "20261214124906",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "別讓隱形化學危機近身！環境部聚焦女性健康與日常烹調，專家教你遠離環境荷爾蒙",
+        "unit": "環境部化學物質管理署",
+        "summary": "每天接觸的貼身用品、餐桌上香噴噴的氣炸鍋料理，其實都可能藏著看不見的健康考驗！環境部化學署長期投入與民眾日常息息相關的「環境荷爾蒙」議題，不僅積極接軌國際，更攜手各部會推動「環境荷爾蒙管理計畫」與「PFAS管理行動計畫」等，從源頭替全民健康把關。為了讓生硬的化學安全知識走入生活，化學署特別與主婦聯盟合作規劃了系列講座，並於今（14）日舉辦第一場「守護女性與未來—環境荷爾蒙的健康風險與防護對策」座談會，從民眾與女性最切身的生活情境出發，與主婦聯盟、屏東科技大學、國家環境醫學研究所及台灣性平教育協會等專家學者齊聚一堂，交流日常防護之道。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "空氣品質",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14697",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/z5kapgdp.gf5.jpg"
+      },
       {
         "news_id": "20261212173808",
         "date": "2026-12-12",
@@ -1464,44 +1497,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14654",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/if3zv41m.nbp.jpg"
-      },
-      {
-        "news_id": "20261206141333",
-        "date": "2026-12-06",
-        "roc_date": "115-12-06",
-        "title": "環境部釋出近1.4萬本研究報告　讓AI更懂臺灣人怎麼談環境",
-        "unit": "環境部環境資訊科技司",
-        "summary": "環境部參加數位發展部推動的「臺灣主權AI訓練語料庫」，將二十多年來累積的近1.4萬本環境研究報告，整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約35億詞元，佔整體AI訓練語料數量超過一半，居全國政府機關第一名。環境部表示，希望讓AI從臺灣的環境經驗學習在地用語，未來民眾用日常生活中的說法詢問環境問題，AI也能理解提問的意思，用大家熟悉的語言把專業資訊說清楚。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "水質保護",
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "20261204181428",
-        "date": "2026-12-04",
-        "roc_date": "115-12-04",
-        "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
-        "unit": "環境部國家環境研究院",
-        "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "水質保護",
-          "環評制度",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
       }
     ]
   },
@@ -1518,9 +1513,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1609,
-    "last_30_days_count": 27,
-    "prev_30_days_count": 21,
+    "total_count": 1610,
+    "last_30_days_count": 28,
+    "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1547,9 +1542,27 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 204
+      "2026": 205
     },
     "latest_news": [
+      {
+        "news_id": "20261214174213",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "環境部攜手縣市完備116年全面禁止廚餘養豬配套措施",
+        "unit": "環境部環境管理署",
+        "summary": "因應116年起全面禁止廚餘養豬政策，環境部於今(14)日下午召開「116年廚餘全面禁止養豬廚餘清理費用及流向管控會議」，由沈志修常務次長主持，邀集各縣市環保機關及公有大型焚化廠等單位共同研商廚餘去化、清理價格合理性與流向管控措施。環境部表示，目前部分縣市已訂有公有再利用設施之事業廚餘收費標準，相關價格均已公開供民眾及業者參考；針對尚未訂定收費標準之縣市，環境部已請各縣市加速訂定對外收費標準，以協助事業廚餘去化並維持市場價格透明合理。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
+        "source_url_status": "",
+        "attach_url": ""
+      },
       {
         "news_id": "20261213155135",
         "date": "2026-12-13",
@@ -1715,31 +1728,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261204153905",
-        "date": "2026-12-04",
-        "roc_date": "115-12-04",
-        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
       }
     ]
   },
@@ -1759,7 +1747,7 @@
     ],
     "total_count": 294,
     "last_30_days_count": 7,
-    "prev_30_days_count": 7,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1985,8 +1973,8 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2422,
-    "last_30_days_count": 11,
+    "total_count": 2423,
+    "last_30_days_count": 12,
     "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 34,
@@ -2014,9 +2002,27 @@
       "2023": 59,
       "2024": 82,
       "2025": 107,
-      "2026": 103
+      "2026": 104
     },
     "latest_news": [
+      {
+        "news_id": "20261214174213",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "環境部攜手縣市完備116年全面禁止廚餘養豬配套措施",
+        "unit": "環境部環境管理署",
+        "summary": "因應116年起全面禁止廚餘養豬政策，環境部於今(14)日下午召開「116年廚餘全面禁止養豬廚餘清理費用及流向管控會議」，由沈志修常務次長主持，邀集各縣市環保機關及公有大型焚化廠等單位共同研商廚餘去化、清理價格合理性與流向管控措施。環境部表示，目前部分縣市已訂有公有再利用設施之事業廚餘收費標準，相關價格均已公開供民眾及業者參考；針對尚未訂定收費標準之縣市，環境部已請各縣市加速訂定對外收費標準，以協助事業廚餘去化並維持市場價格透明合理。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
+        "source_url_status": "",
+        "attach_url": ""
+      },
       {
         "news_id": "20261213144623",
         "date": "2026-12-13",
@@ -2183,27 +2189,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14563",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5uqugewy.unq.jpg"
-      },
-      {
-        "news_id": "20261121090641",
-        "date": "2026-11-21",
-        "roc_date": "115-11-21",
-        "title": "呼應 COP31 零廢棄主題 臺灣強化與各國循環經濟合作",
-        "unit": "環境部資源循環署",
-        "summary": "第31屆聯合國氣候變化綱要公約締約方大會（COP31）落幕，主辦國土耳其將「零廢棄」（Zero Waste）與循環經濟列為全球氣候行動的重要主題。環境部長彭啓明今（21）日表示，臺灣高度重視COP31所倡議的零廢棄與循環經濟方向，並將資源循環視為推動淨零轉型、強化資源安全及產業競爭力的重要策略。臺灣不僅將持續深化國內循環經濟政策，也願意分享多年累積的資源回收、技術創新及產業發展經驗，積極與國際夥伴合作，共同推動循環材料應用及跨境循環供應鏈，讓循環經濟成為全球氣候行動與綠色成長的新動力。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "綠色消費與標章",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14539",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -2222,8 +2207,8 @@
       "空污費",
       "移動污染源"
     ],
-    "total_count": 1580,
-    "last_30_days_count": 10,
+    "total_count": 1581,
+    "last_30_days_count": 11,
     "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 36,
@@ -2251,9 +2236,26 @@
       "2023": 69,
       "2024": 84,
       "2025": 59,
-      "2026": 48
+      "2026": 49
     },
     "latest_news": [
+      {
+        "news_id": "20261214124906",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "別讓隱形化學危機近身！環境部聚焦女性健康與日常烹調，專家教你遠離環境荷爾蒙",
+        "unit": "環境部化學物質管理署",
+        "summary": "每天接觸的貼身用品、餐桌上香噴噴的氣炸鍋料理，其實都可能藏著看不見的健康考驗！環境部化學署長期投入與民眾日常息息相關的「環境荷爾蒙」議題，不僅積極接軌國際，更攜手各部會推動「環境荷爾蒙管理計畫」與「PFAS管理行動計畫」等，從源頭替全民健康把關。為了讓生硬的化學安全知識走入生活，化學署特別與主婦聯盟合作規劃了系列講座，並於今（14）日舉辦第一場「守護女性與未來—環境荷爾蒙的健康風險與防護對策」座談會，從民眾與女性最切身的生活情境出發，與主婦聯盟、屏東科技大學、國家環境醫學研究所及台灣性平教育協會等專家學者齊聚一堂，交流日常防護之道。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "空氣品質",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14697",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/z5kapgdp.gf5.jpg"
+      },
       {
         "news_id": "20261213144623",
         "date": "2026-12-13",
@@ -2434,24 +2436,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14534",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/eiihx0uz.jop.jpg"
-      },
-      {
-        "news_id": "20261119100502",
-        "date": "2026-11-19",
-        "roc_date": "115-11-19",
-        "title": "環境部預告「鋼鐵業集塵灰高溫冶煉設施戴奧辛管制及排放標準」修正草案",
-        "unit": "環境部大氣環境司",
-        "summary": "為強化鋼鐵業集塵灰高溫冶煉設施之空氣污染管制，環境部今日預告修正「鋼鐵業集塵灰高溫冶煉設施戴奧辛管制及排放標準」草案，本次修法重點在於加嚴鋼鐵業集塵灰高溫冶煉設施之戴奧辛排放標準，並於本行業別中，新增粒狀污染物、硫氧化物、氮氧化物及一氧化碳排放標準，且將法規名稱修正為「鋼鐵業集塵灰高溫冶煉設施空氣污染物管制及排放標準」，以擴大此冶煉設施空氣污染物管制對象及範圍，以期降低空氣污染物排放，提升空氣品質。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14527",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/jBfZozwN6qzuUtI"
       }
     ]
   },
@@ -3108,8 +3092,8 @@
       "石綿",
       "PFAS"
     ],
-    "total_count": 629,
-    "last_30_days_count": 6,
+    "total_count": 631,
+    "last_30_days_count": 8,
     "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 8,
@@ -3137,9 +3121,42 @@
       "2023": 22,
       "2024": 37,
       "2025": 30,
-      "2026": 49
+      "2026": 51
     },
     "latest_news": [
+      {
+        "news_id": "20261214165123",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "科技防疫再升級 無人機築起空中防線",
+        "unit": "環境部化學物質管理署",
+        "summary": "為克服屋頂天溝等高處登革熱病媒蚊的人力防治死角，保障第一線人員作業安全，環境部化學物質管理署（下稱化學署），參考高雄市等地方政府實戰經驗及執行方式，擬訂「無人機輔助高空病媒蚊防治作業實務參考資料（草案）」，並於今（14）日在高雄市果菜市場辦理實地觀摩交流說明會，邀集各縣市衛生、環保局處代表與會。透過現場飛行投藥演練與指引解析，廣納地方建議，完善防治方法，提升全國登革熱精準防疫量能。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14701",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/b1bemxc4.wpz.jpg"
+      },
+      {
+        "news_id": "20261214124906",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "別讓隱形化學危機近身！環境部聚焦女性健康與日常烹調，專家教你遠離環境荷爾蒙",
+        "unit": "環境部化學物質管理署",
+        "summary": "每天接觸的貼身用品、餐桌上香噴噴的氣炸鍋料理，其實都可能藏著看不見的健康考驗！環境部化學署長期投入與民眾日常息息相關的「環境荷爾蒙」議題，不僅積極接軌國際，更攜手各部會推動「環境荷爾蒙管理計畫」與「PFAS管理行動計畫」等，從源頭替全民健康把關。為了讓生硬的化學安全知識走入生活，化學署特別與主婦聯盟合作規劃了系列講座，並於今（14）日舉辦第一場「守護女性與未來—環境荷爾蒙的健康風險與防護對策」座談會，從民眾與女性最切身的生活情境出發，與主婦聯盟、屏東科技大學、國家環境醫學研究所及台灣性平教育協會等專家學者齊聚一堂，交流日常防護之道。",
+        "policy_keywords": [
+          "氣候變遷與調適",
+          "空氣品質",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14697",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/z5kapgdp.gf5.jpg"
+      },
       {
         "news_id": "20261210155610",
         "date": "2026-12-10",
@@ -3282,39 +3299,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14487",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14485",
-        "date": "2026-11-11",
-        "roc_date": "115-11-11",
-        "title": "環境部與新北市共同打造北區化災複合型訓練基地強化跨機關應變量能",
-        "unit": "環境部化學物質管理署",
-        "summary": "為強化國家整體化學防災韌性，環境部與新北市政府合作共同建置「北區複合型災害環境事故應變暨訓練中心」，今（11）日舉行動土典禮，由環境部部長彭啓明、新北市長侯友宜、中央、地方各界貴賓共同見證，象徵中央與地方跨域治理的重大里程碑，不僅填補北部地區救災訓練量能缺口，更具體落實「全社會防衛韌性」之國家戰略目標。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14485",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14446",
-        "date": "2026-11-08",
-        "roc_date": "115-11-08",
-        "title": "國環院邀集產官學對話水資源永續 聚焦PFAS、廢水稀有及有價資源回收、綠能轉型",
-        "unit": "環境部國家環境研究院",
-        "summary": "環境部國家環境研究院（國環院)3日邀集產官學研近百人，聚焦節能創能、資源循環、新興污染物PFAS管理及再生水供需等議題，透過專題交流與綜合座談，探討有價資源回收及綠色創能技術，促進產業轉型與跨域合作，共同推動水資源永續利用。",
-        "policy_keywords": [
-          "資源循環",
-          "化學物質與毒化物",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14446",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3332,8 +3316,8 @@
       "證照"
     ],
     "total_count": 1068,
-    "last_30_days_count": 20,
-    "prev_30_days_count": 13,
+    "last_30_days_count": 18,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -4047,8 +4031,8 @@
       "檢警環",
       "移送法辦"
     ],
-    "total_count": 1862,
-    "last_30_days_count": 5,
+    "total_count": 1863,
+    "last_30_days_count": 6,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 28,
@@ -4076,9 +4060,27 @@
       "2023": 56,
       "2024": 44,
       "2025": 56,
-      "2026": 52
+      "2026": 53
     },
     "latest_news": [
+      {
+        "news_id": "20261214174213",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "環境部攜手縣市完備116年全面禁止廚餘養豬配套措施",
+        "unit": "環境部環境管理署",
+        "summary": "因應116年起全面禁止廚餘養豬政策，環境部於今(14)日下午召開「116年廚餘全面禁止養豬廚餘清理費用及流向管控會議」，由沈志修常務次長主持，邀集各縣市環保機關及公有大型焚化廠等單位共同研商廚餘去化、清理價格合理性與流向管控措施。環境部表示，目前部分縣市已訂有公有再利用設施之事業廚餘收費標準，相關價格均已公開供民眾及業者參考；針對尚未訂定收費標準之縣市，環境部已請各縣市加速訂定對外收費標準，以協助事業廚餘去化並維持市場價格透明合理。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
+        "source_url_status": "",
+        "attach_url": ""
+      },
       {
         "news_id": "20261208151952",
         "date": "2026-12-08",
@@ -4226,22 +4228,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14331",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14322",
-        "date": "2026-10-19",
-        "roc_date": "115-10-19",
-        "title": "網購「小型焚化爐」當心觸法！非法處理廢棄物最重可處7年有期徒刑",
-        "unit": "環境部環境管理署",
-        "summary": "",
-        "policy_keywords": [
-          "廢棄物與環保犯罪",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14322",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -4259,8 +4245,8 @@
       "永續長"
     ],
     "total_count": 56,
-    "last_30_days_count": 10,
-    "prev_30_days_count": 1,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -4510,8 +4496,8 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 415,
-    "last_30_days_count": 12,
+    "total_count": 416,
+    "last_30_days_count": 13,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 3,
@@ -4539,9 +4525,27 @@
       "2023": 13,
       "2024": 21,
       "2025": 43,
-      "2026": 40
+      "2026": 41
     },
     "latest_news": [
+      {
+        "news_id": "20261214174213",
+        "date": "2026-12-14",
+        "roc_date": "115-12-14",
+        "title": "環境部攜手縣市完備116年全面禁止廚餘養豬配套措施",
+        "unit": "環境部環境管理署",
+        "summary": "因應116年起全面禁止廚餘養豬政策，環境部於今(14)日下午召開「116年廚餘全面禁止養豬廚餘清理費用及流向管控會議」，由沈志修常務次長主持，邀集各縣市環保機關及公有大型焚化廠等單位共同研商廚餘去化、清理價格合理性與流向管控措施。環境部表示，目前部分縣市已訂有公有再利用設施之事業廚餘收費標準，相關價格均已公開供民眾及業者參考；針對尚未訂定收費標準之縣市，環境部已請各縣市加速訂定對外收費標準，以協助事業廚餘去化並維持市場價格透明合理。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
+        "source_url_status": "",
+        "attach_url": ""
+      },
       {
         "news_id": "20261213155135",
         "date": "2026-12-13",
@@ -4722,31 +4726,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14540",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/li452ghb.zcv.jpg"
-      },
-      {
-        "news_id": "20261120201727",
-        "date": "2026-11-20",
-        "roc_date": "115-11-20",
-        "title": "呼應《安塔利亞 AI承諾》臺灣願以全球 AI 供應鏈核心之力，打造 AI 與氣候共生的未來",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第31屆締約方大會（COP31）即將落幕，在土耳其安塔利亞舉行期間，主席國土耳其與國際電信聯盟（ITU）共同發起《安塔利亞人工智慧承諾》（Antalya Artificial Intelligence Pledge）。環境部長彭啓明今（20）日表示，臺灣歡迎並呼應這項承諾，也認同承諾中「讓 AI 成為氣候解決方案的一部分」的共同抱負，臺灣將以全球 AI 供應鏈核心的角色，協助世界各國創造 AI 與氣候共生的價值。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "空氣品質",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14537",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   }
