@@ -1,12 +1,12 @@
 {
-  "total_news": 11554,
-  "total_relation_edges": 56470,
+  "total_news": 11555,
+  "total_relation_edges": 56473,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-15",
-  "updated_at": "2026-12-15T14:12:19+08:00",
-  "dataset_version": "16a21d52b2578ccb",
-  "dataset_sha256": "16a21d52b2578ccbc81fa64b8c40bf9d9426de10595c36f0a6d805f721b5e2f7",
+  "date_end": "2026-12-17",
+  "updated_at": "2026-12-17T23:03:40+08:00",
+  "dataset_version": "b77629e22017b286",
+  "dataset_sha256": "b77629e22017b2860aea6ac86b5ad0076b73a921849fbb92d27947fdf8f9b20f",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,28 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 67,
-  "prev_30_days_count": 65,
-  "last_30_days_delta": 2,
-  "last_30_days_pct": 3.1,
+  "last_30_days_count": 64,
+  "prev_30_days_count": 64,
+  "last_30_days_delta": 0,
+  "last_30_days_pct": 0.0,
   "latest_news": [
+    {
+      "news_id": "20261217163904",
+      "date": "2026-12-17",
+      "roc_date": "115-12-17",
+      "title": "「袋袋箱傳」年末辦公室提案　設募集箱輕鬆支持 在地減塑",
+      "unit": "環境部資源循環署",
+      "summary": "年末整理辦公室，也能讓閒置好袋成為支持在地減塑的力量！環境部資源循環署邀請企業、機關團體在辦公室設置二手袋募集箱，下載並運用「袋袋箱傳」公版圖樣，號召同仁整理家中及辦公室用不到的紙袋、環保袋，以低成本參與資源循環。隨著歲末市集及年貨採買陸續展開，每位同仁帶來的幾只袋子，透過募集與媒合，就有機會成為民眾採買時的好幫手，讓年終整理多一份溫暖，也為在地減塑盡一份心力。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "資源循環",
+        "減塑與一次用產品"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14721",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/qgqdptfj.4op.png"
+    },
     {
       "news_id": "20261215115006",
       "date": "2026-12-15",
@@ -199,26 +216,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
-    },
-    {
-      "news_id": "20261211201746",
-      "date": "2026-12-11",
-      "roc_date": "115-12-11",
-      "title": "臺灣總量管制排放交易(TW ETS)試行計畫啟動",
-      "unit": "環境部氣候變遷署",
-      "summary": "今(11)日環境部彭啓明部長、謝燕儒政務次長、相關部會及綠色成長聯盟共同參加臺灣碳權交易所舉辦「臺灣碳排放交易試行平台啟動儀式暨碳市場發展論壇」，彭部長宣布我國在碳費基礎上，啟動總量管制排放交易試行計畫，是臺灣氣候治理很重要的一刻。",
-      "policy_keywords": [
-        "碳費徵收",
-        "自主減量計畫",
-        "碳定價與ETS",
-        "淨零轉型",
-        "氣候變遷與調適",
-        "ESG與永續金融"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14690",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ghef1pdt.2nn.jpg"
     }
   ]
 }

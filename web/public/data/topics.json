@@ -524,8 +524,8 @@
       "碳權"
     ],
     "total_count": 111,
-    "last_30_days_count": 12,
-    "prev_30_days_count": 1,
+    "last_30_days_count": 11,
+    "prev_30_days_count": 2,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -786,8 +786,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 448,
-    "last_30_days_count": 13,
+    "total_count": 449,
+    "last_30_days_count": 14,
     "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 1,
@@ -815,9 +815,26 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 38
+      "2026": 39
     },
     "latest_news": [
+      {
+        "news_id": "20261217163904",
+        "date": "2026-12-17",
+        "roc_date": "115-12-17",
+        "title": "「袋袋箱傳」年末辦公室提案　設募集箱輕鬆支持 在地減塑",
+        "unit": "環境部資源循環署",
+        "summary": "年末整理辦公室，也能讓閒置好袋成為支持在地減塑的力量！環境部資源循環署邀請企業、機關團體在辦公室設置二手袋募集箱，下載並運用「袋袋箱傳」公版圖樣，號召同仁整理家中及辦公室用不到的紙袋、環保袋，以低成本參與資源循環。隨著歲末市集及年貨採買陸續展開，每位同仁帶來的幾只袋子，透過募集與媒合，就有機會成為民眾採買時的好幫手，讓年終整理多一份溫暖，也為在地減塑盡一份心力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14721",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/qgqdptfj.4op.png"
+      },
       {
         "news_id": "20261211183627",
         "date": "2026-12-11",
@@ -996,23 +1013,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
-      },
-      {
-        "news_id": "20261126142846",
-        "date": "2026-11-26",
-        "roc_date": "115-11-26",
-        "title": "歲末整理捐好袋　企業持續響應「袋袋箱傳」支持日常減塑",
-        "unit": "環境部資源循環署",
-        "summary": "環境部資源循環署推動「袋袋箱傳」二手袋循環平台，已串聯逾200個企業募集袋源與市場、商圈及鄰里店家的用袋需求，透過員工募集、分批供袋及平台媒合，讓閒置提袋重新找到使用機會。其中，聯華電子累計登錄供袋11次、募集1.4萬個；兆豐金控亦延續前期踴躍響應的成果，近期再度啟動第二波企業募袋行動，號召同仁於歲末盤點捐出好袋，展現企業持續參與日常減塑的行動力。",
-        "policy_keywords": [
-          "溫室氣體盤查登錄",
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14590",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4vfyvqeg.cng.jpg"
       }
     ]
   },
@@ -1030,8 +1030,8 @@
       "低碳"
     ],
     "total_count": 964,
-    "last_30_days_count": 29,
-    "prev_30_days_count": 17,
+    "last_30_days_count": 26,
+    "prev_30_days_count": 19,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1280,7 +1280,7 @@
       "國土綠蔭"
     ],
     "total_count": 773,
-    "last_30_days_count": 38,
+    "last_30_days_count": 36,
     "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 2,
@@ -1515,9 +1515,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1610,
+    "total_count": 1611,
     "last_30_days_count": 28,
-    "prev_30_days_count": 20,
+    "prev_30_days_count": 19,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1544,9 +1544,26 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 205
+      "2026": 206
     },
     "latest_news": [
+      {
+        "news_id": "20261217163904",
+        "date": "2026-12-17",
+        "roc_date": "115-12-17",
+        "title": "「袋袋箱傳」年末辦公室提案　設募集箱輕鬆支持 在地減塑",
+        "unit": "環境部資源循環署",
+        "summary": "年末整理辦公室，也能讓閒置好袋成為支持在地減塑的力量！環境部資源循環署邀請企業、機關團體在辦公室設置二手袋募集箱，下載並運用「袋袋箱傳」公版圖樣，號召同仁整理家中及辦公室用不到的紙袋、環保袋，以低成本參與資源循環。隨著歲末市集及年貨採買陸續展開，每位同仁帶來的幾只袋子，透過募集與媒合，就有機會成為民眾採買時的好幫手，讓年終整理多一份溫暖，也為在地減塑盡一份心力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14721",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/qgqdptfj.4op.png"
+      },
       {
         "news_id": "20261214174213",
         "date": "2026-12-14",
@@ -1711,25 +1728,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14654",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/if3zv41m.nbp.jpg"
-      },
-      {
-        "news_id": "20261206141333",
-        "date": "2026-12-06",
-        "roc_date": "115-12-06",
-        "title": "環境部釋出近1.4萬本研究報告　讓AI更懂臺灣人怎麼談環境",
-        "unit": "環境部環境資訊科技司",
-        "summary": "環境部參加數位發展部推動的「臺灣主權AI訓練語料庫」，將二十多年來累積的近1.4萬本環境研究報告，整理成可供大型語言模型訓練的繁體中文語料並對外釋出，規模約35億詞元，佔整體AI訓練語料數量超過一半，居全國政府機關第一名。環境部表示，希望讓AI從臺灣的環境經驗學習在地用語，未來民眾用日常生活中的說法詢問環境問題，AI也能理解提問的意思，用大家熟悉的語言把專業資訊說清楚。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "水質保護",
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14650",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1747,8 +1745,8 @@
       "袋袋箱傳",
       "包裝減量"
     ],
-    "total_count": 294,
-    "last_30_days_count": 7,
+    "total_count": 295,
+    "last_30_days_count": 8,
     "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
@@ -1776,9 +1774,26 @@
       "2023": 21,
       "2024": 20,
       "2025": 14,
-      "2026": 65
+      "2026": 66
     },
     "latest_news": [
+      {
+        "news_id": "20261217163904",
+        "date": "2026-12-17",
+        "roc_date": "115-12-17",
+        "title": "「袋袋箱傳」年末辦公室提案　設募集箱輕鬆支持 在地減塑",
+        "unit": "環境部資源循環署",
+        "summary": "年末整理辦公室，也能讓閒置好袋成為支持在地減塑的力量！環境部資源循環署邀請企業、機關團體在辦公室設置二手袋募集箱，下載並運用「袋袋箱傳」公版圖樣，號召同仁整理家中及辦公室用不到的紙袋、環保袋，以低成本參與資源循環。隨著歲末市集及年貨採買陸續展開，每位同仁帶來的幾只袋子，透過募集與媒合，就有機會成為民眾採買時的好幫手，讓年終整理多一份溫暖，也為在地減塑盡一份心力。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14721",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/qgqdptfj.4op.png"
+      },
       {
         "news_id": "20261210193413",
         "date": "2026-12-10",
@@ -1940,22 +1955,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14438",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "14393",
-        "date": "2026-10-30",
-        "roc_date": "115-10-30",
-        "title": "「2026 綠意匠心評比大賞」揭曉 包裝減量結合創新設計，共創循環永續價值",
-        "unit": "環境部資源循環署",
-        "summary": "環境部資源循環署辦理「2026 綠意匠心評比大賞」，鼓勵企業從商品包裝設計出發，落實源頭減量、材質優化及循環利用，兼顧商品保護、使用便利與環境永續。本年度評比結果出爐，「產品獎」分為單元產品、組合產品及禮盒 3 類，各選出 3 名；另選出 4 家企業獲頒「企業獎」，展現業界推動永續包裝的創意與成果。",
-        "policy_keywords": [
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14393",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -2451,8 +2450,8 @@
       "污水"
     ],
     "total_count": 2422,
-    "last_30_days_count": 20,
-    "prev_30_days_count": 0,
+    "last_30_days_count": 19,
+    "prev_30_days_count": 1,
     "yearly_counts": {
       "2001": 30,
       "2002": 53,
@@ -3315,8 +3314,8 @@
       "證照"
     ],
     "total_count": 1069,
-    "last_30_days_count": 19,
-    "prev_30_days_count": 14,
+    "last_30_days_count": 18,
+    "prev_30_days_count": 13,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3556,7 +3555,7 @@
       "友善食力"
     ],
     "total_count": 379,
-    "last_30_days_count": 7,
+    "last_30_days_count": 6,
     "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 5,
@@ -3795,8 +3794,8 @@
       "國際研討會"
     ],
     "total_count": 510,
-    "last_30_days_count": 21,
-    "prev_30_days_count": 9,
+    "last_30_days_count": 19,
+    "prev_30_days_count": 11,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
