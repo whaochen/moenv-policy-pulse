@@ -11,8 +11,8 @@
       "碳費申報"
     ],
     "total_count": 102,
-    "last_30_days_count": 11,
-    "prev_30_days_count": 3,
+    "last_30_days_count": 10,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -524,8 +524,8 @@
       "碳權"
     ],
     "total_count": 111,
-    "last_30_days_count": 11,
-    "prev_30_days_count": 2,
+    "last_30_days_count": 10,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1030,8 +1030,8 @@
       "低碳"
     ],
     "total_count": 964,
-    "last_30_days_count": 26,
-    "prev_30_days_count": 19,
+    "last_30_days_count": 25,
+    "prev_30_days_count": 20,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1280,8 +1280,8 @@
       "國土綠蔭"
     ],
     "total_count": 773,
-    "last_30_days_count": 36,
-    "prev_30_days_count": 20,
+    "last_30_days_count": 35,
+    "prev_30_days_count": 21,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1515,9 +1515,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1611,
-    "last_30_days_count": 28,
-    "prev_30_days_count": 19,
+    "total_count": 1612,
+    "last_30_days_count": 29,
+    "prev_30_days_count": 18,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1544,9 +1544,26 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 206
+      "2026": 207
     },
     "latest_news": [
+      {
+        "news_id": "20261218144139",
+        "date": "2026-12-18",
+        "roc_date": "115-12-18",
+        "title": "環境部預告修正「應檢具事業廢棄物清理計畫書之事業」草案",
+        "unit": "環境部資源循環署",
+        "summary": "環境部為完善連鎖餐館業管理體系及明確廢食用油源頭管制，持續精進廢棄物清理流向管制，調整連鎖餐館業納管條件，並配合地方實務執行情形及管理需求，強化自行再利用之事業管理，預告修正「應檢具事業廢棄物清理計畫書之事業」公告條文草案。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14727",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/FEHoCBWuemGaxNU"
+      },
       {
         "news_id": "20261217163904",
         "date": "2026-12-17",
@@ -1709,25 +1726,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
-      },
-      {
-        "news_id": "20261207171635",
-        "date": "2026-12-07",
-        "roc_date": "115-12-07",
-        "title": "跨部會攜手深耕環境教育　共創全民永續行動新篇章",
-        "unit": "環境部環境保護司",
-        "summary": "環境部今（7）日召開國家環境教育審議會115年第2次委員會議，由彭啓明部長主持，並頒獎表揚114年「國家環境教育行動方案執行成果」績優部會，肯定各部會結合施政特色及專業資源，持續深耕環境教育，帶動全民參與環境保護及永續行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14654",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/if3zv41m.nbp.jpg"
       }
     ]
   },
@@ -1747,7 +1745,7 @@
     ],
     "total_count": 295,
     "last_30_days_count": 8,
-    "prev_30_days_count": 6,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1974,9 +1972,9 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2424,
-    "last_30_days_count": 13,
-    "prev_30_days_count": 9,
+    "total_count": 2425,
+    "last_30_days_count": 14,
+    "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -2003,9 +2001,26 @@
       "2023": 59,
       "2024": 82,
       "2025": 107,
-      "2026": 105
+      "2026": 106
     },
     "latest_news": [
+      {
+        "news_id": "20261218144139",
+        "date": "2026-12-18",
+        "roc_date": "115-12-18",
+        "title": "環境部預告修正「應檢具事業廢棄物清理計畫書之事業」草案",
+        "unit": "環境部資源循環署",
+        "summary": "環境部為完善連鎖餐館業管理體系及明確廢食用油源頭管制，持續精進廢棄物清理流向管制，調整連鎖餐館業納管條件，並配合地方實務執行情形及管理需求，強化自行再利用之事業管理，預告修正「應檢具事業廢棄物清理計畫書之事業」公告條文草案。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14727",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/FEHoCBWuemGaxNU"
+      },
       {
         "news_id": "20261215111933",
         "date": "2026-12-15",
@@ -2168,24 +2183,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
-      },
-      {
-        "news_id": "20261127111107",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "全國景觀園藝產學界連署力挺國土綠蔭政策 環境部攜手專業打造氣候韌性城市",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部26日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環說明會」，由部長彭啓明主持，總統府資政吳晟出席。會中獲全國景觀及園藝相關公協會、學會、聯合會及10所大專院校景觀相關學系共同連署支持國家都市林政策，現場共121名產學代表與會，就都市綠蔭建置、樹木健康管理、專業技術及木質資源循環等議題深度交流，期整合產業實務經驗，全面提升都市林經營品質。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14596",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/1s04egin.esv.jpg"
       }
     ]
   },
@@ -3794,8 +3791,8 @@
       "國際研討會"
     ],
     "total_count": 510,
-    "last_30_days_count": 19,
-    "prev_30_days_count": 11,
+    "last_30_days_count": 18,
+    "prev_30_days_count": 12,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -4037,7 +4034,7 @@
     ],
     "total_count": 1863,
     "last_30_days_count": 6,
-    "prev_30_days_count": 5,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 28,
       "2002": 37,
@@ -4500,9 +4497,9 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 417,
+    "total_count": 418,
     "last_30_days_count": 14,
-    "prev_30_days_count": 5,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
       "2002": 2,
@@ -4529,9 +4526,26 @@
       "2023": 13,
       "2024": 21,
       "2025": 43,
-      "2026": 42
+      "2026": 43
     },
     "latest_news": [
+      {
+        "news_id": "20261218144139",
+        "date": "2026-12-18",
+        "roc_date": "115-12-18",
+        "title": "環境部預告修正「應檢具事業廢棄物清理計畫書之事業」草案",
+        "unit": "環境部資源循環署",
+        "summary": "環境部為完善連鎖餐館業管理體系及明確廢食用油源頭管制，持續精進廢棄物清理流向管制，調整連鎖餐館業納管條件，並配合地方實務執行情形及管理需求，強化自行再利用之事業管理，預告修正「應檢具事業廢棄物清理計畫書之事業」公告條文草案。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14727",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/FEHoCBWuemGaxNU"
+      },
       {
         "news_id": "20261215115006",
         "date": "2026-12-15",
@@ -4706,32 +4720,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
-      },
-      {
-        "news_id": "20261122220745",
-        "date": "2026-11-22",
-        "roc_date": "115-11-22",
-        "title": "COP31 未達共識 臺灣不等待、加速落實　攜手國際推動碳市場、循環經濟與 AI 減碳韌性",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第 31 屆締約方大會(COP31)在土耳其安塔利亞舉行，原訂11月20日閉幕，延長兩日仍因各國對化石燃料轉型等議題立場分歧，主決議「安塔利亞協議（Antalya Pact）」未能達成共識，未通過主要決議。雖然談判受挫，仍通過多項實質議程項目，全球氣候治理「從談判承諾走向具體落實」的趨勢不會改變。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "水質保護",
-          "國際環境合作",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   }

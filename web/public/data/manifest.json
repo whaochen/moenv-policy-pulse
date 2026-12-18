@@ -1,12 +1,12 @@
 {
-  "total_news": 11555,
-  "total_relation_edges": 56473,
+  "total_news": 11556,
+  "total_relation_edges": 56478,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-17",
-  "updated_at": "2026-12-17T23:03:40+08:00",
-  "dataset_version": "b77629e22017b286",
-  "dataset_sha256": "b77629e22017b2860aea6ac86b5ad0076b73a921849fbb92d27947fdf8f9b20f",
+  "date_end": "2026-12-18",
+  "updated_at": "2026-12-18T22:59:42+08:00",
+  "dataset_version": "7e7027246b3b4ab3",
+  "dataset_sha256": "7e7027246b3b4ab319c085954dbb61b1cb12bf85aed5955e6ce3a5dc1c8dc015",
   "topic_count": 20,
   "years": [
     "2001",
@@ -37,10 +37,27 @@
     "2026"
   ],
   "last_30_days_count": 64,
-  "prev_30_days_count": 64,
-  "last_30_days_delta": 0,
-  "last_30_days_pct": 0.0,
+  "prev_30_days_count": 63,
+  "last_30_days_delta": 1,
+  "last_30_days_pct": 1.6,
   "latest_news": [
+    {
+      "news_id": "20261218144139",
+      "date": "2026-12-18",
+      "roc_date": "115-12-18",
+      "title": "環境部預告修正「應檢具事業廢棄物清理計畫書之事業」草案",
+      "unit": "環境部資源循環署",
+      "summary": "環境部為完善連鎖餐館業管理體系及明確廢食用油源頭管制，持續精進廢棄物清理流向管制，調整連鎖餐館業納管條件，並配合地方實務執行情形及管理需求，強化自行再利用之事業管理，預告修正「應檢具事業廢棄物清理計畫書之事業」公告條文草案。",
+      "policy_keywords": [
+        "資源循環",
+        "廢棄物與環保犯罪",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14727",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/FEHoCBWuemGaxNU"
+    },
     {
       "news_id": "20261217163904",
       "date": "2026-12-17",
@@ -197,25 +214,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14692",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xy5snymi.aqa.jpg"
-    },
-    {
-      "news_id": "20261212172727",
-      "date": "2026-12-12",
-      "roc_date": "115-12-12",
-      "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
-      "unit": "環境部水質保護司",
-      "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
-      "policy_keywords": [
-        "淨零轉型",
-        "資源循環",
-        "水質保護",
-        "環境教育與綠領人才",
-        "生質能與再生能源"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
     }
   ]
 }

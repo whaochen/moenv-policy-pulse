@@ -24,7 +24,7 @@ waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2022,36
 waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2023,59
 waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2024,82
 waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2025,107
-waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2026,105
+waste_crime,廢棄物與環保犯罪,資源循環與廢棄物,2026,106
 water_quality,水質保護,污染防制,2001,30
 water_quality,水質保護,污染防制,2002,53
 water_quality,水質保護,污染防制,2003,32
@@ -102,7 +102,7 @@ resource_circulation,資源循環,資源循環與廢棄物,2022,63
 resource_circulation,資源循環,資源循環與廢棄物,2023,92
 resource_circulation,資源循環,資源循環與廢棄物,2024,110
 resource_circulation,資源循環,資源循環與廢棄物,2025,128
-resource_circulation,資源循環,資源循環與廢棄物,2026,206
+resource_circulation,資源循環,資源循環與廢棄物,2026,207
 air_quality,空氣品質,污染防制,2001,36
 air_quality,空氣品質,污染防制,2002,20
 air_quality,空氣品質,污染防制,2003,16
@@ -330,7 +330,7 @@ bioenergy,生質能與再生能源,資源循環與廢棄物,2022,10
 bioenergy,生質能與再生能源,資源循環與廢棄物,2023,13
 bioenergy,生質能與再生能源,資源循環與廢棄物,2024,21
 bioenergy,生質能與再生能源,資源循環與廢棄物,2025,43
-bioenergy,生質能與再生能源,資源循環與廢棄物,2026,42
+bioenergy,生質能與再生能源,資源循環與廢棄物,2026,43
 eia,環評制度,治理與制度,2001,3
 eia,環評制度,治理與制度,2002,4
 eia,環評制度,治理與制度,2003,8

@@ -1,14 +1,14 @@
 {
   "project": "環策晧脈（Taiwan Environment Observatory）",
   "license": "資料來源：中華民國環境部（環境部新聞專區及環境資料開放平臺 MNEWS_P_01），依政府資料開放授權條款（OGDL 1.0）引用；原創分類口徑、分析與視覺化歸屬環策晧脈。",
-  "updated_at": "2026-12-17T23:03:40+08:00",
+  "updated_at": "2026-12-18T22:59:42+08:00",
   "coverage": {
     "date_start": "2001-01-01",
-    "date_end": "2026-12-17",
-    "total_news": 11555
+    "date_end": "2026-12-18",
+    "total_news": 11556
   },
-  "dataset_version": "b77629e22017b286",
-  "dataset_sha256": "b77629e22017b2860aea6ac86b5ad0076b73a921849fbb92d27947fdf8f9b20f",
+  "dataset_version": "7e7027246b3b4ab3",
+  "dataset_sha256": "7e7027246b3b4ab319c085954dbb61b1cb12bf85aed5955e6ce3a5dc1c8dc015",
   "deduplication": "以 news_id 為主鍵，並搭配正規化日期＋去標點去空白標題指紋（NFKC compact identity key）雙重去重，避免跨來源（官網與開放資料）重複收錄。",
   "multi_label_rule": "採「一文多標籤」口徑：單篇新聞若同時命中多項議題之同義詞表，將於對應議題各自計數 1 次，因此各議題加總高於全站新聞總篇數屬正常現象。",
   "relation_engine": {
@@ -17,7 +17,7 @@
     "layer_2": "選配 Gemini Embedding API（gemini-embedding-001）增量快取語意向量計算 S_embed；若未設 API Key 或遭遇限流，自動降級為 100% TF-IDF 權重。",
     "blend_formula": "w_ij = alpha * S_tfidf(i, j) + (1 - alpha) * S_embed(i, j) + topic_bonus (0.05)",
     "active_meta": {
-      "generated_at": "2026-12-18T17:39:50+08:00",
+      "generated_at": "2026-12-18T22:59:59+08:00",
       "algorithm": "Route 3 Hybrid (TF-IDF + jieba domain dict + optional Gemini Neural Embeddings)",
       "mode": "tfidf_only",
       "alpha": 1.0,
@@ -26,9 +26,9 @@
       "topic_bonus": 0.05,
       "domain_dict_terms": 174,
       "vocab_size": 26682,
-      "total_items": 11555,
-      "total_edges": 56473,
-      "elapsed_seconds": 17.66,
+      "total_items": 11556,
+      "total_edges": 56478,
+      "elapsed_seconds": 11.95,
       "embedding_meta": {
         "mode": "tfidf_only",
         "model": "gemini-embedding-001",
@@ -140,7 +140,7 @@
         "循環標誌",
         "廢棄物再利用"
       ],
-      "total_count": 1611
+      "total_count": 1612
     },
     {
       "slug": "plastic_reduction",
@@ -172,7 +172,7 @@
         "事業廢棄物",
         "有害廢棄物"
       ],
-      "total_count": 2424
+      "total_count": 2425
     },
     {
       "slug": "air_quality",
@@ -345,7 +345,7 @@
         "廚餘",
         "能源化"
       ],
-      "total_count": 417
+      "total_count": 418
     }
   ]
 }
