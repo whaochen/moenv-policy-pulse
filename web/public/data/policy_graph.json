@@ -723,7 +723,7 @@
     {
       "source": "topic:air_quality",
       "target": "topic:waste_crime",
-      "weight": 274.0,
+      "weight": 274.2,
       "cooccurrence": 115,
       "kind": "semantic"
     },
