@@ -1,12 +1,12 @@
 {
-  "total_news": 11556,
-  "total_relation_edges": 56478,
+  "total_news": 11557,
+  "total_relation_edges": 56480,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-18",
-  "updated_at": "2026-12-18T22:59:42+08:00",
-  "dataset_version": "7e7027246b3b4ab3",
-  "dataset_sha256": "7e7027246b3b4ab319c085954dbb61b1cb12bf85aed5955e6ce3a5dc1c8dc015",
+  "date_end": "2026-12-20",
+  "updated_at": "2026-12-20T17:25:56+08:00",
+  "dataset_version": "3f67f69d4ce3040a",
+  "dataset_sha256": "3f67f69d4ce3040aa058087be2dfe2f521ffc63c9522a5a1066d37e45990ec7d",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,24 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 64,
-  "prev_30_days_count": 63,
-  "last_30_days_delta": 1,
-  "last_30_days_pct": 1.6,
+  "last_30_days_count": 58,
+  "prev_30_days_count": 65,
+  "last_30_days_delta": -7,
+  "last_30_days_pct": -10.8,
   "latest_news": [
+    {
+      "news_id": "20261220090039",
+      "date": "2026-12-20",
+      "roc_date": "115-12-20",
+      "title": "從工業歲月到科技綠意的華麗轉身！環境部攜手地方共創土地活化新價值！",
+      "unit": "環境部環境管理署",
+      "summary": "每一塊曾為臺灣經濟打拚的土地，都值得擁有下一個精彩篇章。過去，曾受工業活動影響的土地在休養與改善期間，往往需要漫長等待才能重新開放。為了讓珍貴的土地資源儘快回歸市民生活與國家發展，環境部環境管理署積極推動土地活化，在中央與地方緊密合作下，不僅牢牢守住環境安全，更讓土地提早展開全新的旅程及任務。",
+      "policy_keywords": [],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14740",
+      "source_url_status": "",
+      "attach_url": ""
+    },
     {
       "news_id": "20261218144139",
       "date": "2026-12-18",
@@ -197,23 +210,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14693",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/iypeg1aw.sil.jpg"
-    },
-    {
-      "news_id": "20261212173808",
-      "date": "2026-12-12",
-      "roc_date": "115-12-12",
-      "title": "環境部攜手荒野保護協會推動國土綠蔭，串聯生態保育與公民行動，共築人與自然共融的韌性城市！",
-      "unit": "環境部氣候變遷署",
-      "summary": "環境部今（12）日與荒野保護協會共同舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會，由環境部彭啓明部長主持，邀集荒野保護協會李騏廷理事長及荒野保護協會夥伴進行交流，現場共143人與會，透過政策說明、都市林素養、公園生態化專題分享及綜合座談，探討如何結合民間團體的生態保育專業與公民參與力量，共同打造兼具氣候韌性、生物多樣性及健康生活品質的都市環境。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "資源循環",
-        "環境教育與綠領人才"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14692",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xy5snymi.aqa.jpg"
     }
   ]
 }
