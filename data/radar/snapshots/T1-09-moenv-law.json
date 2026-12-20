@@ -1,0 +1,100 @@
+{
+  "seen_hashes": [
+    "0cb051897be91de7",
+    "19b74809076c5723",
+    "490a7e44f28adbc1",
+    "5556be9ca22f2149",
+    "766147d2d8deb028",
+    "7c358ed2de393620",
+    "94ed3e5ba606669b",
+    "96fcc2b46fcc8ce0",
+    "b3b055192a960e5a",
+    "cc9568d922bd52c3",
+    "db4f5aaa836fe79b",
+    "fab8dfe7335de97d",
+    "fc09ed292d7b26e6"
+  ],
+  "entries": [
+    {
+      "hash": "5556be9ca22f2149",
+      "date": "",
+      "title": "法規命令(請按下ENTER查看清單)",
+      "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=07"
+    },
+    {
+      "hash": "b3b055192a960e5a",
+      "date": "",
+      "title": "實質法規命令(請按下ENTER查看清單)",
+      "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=08"
+    },
+    {
+      "hash": "fc09ed292d7b26e6",
+      "date": "",
+      "title": "草案預告(請按下ENTER查看清單)",
+      "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
+    },
+    {
+      "hash": "94ed3e5ba606669b",
+      "date": "",
+      "title": "環境部公告：修正「購物用塑膠袋限制使用對象、實施方式及實施日期」，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170123&log=detailLog"
+    },
+    {
+      "hash": "19b74809076c5723",
+      "date": "",
+      "title": "環境部令：修正「應回收廢棄物回收清除處理補貼申請審核管理辦法」第2條條文及第13條附表",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170090&log=detailLog"
+    },
+    {
+      "hash": "0cb051897be91de7",
+      "date": "",
+      "title": "環境部公告：修正「限制含聚氯乙烯之平板包材、公告應回收容器及非平板類免洗餐具不得製造、輸入及販賣」公告事項第1項規定，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170063&log=detailLog"
+    },
+    {
+      "hash": "7c358ed2de393620",
+      "date": "",
+      "title": "環境部公告：修正「未經公告為再生資源項目申請再生利用計畫書格式及內容」，名稱並修正為「未經公告為再生資源項目申請再生利用計畫書應載明事項」，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170039&log=detailLog"
+    },
+    {
+      "hash": "db4f5aaa836fe79b",
+      "date": "",
+      "title": "環境部公告：修正「限制含塑膠微粒之化粧品與個人清潔用品製造、輸入及販賣」，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170017&log=detailLog"
+    },
+    {
+      "hash": "96fcc2b46fcc8ce0",
+      "date": "",
+      "title": "環境部公告：修正「環境部再生利用之再生資源項目及管理方式」公告事項附表，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170016&log=detailLog"
+    },
+    {
+      "hash": "fab8dfe7335de97d",
+      "date": "",
+      "title": "環境部公告：預告「廢鉛蓄電池回收貯存清除處理方法及設施標準」修正草案",
+      "url": "https://join.gov.tw/policies/gazette/metaId/169953"
+    },
+    {
+      "hash": "cc9568d922bd52c3",
+      "date": "",
+      "title": "環境部公告：修正「網際網路購物包裝限制使用對象及實施方式」公告事項第8項、第9項規定，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169952&log=detailLog"
+    },
+    {
+      "hash": "490a7e44f28adbc1",
+      "date": "",
+      "title": "環境部公告：修正「一次用旅宿用品限制使用對象及實施方式」公告事項第4項、第5項規定，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169826&log=detailLog"
+    },
+    {
+      "hash": "766147d2d8deb028",
+      "date": "",
+      "title": "環境部公告：預告「環境教育法施行細則」第7條、第9條修正草案",
+      "url": "https://join.gov.tw/policies/gazette/metaId/169824"
+    }
+  ],
+  "target_id": "T1-09-moenv-law",
+  "updated_at": "2026-12-21T05:33:11+08:00",
+  "record_count": 13
+}

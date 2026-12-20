@@ -1,0 +1,1855 @@
+{
+  "seen_hashes": [
+    "86c77db9c8972bc3",
+    "c49d0a070bb6f995",
+    "dbb94d8e8a8d0883",
+    "f35c649ec9933bb6"
+  ],
+  "entries": [
+    {
+      "hash": "dbb94d8e8a8d0883",
+      "date": "",
+      "title": "自願減量專案",
+      "url": "https://carbonoffset.moenv.gov.tw/VoluntaryReductionView/Intro"
+    },
+    {
+      "hash": "86c77db9c8972bc3",
+      "date": "",
+      "title": "抵換專案",
+      "url": "https://carbonoffset.moenv.gov.tw/ApplicationRegistrationView/Intro"
+    },
+    {
+      "hash": "c49d0a070bb6f995",
+      "date": "",
+      "title": "什麼是自願減量專案？ arrow_forward",
+      "url": "https://carbonoffset.moenv.gov.tw/ReferencesView/CommonProblem?id=QA_1#QA_1"
+    },
+    {
+      "hash": "f35c649ec9933bb6",
+      "date": "",
+      "title": "申請自願減量專案時，有哪些應注意事項？ arrow_forward",
+      "url": "https://carbonoffset.moenv.gov.tw/ReferencesView/CommonProblem?id=QA_2#QA_2"
+    }
+  ],
+  "api_sources": {
+    "CLIM_P_11": {
+      "updated_at": "2026-12-21T05:33:11+08:00",
+      "record_count": 53,
+      "records": {
+        "C00001": {
+          "projectno": "C00001",
+          "projectname": "亞太碳資產與高雄興達國小、中山國中、九曲國小事務設備汰換自願減量專案",
+          "applicantname": "亞太碳資產管理股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20240903"
+        },
+        "C00007": {
+          "projectno": "C00007",
+          "projectname": "台積電台中大安海岸造林自願減量專案",
+          "applicantname": "台灣積體電路製造股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0001",
+          "passdate": "20241129"
+        },
+        "C00010": {
+          "projectno": "C00010",
+          "projectname": "臺灣土地銀行土地銀行南港分行高效率冰水主機計畫自願減量專案",
+          "applicantname": "臺灣土地銀行",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20240430"
+        },
+        "C00015": {
+          "projectno": "C00015",
+          "projectname": "新光人壽松山金融大樓照明設備汰換為高效率自願減量專案",
+          "applicantname": "新光人壽保險股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20240722"
+        },
+        "C00018": {
+          "projectno": "C00018",
+          "projectname": "佳世達汰換為高效率冰水主機自願減量專案",
+          "applicantname": "佳世達科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20250320"
+        },
+        "C00022": {
+          "projectno": "C00022",
+          "projectname": "彰銀西松分行汰換高效率照明設備自願減量專案",
+          "applicantname": "彰化商業銀行股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20240625"
+        },
+        "C00027": {
+          "projectno": "C00027",
+          "projectname": "經濟部水利署北區水資源分署石門水庫北苑園區植樹自願減量專案",
+          "applicantname": "經濟部水利署北區水資源分署",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0001",
+          "passdate": "20240625"
+        },
+        "C00028": {
+          "projectno": "C00028",
+          "projectname": "臺南市政府第一期路燈汰換自願減量專案",
+          "applicantname": "臺南市政府",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.L.",
+          "passdate": "20250106"
+        },
+        "C00031": {
+          "projectno": "C00031",
+          "projectname": "臺南市政府電動公車自願減量專案",
+          "applicantname": "臺南市政府",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.C.",
+          "passdate": "20250106"
+        },
+        "C00035": {
+          "projectno": "C00035",
+          "projectname": "遊戲橘子數位科技股份有限公司遊戲橘子辦公大樓LED照明節能計畫自願減量專案",
+          "applicantname": "遊戲橘子數位科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20240722"
+        },
+        "C00036": {
+          "projectno": "C00036",
+          "projectname": "合作金庫北斗、平鎮、復興、西臺中以及南興分行汰換高效率光源及空調設備自願減量專案",
+          "applicantname": "合作金庫商業銀行股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20250106"
+        },
+        "C00040": {
+          "projectno": "C00040",
+          "projectname": "漾拓國際股份有限公司嘉義市私立興華高級中學高效率用電節能自願減量專案",
+          "applicantname": "漾拓國際股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20240722"
+        },
+        "C00041": {
+          "projectno": "C00041",
+          "projectname": "經濟部水利署第四河川分署東埔蚋溪綠美化場地植樹計畫(2022)自願減量專案",
+          "applicantname": "經濟部水利署第四河川分署",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0001",
+          "passdate": "20240430"
+        },
+        "C00042": {
+          "projectno": "C00042",
+          "projectname": "花蓮璞石閣畜牧生質能源中心廢水處理甲烷氣回收自願減量專案",
+          "applicantname": "業興環境科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.H.",
+          "passdate": "20250724"
+        },
+        "C00049": {
+          "projectno": "C00049",
+          "projectname": "臺鹽總公司辦公大樓汰換高效率燈具自願減量專案",
+          "applicantname": "臺鹽實業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20241030"
+        },
+        "C00055": {
+          "projectno": "C00055",
+          "projectname": "台灣中油溶劑化學品事業部汰換高壓鈉燈路燈為LED路燈自願減量專案",
+          "applicantname": "台灣中油股份有限公司溶劑化學品事業部",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.L.",
+          "passdate": "20250113"
+        },
+        "C00058": {
+          "projectno": "C00058",
+          "projectname": "萬家福宜蘭店採用高效率磁浮式冰水主機自願減量專案",
+          "applicantname": "康達盛通生活事業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260803"
+        },
+        "C00059": {
+          "projectno": "C00059",
+          "projectname": "信鼎岡山焚化廠更換節能風扇自願減量專案",
+          "applicantname": "信鼎技術服務股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20250815"
+        },
+        "C00064": {
+          "projectno": "C00064",
+          "projectname": "國泰人壽北區兩處大樓辦公室採用高效率光源自願減量專案",
+          "applicantname": "國泰人壽保險股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260727"
+        },
+        "C00066": {
+          "projectno": "C00066",
+          "projectname": "御嵿國際股份有限公司御嵿晶宴(桃園館)設備效率提升自願減量專案",
+          "applicantname": "御嵿國際股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20250715"
+        },
+        "C00067": {
+          "projectno": "C00067",
+          "projectname": "世貿中心國貿大樓冰水主機汰舊換新之節能減碳計畫自願減量專案",
+          "applicantname": "台北世界貿易中心國際貿易大樓股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20250707"
+        },
+        "C00070": {
+          "projectno": "C00070",
+          "projectname": "彰化銀行彰化及西台南分行太陽能發電自願減量專案",
+          "applicantname": "彰化商業銀行股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20250212"
+        },
+        "C00074": {
+          "projectno": "C00074",
+          "projectname": "第一銀行北門大樓及東門、豐原、沙鹿、北港、新化、花蓮分行太陽能發電自願減量專案",
+          "applicantname": "第一商業銀行股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20250707"
+        },
+        "C00080": {
+          "projectno": "C00080",
+          "projectname": "緯穎科技造林自願減量專案",
+          "applicantname": "緯穎科技服務股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0001",
+          "passdate": "20250715"
+        },
+        "C00085": {
+          "projectno": "C00085",
+          "projectname": "國泰人壽南區兩處大樓辦公室採用高效率光源自願減量專案",
+          "applicantname": "國泰人壽保險股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20250320"
+        },
+        "C00090": {
+          "projectno": "C00090",
+          "projectname": "中碳總部辦公室汰換高效率照明設備自願減量專案",
+          "applicantname": "中鋼碳素化學股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20250715"
+        },
+        "C00092": {
+          "projectno": "C00092",
+          "projectname": "土地銀行（草屯、高雄、台中、大甲、沙鹿分行）太陽光電設置計畫自願減量專案",
+          "applicantname": "臺灣土地銀行股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20250502"
+        },
+        "C00095": {
+          "projectno": "C00095",
+          "projectname": "日月光高雄廠(K15及K14C)更換高效率空調設備自願減量專案",
+          "applicantname": "日月光半導體製造股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.003",
+          "passdate": "20251121"
+        },
+        "C00097": {
+          "projectno": "C00097",
+          "projectname": "遠傳電信股份有限公司門市燈具汰換自願減量專案",
+          "applicantname": "遠傳電信股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20251121"
+        },
+        "C00098": {
+          "projectno": "C00098",
+          "projectname": "明基材料蒸氣冷凝水餘熱回收自願減量專案",
+          "applicantname": "明基材料股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.Q.",
+          "passdate": "20250815"
+        },
+        "C00099": {
+          "projectno": "C00099",
+          "projectname": "臺南市政府府城客運電動公車自願減量專案",
+          "applicantname": "臺南市政府",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.C.",
+          "passdate": "20251023"
+        },
+        "C00100": {
+          "projectno": "C00100",
+          "projectname": "臺中市政府113年度LED節能路燈暨行人加強照明工程自願減量專案",
+          "applicantname": "臺中市政府建設局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.L.",
+          "passdate": "20251023"
+        },
+        "C00101": {
+          "projectno": "C00101",
+          "projectname": "君品酒店老舊冰水主機汰換為高效率三轉子變頻螺旋式冰水主機自願減量專案",
+          "applicantname": "雲品國際酒店股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260303"
+        },
+        "C00102": {
+          "projectno": "C00102",
+          "projectname": "伍享工業股份有限公司伍享工業二廠汰換高效率空壓機專案自願減量專案",
+          "applicantname": "伍享工業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.008",
+          "passdate": "20260128"
+        },
+        "C00108": {
+          "projectno": "C00108",
+          "projectname": "東豐纖維再生能源自願減量專案",
+          "applicantname": "東豐纖維企業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20260303"
+        },
+        "C00113": {
+          "projectno": "C00113",
+          "projectname": "江申工業股份有限公司高效率空壓機汰換自願減量專案",
+          "applicantname": "江申工業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.008",
+          "passdate": "20260408"
+        },
+        "C00120": {
+          "projectno": "C00120",
+          "projectname": "緯創資通與永在林業屏東縣車城鄉加強森林經營碳匯自願減量專案",
+          "applicantname": "緯創資通股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0002",
+          "passdate": "20260622"
+        },
+        "C00122": {
+          "projectno": "C00122",
+          "projectname": "中碳造林碳匯自願減量專案",
+          "applicantname": "中鋼碳素化學股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0001",
+          "passdate": "20260303"
+        },
+        "C00125": {
+          "projectno": "C00125",
+          "projectname": "高雄市政府鳳山行政中心高效率冰水主機計畫自願減量專案",
+          "applicantname": "高雄市政府經濟發展局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260408"
+        },
+        "C00126": {
+          "projectno": "C00126",
+          "projectname": "雲林縣政府與斗六國民中學採用高效率光源自願減量專案自願減量專案",
+          "applicantname": "雲林縣政府",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260128"
+        },
+        "C00127": {
+          "projectno": "C00127",
+          "projectname": "凱基銀行嘉義、台東、花蓮、豐原、彰化、歸仁和鳳山等7家分行汰換為高能效照明設備自願減量專案",
+          "applicantname": "凱基商業銀行股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260303"
+        },
+        "C00132": {
+          "projectno": "C00132",
+          "projectname": "國土管理署中正路污水處理廠太陽能發電自願減量專案",
+          "applicantname": "國土管理署",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20260622"
+        },
+        "C00135": {
+          "projectno": "C00135",
+          "projectname": "土地銀行（美濃、潮州、枋寮分行）太陽光電設置計畫自願減量專案",
+          "applicantname": "臺灣土地銀行",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20260401"
+        },
+        "C00137": {
+          "projectno": "C00137",
+          "projectname": "臺南市設備汰舊換新計畫-換裝高效率空調自願減量專案",
+          "applicantname": "臺南市政府環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20251121"
+        },
+        "C00138": {
+          "projectno": "C00138",
+          "projectname": "臺南市設備汰舊換新計畫-換裝高效率燈具自願減量專案",
+          "applicantname": "臺南市政府環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20251121"
+        },
+        "C00144": {
+          "projectno": "C00144",
+          "projectname": "高雄市政府農業局高雄市大寮區明善段731及734地號造林與植林碳匯專案自願減量專案",
+          "applicantname": "高雄市政府農業局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0001",
+          "passdate": "20260526"
+        },
+        "C00154": {
+          "projectno": "C00154",
+          "projectname": "國泰人壽淡水教育中心溫室氣體自願減量專案",
+          "applicantname": "國泰人壽保險股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260727"
+        },
+        "C00156": {
+          "projectno": "C00156",
+          "projectname": "安寶科技採用高效率光源計畫自願減量專案",
+          "applicantname": "安寶科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260526"
+        },
+        "C00181": {
+          "projectno": "C00181",
+          "projectname": "中華電信服務大樓冰水主機汰換節能改善自願減量專案",
+          "applicantname": "中華電信股份有限公司個人家庭分公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260526"
+        },
+        "C00182": {
+          "projectno": "C00182",
+          "projectname": "佳美食品A1自動倉儲採用高能效光源自願減量專案",
+          "applicantname": "佳美食品工業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260727"
+        },
+        "C00187": {
+          "projectno": "C00187",
+          "projectname": "基隆港務分公司冰水主機汰舊換新之自願減量專案",
+          "applicantname": "臺灣港務股份有限公司基隆港務分公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260831"
+        },
+        "C00205": {
+          "projectno": "C00205",
+          "projectname": "中華電信桃園市復興區竹林經營碳匯自願減量專案",
+          "applicantname": "中華電信股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AR-TMS0003",
+          "passdate": "20260727"
+        },
+        "C00218": {
+          "projectno": "C00218",
+          "projectname": "中國信託商業銀行股份有限公司員林分行採用高效率冰水主機自願減量專案",
+          "applicantname": "中國信託商業銀行股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20260929"
+        }
+      }
+    },
+    "CLIM_P_12": {
+      "updated_at": "2026-12-21T05:33:11+08:00",
+      "record_count": 95,
+      "records": {
+        "B00008": {
+          "projectno": "B00008",
+          "projectname": "大潭發電廠天然氣發電",
+          "applicantname": "台灣電力公司(大潭發電廠)",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AM0029",
+          "passdate": "20180523"
+        },
+        "B00032": {
+          "projectno": "B00032",
+          "projectname": "萬松、碧海水力發電溫室氣體抵換專案計畫",
+          "applicantname": "台灣電力股份有限公司(發電處)",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "ACM0002",
+          "passdate": "20121122"
+        },
+        "B00033": {
+          "projectno": "B00033",
+          "projectname": "台灣電力公司7.03MW級光電廠計畫",
+          "applicantname": "台灣電力股份有限公司(綜合研究所)",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.",
+          "passdate": "20121122"
+        },
+        "B00038": {
+          "projectno": "B00038",
+          "projectname": "興達發電廠一號機鍋爐及汽機、控制系統與效能提升專案",
+          "applicantname": "台灣電力公司(興達發電廠)",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.B.",
+          "passdate": "20140718"
+        },
+        "B00039": {
+          "projectno": "B00039",
+          "projectname": "協四機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.B.",
+          "passdate": "20131217"
+        },
+        "B00056": {
+          "projectno": "B00056",
+          "projectname": "天然氣替代重油抵換專案",
+          "applicantname": "奇美實業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.B.",
+          "passdate": "20130423"
+        },
+        "B00076": {
+          "projectno": "B00076",
+          "projectname": "金門縣政府節能燈具及路燈汰換溫室氣體減量專案",
+          "applicantname": "金門縣政府",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.L.",
+          "passdate": "20130809"
+        },
+        "B00083": {
+          "projectno": "B00083",
+          "projectname": "中鋼花蓮石料場運輸模式改變專案計畫",
+          "applicantname": "中國鋼鐵股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AM0090",
+          "passdate": "20170407"
+        },
+        "B00085": {
+          "projectno": "B00085",
+          "projectname": "3號鍋爐燃料以潔淨之天然氣取代重油",
+          "applicantname": "台橡股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.B.",
+          "passdate": "20130809"
+        },
+        "B00087": {
+          "projectno": "B00087",
+          "projectname": "新光合纖CP5、CP6以天然氣取代重油專案計劃書",
+          "applicantname": "新光合成纖維股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20150116"
+        },
+        "B00093": {
+          "projectno": "B00093",
+          "projectname": "台中發電廠四號機汽機效能提升抵換專案",
+          "applicantname": "台灣電力股份有限公司台中發電廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.B.",
+          "passdate": "20131217"
+        },
+        "B00094": {
+          "projectno": "B00094",
+          "projectname": "汽電蒸汽鍋爐與聚酯熱媒鍋爐燃料由重油更改為LNG案",
+          "applicantname": "中國人造纖維股份有限公司高雄總廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.B.",
+          "passdate": "20150116"
+        },
+        "B00098": {
+          "projectno": "B00098",
+          "projectname": "台灣電力公司台中及興達太陽光電計畫",
+          "applicantname": "台灣電力股份有限公司再生能源處",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.",
+          "passdate": "20161025"
+        },
+        "B00109": {
+          "projectno": "B00109",
+          "projectname": "協三機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.B.",
+          "passdate": "20161025"
+        },
+        "B00110": {
+          "projectno": "B00110",
+          "projectname": "漢寶農畜產太陽能發電計畫",
+          "applicantname": "南極碳資產管理有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.",
+          "passdate": "20170407"
+        },
+        "B00114": {
+          "projectno": "B00114",
+          "projectname": "台中發電廠三號機空氣預熱器暨汽機效能提升抵換專案",
+          "applicantname": "台灣電力股份有限公司台中發電廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.B.",
+          "passdate": "20161025"
+        },
+        "B00115": {
+          "projectno": "B00115",
+          "projectname": "中鴻鋼鐵熱軋廠及冷軋廠空壓系統效率提升",
+          "applicantname": "中鴻鋼鐵股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.004",
+          "passdate": "20161025"
+        },
+        "B00117": {
+          "projectno": "B00117",
+          "projectname": "CP2熱媒鍋爐燃料由重油改為天然氣",
+          "applicantname": "長春人造樹脂廠股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20170407"
+        },
+        "B00119": {
+          "projectno": "B00119",
+          "projectname": "太陽能發電系統方案型專案計畫",
+          "applicantname": "昱晶能源科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.",
+          "passdate": "20170407"
+        },
+        "B00119-1": {
+          "projectno": "B00119-1",
+          "projectname": "太陽能發電系統方案型專案計畫",
+          "applicantname": "昱晶能源科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.",
+          "passdate": "20170407"
+        },
+        "B00124": {
+          "projectno": "B00124",
+          "projectname": "中鴻熱軋加熱爐以天然氣替代重油抵換專案",
+          "applicantname": "中鴻鋼鐵股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.B.",
+          "passdate": "20161025"
+        },
+        "B00125": {
+          "projectno": "B00125",
+          "projectname": "K8廠採用高效率冰水機",
+          "applicantname": "台灣福雷電子股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.003",
+          "passdate": "20170811"
+        },
+        "B00126": {
+          "projectno": "B00126",
+          "projectname": "台灣電力公司台中龍井太陽光電發電計畫",
+          "applicantname": "台灣電力股份有限公司再生能源處",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.",
+          "passdate": "20170407"
+        },
+        "B00127": {
+          "projectno": "B00127",
+          "projectname": "K9廠採用高效率冰水機",
+          "applicantname": "日月光電子股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.003",
+          "passdate": "20171024"
+        },
+        "B00134": {
+          "projectno": "B00134",
+          "projectname": "大連化學工業熱媒鍋爐燃料修改專案",
+          "applicantname": "大連化學工業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20170407"
+        },
+        "B00137": {
+          "projectno": "B00137",
+          "projectname": "台灣電力公司風力發電計畫(一)",
+          "applicantname": "台灣電力股份有限公司再生能源處",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "ACM0002",
+          "passdate": "20180523"
+        },
+        "B00150": {
+          "projectno": "B00150",
+          "projectname": "東和鋼鐵高雄廠型鋼加熱爐燃料修改",
+          "applicantname": "東和鋼鐵企業股份有限公司高雄廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20170811"
+        },
+        "B00159": {
+          "projectno": "B00159",
+          "projectname": "製程熱媒鍋爐/加熱爐採低碳燃料",
+          "applicantname": "和益化學工業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.AH.",
+          "passdate": "20181002"
+        },
+        "B00164": {
+          "projectno": "B00164",
+          "projectname": "日月光高雄廠照明設備採用高效率燈具方案型專案計畫書",
+          "applicantname": "日月光半導體製造股份有限公司十一廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.001",
+          "passdate": "20190424"
+        },
+        "B00164-1": {
+          "projectno": "B00164-1",
+          "projectname": "日月光高雄廠照明設備採用高效率燈具方案型專案計畫書",
+          "applicantname": "日月光半導體製造股份有限公司十一廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.001",
+          "passdate": "20190424"
+        },
+        "B00181": {
+          "projectno": "B00181",
+          "projectname": "VAM2/VAM3製程熱整合工程改善",
+          "applicantname": "大連化學工業股份有限公司麥寮廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.013",
+          "passdate": "20190613"
+        },
+        "B00182": {
+          "projectno": "B00182",
+          "projectname": "空壓系統效率提升",
+          "applicantname": "台灣積體電路製造股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.004",
+          "passdate": "20190424"
+        },
+        "B00183": {
+          "projectno": "B00183",
+          "projectname": "ORC製程餘熱回收改善",
+          "applicantname": "台灣化學纖維股份有限公司海豐廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.Q.",
+          "passdate": "20190613"
+        },
+        "B00184": {
+          "projectno": "B00184",
+          "projectname": "蒸汽鍋爐燃油改燃氣方案型專案",
+          "applicantname": "臺灣菸酒股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20190122"
+        },
+        "B00184-1": {
+          "projectno": "B00184-1",
+          "projectname": "蒸汽鍋爐燃油改燃氣方案型專案",
+          "applicantname": "臺灣菸酒股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20190122"
+        },
+        "B00186": {
+          "projectno": "B00186",
+          "projectname": "加裝有機朗肯循環(ORC)系統回收硫磺回收單元(SRU)廢熱",
+          "applicantname": "台塑石化股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.Q.",
+          "passdate": "20190911"
+        },
+        "B00191": {
+          "projectno": "B00191",
+          "projectname": "風機/泵浦改採變速控制方案型專案",
+          "applicantname": "長春石油化學股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.006",
+          "passdate": "20190613"
+        },
+        "B00191-1": {
+          "projectno": "B00191-1",
+          "projectname": "風機/泵浦改採變速控制方案型專案",
+          "applicantname": "長春石油化學股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.006",
+          "passdate": "20190613"
+        },
+        "B00192": {
+          "projectno": "B00192",
+          "projectname": "蒸氣鍋爐採低碳燃料",
+          "applicantname": "李長榮化學工業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.AH.",
+          "passdate": "20191203"
+        },
+        "B00193": {
+          "projectno": "B00193",
+          "projectname": "臺南紡織鍋爐燃料替代及更換高效率鍋爐專案",
+          "applicantname": "臺南紡織股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001,TMS-II.010",
+          "passdate": "20200115"
+        },
+        "B00194": {
+          "projectno": "B00194",
+          "projectname": "遠東先進蒸汽鍋爐以天然氣取代重油",
+          "applicantname": "遠東先進纖維股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20190613"
+        },
+        "B00196": {
+          "projectno": "B00196",
+          "projectname": "1號紙機蒸汽系統最佳化",
+          "applicantname": "正隆股份有限公司大園廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.013",
+          "passdate": "20200115"
+        },
+        "B00197": {
+          "projectno": "B00197",
+          "projectname": "大同公司南投、澎湖與桃園太陽能發電系統專案",
+          "applicantname": "大同股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.",
+          "passdate": "20190911"
+        },
+        "B00198": {
+          "projectno": "B00198",
+          "projectname": "漢寶農業可再生能源專案",
+          "applicantname": "南極碳資產管理有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.,AMS-III.H.",
+          "passdate": "20200320"
+        },
+        "B00199": {
+          "projectno": "B00199",
+          "projectname": "漢寶農畜產第三期污水場沼氣發電計畫",
+          "applicantname": "南極碳資產管理有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.,AMS-III.H.",
+          "passdate": "20200320"
+        },
+        "B00200": {
+          "projectno": "B00200",
+          "projectname": "IEM液鹼蒸發罐更新",
+          "applicantname": "華夏海灣塑膠股份有限公司頭份廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.013",
+          "passdate": "20190911"
+        },
+        "B00202": {
+          "projectno": "B00202",
+          "projectname": "東和鋼鐵苗栗廠加熱爐燃料修改專案",
+          "applicantname": "東和鋼鐵企業股份有限公司苗栗廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20190911"
+        },
+        "B00206": {
+          "projectno": "B00206",
+          "projectname": "PM5、PM6抄紙機蒸汽系統節能改善",
+          "applicantname": "榮成紙業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.013",
+          "passdate": "20200622"
+        },
+        "B00209": {
+          "projectno": "B00209",
+          "projectname": "長興材料工業UP熱媒鍋爐燃料替代專案",
+          "applicantname": "長興材料工業股份有限公司路竹廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001,TMS-II.010",
+          "passdate": "20200622"
+        },
+        "B00210": {
+          "projectno": "B00210",
+          "projectname": "更新二座裂解爐(F-6201、F-6202)",
+          "applicantname": "台灣氯乙烯工業股份有限公司林園廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.015",
+          "passdate": "20200115"
+        },
+        "B00217": {
+          "projectno": "B00217",
+          "projectname": "群創光電F廠(M01)蝕刻製程SF6破壞去除設備排放減量",
+          "applicantname": "群創光電股份有限公司F廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM001",
+          "passdate": "20201102"
+        },
+        "B00218": {
+          "projectno": "B00218",
+          "projectname": "台積電15廠裝設LSC去除含氟氣體及N2O",
+          "applicantname": "台灣積體電路製造股份有限公司15廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20201102"
+        },
+        "B00221": {
+          "projectno": "B00221",
+          "projectname": "港都客運電動公車抵換專案",
+          "applicantname": "港都汽車客運股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.C.",
+          "passdate": "20200320"
+        },
+        "B00223": {
+          "projectno": "B00223",
+          "projectname": "VCM 製程驟冷塔熱能回收提升 PVC 製程蒸汽使用效率",
+          "applicantname": "台塑公司麥寮廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.013",
+          "passdate": "20200622"
+        },
+        "B00225": {
+          "projectno": "B00225",
+          "projectname": "純化段增設高壓過濾機系統專案",
+          "applicantname": "台灣化學纖維股份有限公司麥寮廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.D.",
+          "passdate": "20200622"
+        },
+        "B00227": {
+          "projectno": "B00227",
+          "projectname": "台灣積體電路製造股份有限公司FAB14B廠含氟及N2O溫室氣體破壞處理設備排放減量",
+          "applicantname": "台灣積體電路製造股份有限公司十四B廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20201102"
+        },
+        "B00228": {
+          "projectno": "B00228",
+          "projectname": "群創光電T2廠(M01)蝕刻製程SF6破壞去除設備排放減量專案計畫",
+          "applicantname": "群創光電股份有限公司T2廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM001",
+          "passdate": "20210728"
+        },
+        "B00229": {
+          "projectno": "B00229",
+          "projectname": "尚承鋼鐵加熱爐能源效率提升及天然氣替代重油溫室氣體減量抵換專案",
+          "applicantname": "尚承鋼鐵股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.B.,AMS-II.D.",
+          "passdate": "20210728"
+        },
+        "B00230": {
+          "projectno": "B00230",
+          "projectname": "華邦中科廠含氟及N2O溫室氣體破壞處理設備排放減量",
+          "applicantname": "華邦電子股份有限公司中科廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20201231"
+        },
+        "B00231": {
+          "projectno": "B00231",
+          "projectname": "友達光電龍科/華亞廠SF6 破壞去除減量抵換專案",
+          "applicantname": "友達光電股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM001",
+          "passdate": "20200320"
+        },
+        "B00232": {
+          "projectno": "B00232",
+          "projectname": "台積電十二B廠裝設LSC去除含氟氣體及N2O",
+          "applicantname": "台灣積體電路製造股份有限公司十二廠七期",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20201102"
+        },
+        "B00233": {
+          "projectno": "B00233",
+          "projectname": "晶圓製程機台裝設燃燒水洗式尾氣處理設備專案",
+          "applicantname": "台灣美光晶圓科技股份有限公司二廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20210429"
+        },
+        "B00234": {
+          "projectno": "B00234",
+          "projectname": "中鋼鋼胚熱進爐節能抵換專案",
+          "applicantname": "中國鋼鐵股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.017",
+          "passdate": "20220503"
+        },
+        "B00235": {
+          "projectno": "B00235",
+          "projectname": "新唐科技製程機台新設含氟溫室氣體尾氣處理設備",
+          "applicantname": "新唐科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20200820"
+        },
+        "B00236": {
+          "projectno": "B00236",
+          "projectname": "穩懋半導體製程機台Local Scrubber改採電漿式",
+          "applicantname": "穩懋半導體股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20250217"
+        },
+        "B00244": {
+          "projectno": "B00244",
+          "projectname": "群創光電B廠(M02)蝕刻製程SF6破壞去除設備排放減量",
+          "applicantname": "群創光電股份有限公司B廠",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM001",
+          "passdate": "20210429"
+        },
+        "B00245": {
+          "projectno": "B00245",
+          "projectname": "旺宏電子晶圓五廠製程機台新設尾氣溫室氣體破壞處理設備專案",
+          "applicantname": "旺宏電子股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20201231"
+        },
+        "B00250": {
+          "projectno": "B00250",
+          "projectname": "台灣美光記憶體台中一廠含氟及N2O溫室氣體破壞處理設備排放減量",
+          "applicantname": "台灣美光記憶體股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20210429"
+        },
+        "B00251": {
+          "projectno": "B00251",
+          "projectname": "台灣電力股份有限公司電力設備現地回收SF6排放減量計畫",
+          "applicantname": "台灣電力股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM003",
+          "passdate": "20201231"
+        },
+        "B00252": {
+          "projectno": "B00252",
+          "projectname": "聯華電子含氟及N2O溫室氣體破壞處理設備排放減量專案",
+          "applicantname": "聯華電子股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TM002",
+          "passdate": "20201231"
+        },
+        "B00255": {
+          "projectno": "B00255",
+          "projectname": "EG-4低壓混合蒸氣餘熱ORC發電專案",
+          "applicantname": "南亞塑膠工業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.Q.",
+          "passdate": "20210429"
+        },
+        "B00258": {
+          "projectno": "B00258",
+          "projectname": "台北101大樓停車場採用高效率光源",
+          "applicantname": "台北金融大樓股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20200320"
+        },
+        "B00268": {
+          "projectno": "B00268",
+          "projectname": "漢寶堆肥場減碳專案",
+          "applicantname": "南極碳資產管理有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.D.,AMS-III.F.",
+          "passdate": "20210728"
+        },
+        "B00271": {
+          "projectno": "B00271",
+          "projectname": "臺南市設備汰舊換新計畫-換裝高效率設備",
+          "applicantname": "臺南市政府環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20210728"
+        },
+        "B00271-1": {
+          "projectno": "B00271-1",
+          "projectname": "德光中學設備汰換-高效率空調",
+          "applicantname": "臺南市政府環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20210728"
+        },
+        "B00271-2": {
+          "projectno": "B00271-2",
+          "projectname": "崑山科大設備汰換-高效率燈具",
+          "applicantname": "臺南市政府環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20210728"
+        },
+        "B00276": {
+          "projectno": "B00276",
+          "projectname": "漢程客運電動公車抵換專案",
+          "applicantname": "漢程汽車客運股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.C.",
+          "passdate": "20210429"
+        },
+        "B00278": {
+          "projectno": "B00278",
+          "projectname": "捷順交通電動公車抵換專案",
+          "applicantname": "捷順交通股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.C.",
+          "passdate": "20220223"
+        },
+        "B00279": {
+          "projectno": "B00279",
+          "projectname": "屏東縣再生能源自用型及微電網設置計畫",
+          "applicantname": "屏東縣環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20210827"
+        },
+        "B00279-1": {
+          "projectno": "B00279-1",
+          "projectname": "屏東縣偏鄉防災型再生能源微電網設置專案",
+          "applicantname": "屏東縣環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.F.",
+          "passdate": "20210827"
+        },
+        "B00281": {
+          "projectno": "B00281",
+          "projectname": "汰換高效率冰水主機",
+          "applicantname": "家福股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20210827"
+        },
+        "B00283": {
+          "projectno": "B00283",
+          "projectname": "弘智與合信畜牧場廢水處理甲烷氣回收微型規模抵換專案",
+          "applicantname": "弘智畜牧場",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-I.D.,AMS-III.H.",
+          "passdate": "20210827"
+        },
+        "B00286": {
+          "projectno": "B00286",
+          "projectname": "高雄市慈善機構抵換專案採用高效率",
+          "applicantname": "高雄市政府環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20211001"
+        },
+        "B00286-1": {
+          "projectno": "B00286-1",
+          "projectname": "高雄市慈善機構抵換專案母案註冊版計畫書",
+          "applicantname": "高雄市政府環境保護局",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20211001"
+        },
+        "B00288": {
+          "projectno": "B00288",
+          "projectname": "家樂福重慶店採用高效率磁浮式冰水主機",
+          "applicantname": "家福股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20211001"
+        },
+        "B00290": {
+          "projectno": "B00290",
+          "projectname": "頎邦科技展業一廠汰換高效率空壓機專案",
+          "applicantname": "頎邦科技股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-II.008",
+          "passdate": "20211001"
+        },
+        "B00291": {
+          "projectno": "B00291",
+          "projectname": "利澤焚化廠風扇節能改善",
+          "applicantname": "達和環保服務股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20211126"
+        },
+        "B00304": {
+          "projectno": "B00304",
+          "projectname": "統一超商門市室內天花板照明採用高效率光源",
+          "applicantname": "統一超商股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20220613"
+        },
+        "B00304-1": {
+          "projectno": "B00304-1",
+          "projectname": "統一超商門市室內天花板照明採用高效率光源",
+          "applicantname": "統一超商股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20220613"
+        },
+        "B00306": {
+          "projectno": "B00306",
+          "projectname": "台灣綠能公益發展協會協助社福機構及弱勢團體汰換照明設備",
+          "applicantname": "社團法人台灣綠能公益發展協會",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20220613"
+        },
+        "B00306-1": {
+          "projectno": "B00306-1",
+          "projectname": "協助脊髓中心及懷哲復康之家採用高效率光源計畫",
+          "applicantname": "社團法人台灣綠能公益發展協會",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.C.",
+          "passdate": "20220613"
+        },
+        "B00308": {
+          "projectno": "B00308",
+          "projectname": "汰換高壓鈉燈路燈為 LED 路燈抵換專案",
+          "applicantname": "玉里鎮公所",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.L.",
+          "passdate": "20230315"
+        },
+        "B00312": {
+          "projectno": "B00312",
+          "projectname": "RTO廢熱鍋爐廢熱回收抵換專案",
+          "applicantname": "明基材料股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-III.Q.",
+          "passdate": "20230315"
+        },
+        "B00323": {
+          "projectno": "B00323",
+          "projectname": "熱風爐以天然氣取代燃煤之燃料使用抵換專案",
+          "applicantname": "中聯資源(股)公司-總公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "TMS-III.001",
+          "passdate": "20230315"
+        },
+        "B00327": {
+          "projectno": "B00327",
+          "projectname": "電鍍製程效率提升",
+          "applicantname": "瑞賢實業股份有限公司",
+          "projectstage": "計畫書註冊",
+          "reductmethodno": "AMS-II.D.",
+          "passdate": "20230717"
+        }
+      }
+    },
+    "CLIM_P_13": {
+      "updated_at": "2026-12-21T05:33:11+08:00",
+      "record_count": 1,
+      "records": {
+        "C00137": {
+          "projectno": "C00137",
+          "projectname": "臺南市設備汰舊換新計畫-換裝高效率空調",
+          "applicantname": "臺南市政府環境保護局",
+          "projectstage": "額度申請",
+          "passdate": "20260611",
+          "totalvalue": "11"
+        }
+      }
+    },
+    "CLIM_P_14": {
+      "updated_at": "2026-12-21T05:33:11+08:00",
+      "record_count": 75,
+      "records": {
+        "B00008": {
+          "projectno": "B00008",
+          "projectname": "大潭發電廠天然氣發電",
+          "applicantname": "台灣電力公司(大潭發電廠)",
+          "projectstage": "額度申請",
+          "passdate": "20211224",
+          "totalvalue": "8139568"
+        },
+        "B00008#2": {
+          "projectno": "B00008",
+          "projectname": "大潭發電廠天然氣發電",
+          "applicantname": "台灣電力公司(大潭發電廠)",
+          "projectstage": "額度申請",
+          "passdate": "20190927",
+          "totalvalue": "10380580"
+        },
+        "B00032": {
+          "projectno": "B00032",
+          "projectname": "萬松、碧海水力發電溫室氣體抵換專案計畫",
+          "applicantname": "台灣電力股份有限公司(發電處)",
+          "projectstage": "額度申請",
+          "passdate": "20211022",
+          "totalvalue": "222641"
+        },
+        "B00032#2": {
+          "projectno": "B00032",
+          "projectname": "萬松、碧海水力發電溫室氣體抵換專案計畫",
+          "applicantname": "台灣電力股份有限公司(發電處)",
+          "projectstage": "額度申請",
+          "passdate": "20190123",
+          "totalvalue": "197592"
+        },
+        "B00033": {
+          "projectno": "B00033",
+          "projectname": "台灣電力公司7.03MW級光電廠計畫",
+          "applicantname": "台灣電力股份有限公司(綜合研究所)",
+          "projectstage": "額度申請",
+          "passdate": "20220207",
+          "totalvalue": "13274"
+        },
+        "B00033#2": {
+          "projectno": "B00033",
+          "projectname": "台灣電力公司7.03MW級光電廠計畫",
+          "applicantname": "台灣電力股份有限公司(綜合研究所)",
+          "projectstage": "額度申請",
+          "passdate": "20180828",
+          "totalvalue": "23686"
+        },
+        "B00038": {
+          "projectno": "B00038",
+          "projectname": "興達發電廠一號機鍋爐及汽機、控制系統與效能提升專案",
+          "applicantname": "台灣電力公司(興達發電廠)",
+          "projectstage": "額度申請",
+          "passdate": "20210819",
+          "totalvalue": "31498"
+        },
+        "B00038#2": {
+          "projectno": "B00038",
+          "projectname": "興達發電廠一號機鍋爐及汽機、控制系統與效能提升專案",
+          "applicantname": "台灣電力公司(興達發電廠)",
+          "projectstage": "額度申請",
+          "passdate": "20200204",
+          "totalvalue": "36028"
+        },
+        "B00039": {
+          "projectno": "B00039",
+          "projectname": "協四機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20240119",
+          "totalvalue": "107064"
+        },
+        "B00039#2": {
+          "projectno": "B00039",
+          "projectname": "協四機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20210201",
+          "totalvalue": "110242"
+        },
+        "B00039#3": {
+          "projectno": "B00039",
+          "projectname": "協四機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20171023",
+          "totalvalue": "22765"
+        },
+        "B00056": {
+          "projectno": "B00056",
+          "projectname": "天然氣替代重油抵換專案",
+          "applicantname": "奇美實業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20250320",
+          "totalvalue": "216504"
+        },
+        "B00056#2": {
+          "projectno": "B00056",
+          "projectname": "天然氣替代重油抵換專案",
+          "applicantname": "奇美實業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20181101",
+          "totalvalue": "103610"
+        },
+        "B00076": {
+          "projectno": "B00076",
+          "projectname": "金門縣政府節能燈具及路燈汰換溫室氣體減量專案",
+          "applicantname": "金門縣政府",
+          "projectstage": "額度申請",
+          "passdate": "20151229",
+          "totalvalue": "60"
+        },
+        "B00083": {
+          "projectno": "B00083",
+          "projectname": "中鋼花蓮石料場運輸模式改變專案計畫",
+          "applicantname": "中國鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20250715",
+          "totalvalue": "1878"
+        },
+        "B00083#2": {
+          "projectno": "B00083",
+          "projectname": "中鋼花蓮石料場運輸模式改變專案計畫",
+          "applicantname": "中國鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20220622",
+          "totalvalue": "3113"
+        },
+        "B00083#3": {
+          "projectno": "B00083",
+          "projectname": "中鋼花蓮石料場運輸模式改變專案計畫",
+          "applicantname": "中國鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20191230",
+          "totalvalue": "2273"
+        },
+        "B00093": {
+          "projectno": "B00093",
+          "projectname": "台中發電廠四號機汽機效能提升抵換專案",
+          "applicantname": "台灣電力股份有限公司台中發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20210819",
+          "totalvalue": "102901"
+        },
+        "B00093#2": {
+          "projectno": "B00093",
+          "projectname": "台中發電廠四號機汽機效能提升抵換專案",
+          "applicantname": "台灣電力股份有限公司台中發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20181029",
+          "totalvalue": "66755"
+        },
+        "B00098": {
+          "projectno": "B00098",
+          "projectname": "台灣電力公司台中及興達太陽光電計畫",
+          "applicantname": "台灣電力股份有限公司再生能源處",
+          "projectstage": "額度申請",
+          "passdate": "20211224",
+          "totalvalue": "3449"
+        },
+        "B00109": {
+          "projectno": "B00109",
+          "projectname": "協三機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20260720",
+          "totalvalue": "89956"
+        },
+        "B00109#2": {
+          "projectno": "B00109",
+          "projectname": "協三機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20210201",
+          "totalvalue": "55744"
+        },
+        "B00109#3": {
+          "projectno": "B00109",
+          "projectname": "協三機送風機馬達變頻轉速控制改善計畫",
+          "applicantname": "台灣電力股份有限公司協和發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20190123",
+          "totalvalue": "32915"
+        },
+        "B00114": {
+          "projectno": "B00114",
+          "projectname": "台中發電廠三號機空氣預熱器暨汽機效能提升抵換專案",
+          "applicantname": "台灣電力股份有限公司台中發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20211020",
+          "totalvalue": "41975"
+        },
+        "B00114#2": {
+          "projectno": "B00114",
+          "projectname": "台中發電廠三號機空氣預熱器暨汽機效能提升抵換專案",
+          "applicantname": "台灣電力股份有限公司台中發電廠",
+          "projectstage": "額度申請",
+          "passdate": "20190123",
+          "totalvalue": "16356"
+        },
+        "B00117": {
+          "projectno": "B00117",
+          "projectname": "CP2熱媒鍋爐燃料由重油改為天然氣",
+          "applicantname": "長春人造樹脂廠股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20200414",
+          "totalvalue": "7654"
+        },
+        "B00124": {
+          "projectno": "B00124",
+          "projectname": "中鴻熱軋加熱爐以天然氣替代重油抵換專案",
+          "applicantname": "中鴻鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20220526",
+          "totalvalue": "98584"
+        },
+        "B00124#2": {
+          "projectno": "B00124",
+          "projectname": "中鴻熱軋加熱爐以天然氣替代重油抵換專案",
+          "applicantname": "中鴻鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20200916",
+          "totalvalue": "102606"
+        },
+        "B00124#3": {
+          "projectno": "B00124",
+          "projectname": "中鴻熱軋加熱爐以天然氣替代重油抵換專案",
+          "applicantname": "中鴻鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20190514",
+          "totalvalue": "52506"
+        },
+        "B00125": {
+          "projectno": "B00125",
+          "projectname": "K8廠採用高效率冰水機",
+          "applicantname": "台灣福雷電子股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20250113",
+          "totalvalue": "18022"
+        },
+        "B00126": {
+          "projectno": "B00126",
+          "projectname": "台灣電力公司台中龍井太陽光電發電計畫",
+          "applicantname": "台灣電力股份有限公司再生能源處",
+          "projectstage": "額度申請",
+          "passdate": "20211224",
+          "totalvalue": "16944"
+        },
+        "B00127": {
+          "projectno": "B00127",
+          "projectname": "K9廠採用高效率冰水機",
+          "applicantname": "日月光電子股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20250113",
+          "totalvalue": "4957"
+        },
+        "B00134": {
+          "projectno": "B00134",
+          "projectname": "大連化學工業熱媒鍋爐燃料修改專案",
+          "applicantname": "大連化學工業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20230721",
+          "totalvalue": "3391"
+        },
+        "B00134#2": {
+          "projectno": "B00134",
+          "projectname": "大連化學工業熱媒鍋爐燃料修改專案",
+          "applicantname": "大連化學工業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20201123",
+          "totalvalue": "11676"
+        },
+        "B00137": {
+          "projectno": "B00137",
+          "projectname": "台灣電力公司風力發電計畫(一)",
+          "applicantname": "台灣電力股份有限公司再生能源處",
+          "projectstage": "額度申請",
+          "passdate": "20211224",
+          "totalvalue": "3814562"
+        },
+        "B00150": {
+          "projectno": "B00150",
+          "projectname": "東和鋼鐵高雄廠型鋼加熱爐燃料修改",
+          "applicantname": "東和鋼鐵企業股份有限公司高雄廠",
+          "projectstage": "額度申請",
+          "passdate": "20210812",
+          "totalvalue": "25169"
+        },
+        "B00159": {
+          "projectno": "B00159",
+          "projectname": "製程熱媒鍋爐/加熱爐採低碳燃料",
+          "applicantname": "和益化學工業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20250815",
+          "totalvalue": "5804"
+        },
+        "B00159#2": {
+          "projectno": "B00159",
+          "projectname": "製程熱媒鍋爐/加熱爐採低碳燃料",
+          "applicantname": "和益化學工業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20220316",
+          "totalvalue": "26974"
+        },
+        "B00164": {
+          "projectno": "B00164",
+          "projectname": "日月光高雄廠照明設備採用高效率燈具方案型專案計畫書",
+          "applicantname": "日月光半導體製造股份有限公司十一廠",
+          "projectstage": "額度申請",
+          "passdate": "20220831",
+          "totalvalue": "1057"
+        },
+        "B00192": {
+          "projectno": "B00192",
+          "projectname": "蒸氣鍋爐採低碳燃料",
+          "applicantname": "李長榮化學工業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20231012",
+          "totalvalue": "1102"
+        },
+        "B00193": {
+          "projectno": "B00193",
+          "projectname": "臺南紡織鍋爐燃料替代及更換高效率鍋爐專案",
+          "applicantname": "臺南紡織股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20230816",
+          "totalvalue": "7402"
+        },
+        "B00194": {
+          "projectno": "B00194",
+          "projectname": "遠東先進蒸汽鍋爐以天然氣取代重油",
+          "applicantname": "遠東先進纖維股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20230816",
+          "totalvalue": "981"
+        },
+        "B00196": {
+          "projectno": "B00196",
+          "projectname": "1號紙機蒸汽系統最佳化",
+          "applicantname": "正隆股份有限公司大園廠",
+          "projectstage": "額度申請",
+          "passdate": "20250707",
+          "totalvalue": "64708"
+        },
+        "B00198": {
+          "projectno": "B00198",
+          "projectname": "漢寶農業可再生能源專案",
+          "applicantname": "南極碳資產管理有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20240314",
+          "totalvalue": "8648"
+        },
+        "B00199": {
+          "projectno": "B00199",
+          "projectname": "漢寶農畜產第三期污水場沼氣發電計畫",
+          "applicantname": "南極碳資產管理有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20240314",
+          "totalvalue": "1774"
+        },
+        "B00200": {
+          "projectno": "B00200",
+          "projectname": "IEM液鹼蒸發罐更新",
+          "applicantname": "華夏海灣塑膠股份有限公司頭份廠",
+          "projectstage": "額度申請",
+          "passdate": "20220407",
+          "totalvalue": "4335"
+        },
+        "B00206": {
+          "projectno": "B00206",
+          "projectname": "PM5、PM6抄紙機蒸汽系統節能改善",
+          "applicantname": "榮成紙業股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20251208",
+          "totalvalue": "67756"
+        },
+        "B00209": {
+          "projectno": "B00209",
+          "projectname": "長興材料工業UP熱媒鍋爐燃料替代專案",
+          "applicantname": "長興材料工業股份有限公司路竹廠",
+          "projectstage": "額度申請",
+          "passdate": "20230712",
+          "totalvalue": "955"
+        },
+        "B00210": {
+          "projectno": "B00210",
+          "projectname": "更新二座裂解爐(F-6201、F-6202)",
+          "applicantname": "台灣氯乙烯工業股份有限公司林園廠",
+          "projectstage": "額度申請",
+          "passdate": "20261006",
+          "totalvalue": "10465"
+        },
+        "B00210#2": {
+          "projectno": "B00210",
+          "projectname": "更新二座裂解爐(F-6201、F-6202)",
+          "applicantname": "台灣氯乙烯工業股份有限公司林園廠",
+          "projectstage": "額度申請",
+          "passdate": "20220520",
+          "totalvalue": "3129"
+        },
+        "B00217": {
+          "projectno": "B00217",
+          "projectname": "群創光電F廠(M01)蝕刻製程SF6破壞去除設備排放減量",
+          "applicantname": "群創光電股份有限公司F廠",
+          "projectstage": "額度申請",
+          "passdate": "20260820",
+          "totalvalue": "87952"
+        },
+        "B00218": {
+          "projectno": "B00218",
+          "projectname": "台積電15廠裝設LSC去除含氟氣體及N2O",
+          "applicantname": "台灣積體電路製造股份有限公司15廠",
+          "projectstage": "額度申請",
+          "passdate": "20250113",
+          "totalvalue": "433110"
+        },
+        "B00218#2": {
+          "projectno": "B00218",
+          "projectname": "台積電15廠裝設LSC去除含氟氣體及N2O",
+          "applicantname": "台灣積體電路製造股份有限公司15廠",
+          "projectstage": "額度申請",
+          "passdate": "20230810",
+          "totalvalue": "258492"
+        },
+        "B00227": {
+          "projectno": "B00227",
+          "projectname": "台灣積體電路製造股份有限公司FAB14B廠含氟及N2O溫室氣體破壞處理設備排放減量",
+          "applicantname": "台灣積體電路製造股份有限公司十四B廠",
+          "projectstage": "額度申請",
+          "passdate": "20250113",
+          "totalvalue": "439086"
+        },
+        "B00227#2": {
+          "projectno": "B00227",
+          "projectname": "台灣積體電路製造股份有限公司FAB14B廠含氟及N2O溫室氣體破壞處理設備排放減量",
+          "applicantname": "台灣積體電路製造股份有限公司十四B廠",
+          "projectstage": "額度申請",
+          "passdate": "20230810",
+          "totalvalue": "291638"
+        },
+        "B00230": {
+          "projectno": "B00230",
+          "projectname": "華邦中科廠含氟及N2O溫室氣體破壞處理設備排放減量",
+          "applicantname": "華邦電子股份有限公司中科廠",
+          "projectstage": "額度申請",
+          "passdate": "20250919",
+          "totalvalue": "25828"
+        },
+        "B00231": {
+          "projectno": "B00231",
+          "projectname": "友達光電龍科/華亞廠SF6 破壞去除減量抵換專案",
+          "applicantname": "友達光電股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20240119",
+          "totalvalue": "225930"
+        },
+        "B00232": {
+          "projectno": "B00232",
+          "projectname": "台積電十二B廠裝設LSC去除含氟氣體及N2O",
+          "applicantname": "台灣積體電路製造股份有限公司十二廠七期",
+          "projectstage": "額度申請",
+          "passdate": "20250113",
+          "totalvalue": "56735"
+        },
+        "B00232#2": {
+          "projectno": "B00232",
+          "projectname": "台積電十二B廠裝設LSC去除含氟氣體及N2O",
+          "applicantname": "台灣積體電路製造股份有限公司十二廠七期",
+          "projectstage": "額度申請",
+          "passdate": "20230810",
+          "totalvalue": "26763"
+        },
+        "B00233": {
+          "projectno": "B00233",
+          "projectname": "晶圓製程機台裝設燃燒水洗式尾氣處理設備專案",
+          "applicantname": "台灣美光晶圓科技股份有限公司二廠",
+          "projectstage": "額度申請",
+          "passdate": "20241030",
+          "totalvalue": "41765"
+        },
+        "B00234": {
+          "projectno": "B00234",
+          "projectname": "中鋼鋼胚熱進爐節能抵換專案",
+          "applicantname": "中國鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20250919",
+          "totalvalue": "42267"
+        },
+        "B00234#2": {
+          "projectno": "B00234",
+          "projectname": "中鋼鋼胚熱進爐節能抵換專案",
+          "applicantname": "中國鋼鐵股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20220520",
+          "totalvalue": "14089"
+        },
+        "B00244": {
+          "projectno": "B00244",
+          "projectname": "群創光電B廠(M02)蝕刻製程SF6破壞去除設備排放減量",
+          "applicantname": "群創光電股份有限公司B廠",
+          "projectstage": "額度申請",
+          "passdate": "20250707",
+          "totalvalue": "40700"
+        },
+        "B00251": {
+          "projectno": "B00251",
+          "projectname": "台灣電力股份有限公司電力設備現地回收SF6排放減量計畫",
+          "applicantname": "台灣電力股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20260806",
+          "totalvalue": "746674"
+        },
+        "B00251#2": {
+          "projectno": "B00251",
+          "projectname": "台灣電力股份有限公司電力設備現地回收SF6排放減量計畫",
+          "applicantname": "台灣電力股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20241030",
+          "totalvalue": "746674"
+        },
+        "B00251#3": {
+          "projectno": "B00251",
+          "projectname": "台灣電力股份有限公司電力設備現地回收SF6排放減量計畫",
+          "applicantname": "台灣電力股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20240314",
+          "totalvalue": "746674"
+        },
+        "B00252": {
+          "projectno": "B00252",
+          "projectname": "聯華電子含氟及N2O溫室氣體破壞處理設備排放減量專案",
+          "applicantname": "聯華電子股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20260611",
+          "totalvalue": "78592"
+        },
+        "B00252#2": {
+          "projectno": "B00252",
+          "projectname": "聯華電子含氟及N2O溫室氣體破壞處理設備排放減量專案",
+          "applicantname": "聯華電子股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20240903",
+          "totalvalue": "141877"
+        },
+        "B00252#3": {
+          "projectno": "B00252",
+          "projectname": "聯華電子含氟及N2O溫室氣體破壞處理設備排放減量專案",
+          "applicantname": "聯華電子股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20240314",
+          "totalvalue": "120187"
+        },
+        "B00258": {
+          "projectno": "B00258",
+          "projectname": "台北101大樓停車場採用高效率光源",
+          "applicantname": "台北金融大樓股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20260722",
+          "totalvalue": "724"
+        },
+        "B00258#2": {
+          "projectno": "B00258",
+          "projectname": "台北101大樓停車場採用高效率光源",
+          "applicantname": "台北金融大樓股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20211019",
+          "totalvalue": "184"
+        },
+        "B00276": {
+          "projectno": "B00276",
+          "projectname": "漢程客運電動公車抵換專案",
+          "applicantname": "漢程汽車客運股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20240430",
+          "totalvalue": "1367"
+        },
+        "B00291": {
+          "projectno": "B00291",
+          "projectname": "利澤焚化廠風扇節能改善",
+          "applicantname": "達和環保服務股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20241030",
+          "totalvalue": "285"
+        },
+        "B00304-1": {
+          "projectno": "B00304-1",
+          "projectname": "統一超商門市室內天花板照明採用高效率光源",
+          "applicantname": "統一超商股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20260903",
+          "totalvalue": "48"
+        },
+        "B00304-1#2": {
+          "projectno": "B00304-1",
+          "projectname": "統一超商門市室內天花板照明採用高效率光源",
+          "applicantname": "統一超商股份有限公司",
+          "projectstage": "額度申請",
+          "passdate": "20250502",
+          "totalvalue": "13"
+        }
+      }
+    }
+  },
+  "target_id": "T1-08-tvro",
+  "updated_at": "2026-12-21T05:33:11+08:00",
+  "record_count": 228
+}

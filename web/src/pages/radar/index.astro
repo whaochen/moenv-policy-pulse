@@ -1,0 +1,425 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatTaipeiTimestamp } from '../../lib/data';
+
+interface RadarTarget {
+  id: string;
+  tier: string;
+  agency: string;
+  name: string;
+  category: string;
+  official_url: string;
+  monitor_type: string;
+  enabled: boolean;
+  notes?: string;
+}
+
+interface RadarDiffRow {
+  name: string;
+  change_type: string;
+  field: string;
+  old_value: string;
+  new_value: string;
+}
+
+interface RadarEvent {
+  event_id: string;
+  detected_at: string;
+  target_id: string;
+  agency: string;
+  system_name: string;
+  category: string;
+  change_type: string;
+  count: number;
+  merged_batch?: boolean;
+  title: string;
+  official_url: string;
+  diff_rows?: RadarDiffRow[];
+  severity: string;
+  summary_zh: string;
+  impact_targets?: string[];
+  recommended_actions?: string[];
+  ai_enriched?: boolean;
+}
+
+interface TargetHealth {
+  status: string;
+  last_checked_at?: string;
+  last_success_at?: string;
+  last_record_count?: number;
+  consecutive_failures?: number;
+  last_error?: string;
+}
+
+interface RadarLatest {
+  generated_at: string;
+  total_registered: number;
+  enabled_count: number;
+  healthy_count: number;
+  events_last_30d: number;
+  pending_digest_count: number;
+  recent_events: RadarEvent[];
+  health?: {
+    last_scan_at?: string;
+    targets?: Record<string, TargetHealth>;
+  };
+}
+
+const repoRoot = path.resolve(process.cwd(), '..');
+const registryPath = path.join(repoRoot, 'data', 'radar', 'radar_registry.json');
+const latestPath = path.join(repoRoot, 'data', 'radar', 'latest.json');
+
+const registry: { targets: RadarTarget[] } = fs.existsSync(registryPath)
+  ? JSON.parse(fs.readFileSync(registryPath, 'utf-8'))
+  : { targets: [] };
+
+const latest: RadarLatest = fs.existsSync(latestPath)
+  ? JSON.parse(fs.readFileSync(latestPath, 'utf-8'))
+  : {
+      generated_at: '',
+      total_registered: registry.targets.length,
+      enabled_count: registry.targets.filter((t) => t.enabled).length,
+      healthy_count: 0,
+      events_last_30d: 0,
+      pending_digest_count: 0,
+      recent_events: [],
+      health: { targets: {} },
+    };
+
+const healthTargets = latest.health?.targets ?? {};
+const targets = registry.targets ?? [];
+const enabledCount = targets.filter((t) => t.enabled).length;
+const healthyCount = targets.filter(
+  (t) => t.enabled && healthTargets[t.id] && healthTargets[t.id].status !== 'TRANSIENT_FAILURE'
+).length;
+const lastScanLabel = latest.health?.last_scan_at
+  ? formatTaipeiTimestamp(latest.health.last_scan_at)
+  : '尚未執行';
+
+const categories = Array.from(new Set(targets.map((t) => t.category).filter(Boolean)));
+const events = latest.recent_events ?? [];
+
+function sevBadgeClass(sev: string): string {
+  switch (sev.toUpperCase()) {
+    case 'CRITICAL':
+      return 'bg-red-500/20 text-red-200 border-red-400/40';
+    case 'HIGH':
+      return 'bg-amber-500/20 text-amber-200 border-amber-400/40';
+    case 'MEDIUM':
+      return 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40';
+    default:
+      return 'bg-slate-500/20 text-slate-200 border-slate-400/35';
+  }
+}
+
+function statusBadge(enabled: boolean, th?: TargetHealth): { label: string; cls: string } {
+  if (!enabled) {
+    return { label: '預備停用', cls: 'bg-slate-700/60 text-slate-300 border-slate-500/40' };
+  }
+  if (!th) {
+    return { label: '待巡查', cls: 'bg-amber-500/15 text-amber-200 border-amber-400/35' };
+  }
+  if (th.status === 'TRANSIENT_FAILURE') {
+    return { label: '暫時異常', cls: 'bg-red-500/20 text-red-200 border-red-400/40' };
+  }
+  return { label: '正常', cls: 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40' };
+}
+---
+
+<BaseLayout
+  title="環境情報雷達"
+  description="環策晧脈（HAO POLICY INTELLIGENCE）環境情報雷達 — 自動巡查環境部碳足跡係數、PCR、GHGRS、碳費專區、TVRO 自願減量與主管法規系統。"
+>
+  <div class="overflow-hidden rounded-3xl border border-emerald-500/25 bg-gradient-to-b from-[#071A14] via-[#061611] to-[#04110D] text-emerald-50 shadow-2xl">
+    <!-- 頂部橫幅 -->
+    <div class="border-b border-emerald-500/20 bg-black/25 px-6 py-7 sm:px-8">
+      <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-bold tracking-widest text-emerald-300">
+            <span class="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34D399]"></span>
+            ENVIRONMENTAL INTELLIGENCE RADAR
+          </div>
+          <h1 class="mt-3 font-serif text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            環策晧脈 · 環境情報雷達
+          </h1>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-emerald-100/80">
+            以「清冊驅動」架構自動巡查 Tier 1 核心官方系統（碳足跡係數 CFP_P_02、PCR CFP_P_06、GHGRS、碳費專區、TVRO 與主管法規系統），支援欄位級 Diff、防誤報驟降保護與靜默檔案換版偵測。
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+          <a
+            href="/radar/rss.xml"
+            class="inline-flex items-center gap-2 rounded-full border border-amber-400/45 bg-amber-500/15 px-4 py-2 font-mono text-xs font-semibold text-amber-200 transition hover:bg-amber-500/25"
+          >
+            <span>RSS 訂閱</span>
+            <span class="text-[11px] opacity-80">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 頂部 KPI 狀態列 -->
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <div class="rounded-2xl border border-emerald-500/20 bg-black/30 px-4 py-3">
+          <div class="font-mono text-[10px] tracking-wider text-emerald-300/75">納管系統數</div>
+          <div class="mt-1 font-mono text-2xl font-bold text-white">{targets.length}</div>
+        </div>
+        <div class="rounded-2xl border border-emerald-500/20 bg-black/30 px-4 py-3">
+          <div class="font-mono text-[10px] tracking-wider text-emerald-300/75">Tier 1 啟用數</div>
+          <div class="mt-1 font-mono text-2xl font-bold text-emerald-300">{enabledCount}</div>
+        </div>
+        <div class="rounded-2xl border border-amber-400/25 bg-black/30 px-4 py-3">
+          <div class="font-mono text-[10px] tracking-wider text-amber-300/80">近 30 日異動數</div>
+          <div class="mt-1 font-mono text-2xl font-bold text-amber-300">{latest.events_last_30d}</div>
+        </div>
+        <div class="rounded-2xl border border-emerald-500/20 bg-black/30 px-4 py-3">
+          <div class="font-mono text-[10px] tracking-wider text-emerald-300/75">系統健康度</div>
+          <div class="mt-1 font-mono text-xl font-bold text-emerald-200">
+            {healthyCount} / {enabledCount} 正常
+          </div>
+        </div>
+        <div class="col-span-2 rounded-2xl border border-emerald-500/20 bg-black/30 px-4 py-3 sm:col-span-1">
+          <div class="font-mono text-[10px] tracking-wider text-emerald-300/75">最後巡查 (UTC+8)</div>
+          <div class="mt-1.5 font-mono text-xs font-semibold text-emerald-100">{lastScanLabel}</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="space-y-10 px-6 py-8 sm:px-8">
+      <!-- 篩選器 + 異動時間軸 -->
+      <section>
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <span class="font-mono text-[11px] font-bold tracking-widest text-amber-300">CHANGE TIMELINE</span>
+            <h2 class="mt-0.5 font-serif text-2xl font-bold text-white">最新異動情報時間軸</h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2 text-xs">
+            <select
+              id="radar-filter-system"
+              aria-label="篩選系統"
+              class="rounded-xl border border-emerald-500/30 bg-[#08221A] px-3 py-1.5 text-emerald-100 focus:border-amber-400 focus:outline-none"
+            >
+              <option value="">全部系統</option>
+              {targets.filter((t) => t.enabled).map((t) => (
+                <option value={t.id}>{t.name}</option>
+              ))}
+            </select>
+
+            <select
+              id="radar-filter-category"
+              aria-label="篩選異動類型"
+              class="rounded-xl border border-emerald-500/30 bg-[#08221A] px-3 py-1.5 text-emerald-100 focus:border-amber-400 focus:outline-none"
+            >
+              <option value="">全部類型</option>
+              {categories.map((cat) => (
+                <option value={cat}>{cat}</option>
+              ))}
+            </select>
+
+            <select
+              id="radar-filter-severity"
+              aria-label="篩選嚴重度"
+              class="rounded-xl border border-emerald-500/30 bg-[#08221A] px-3 py-1.5 text-emerald-100 focus:border-amber-400 focus:outline-none"
+            >
+              <option value="">全部嚴重度</option>
+              <option value="CRITICAL">CRITICAL</option>
+              <option value="HIGH">HIGH</option>
+              <option value="MEDIUM">MEDIUM</option>
+              <option value="INFO">INFO</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="radar-events-list" class="mt-5 space-y-4">
+          {events.length === 0 ? (
+            <div class="rounded-2xl border border-emerald-500/20 bg-black/25 px-6 py-10 text-center">
+              <div class="font-serif text-lg font-bold text-emerald-200">基準快照已建立，目前無新增異動</div>
+              <p class="mt-2 text-xs text-emerald-100/70">
+                雷達將於每日台灣時間 09:00 與 19:30 自動巡查，一旦偵測到真實異動，將於 20:00 彙整寄出 Email 並即時更新此處時間軸。
+              </p>
+            </div>
+          ) : (
+            events.map((ev) => (
+              <article
+                class="radar-event-card rounded-2xl border border-emerald-500/20 bg-[#082119]/85 p-5 shadow-md"
+                data-target={ev.target_id}
+                data-category={ev.category}
+                data-severity={ev.severity}
+              >
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <span class:list={['rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-bold', sevBadgeClass(ev.severity)]}>
+                    {ev.severity}
+                  </span>
+                  <span class="rounded-full border border-emerald-400/25 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] text-emerald-200">
+                    {ev.category}
+                  </span>
+                  <span class="font-mono text-[11px] text-emerald-200/70">
+                    {formatTaipeiTimestamp(ev.detected_at)}
+                  </span>
+                  <span class="text-emerald-200/75">· {ev.agency} · {ev.system_name}</span>
+                </div>
+
+                <h3 class="mt-2.5 font-serif text-lg font-bold text-white">{ev.title}</h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-emerald-100/85">{ev.summary_zh}</p>
+
+                {ev.diff_rows && ev.diff_rows.length > 0 && (
+                  <details class="mt-3 rounded-xl border border-emerald-500/20 bg-black/30 p-3">
+                    <summary class="cursor-pointer font-mono text-xs font-semibold text-amber-300">
+                      展開新舊值 Diff 對照（顯示前 {ev.diff_rows.length} 筆{ev.merged_batch ? ` / 共 ${ev.count} 筆` : ''}）
+                    </summary>
+                    <div class="mt-2.5 overflow-x-auto">
+                      <table class="w-full text-left text-xs">
+                        <thead>
+                          <tr class="border-b border-emerald-500/20 text-emerald-300/80">
+                            <th class="px-2 py-1.5">項目名稱</th>
+                            <th class="px-2 py-1.5">異動類型</th>
+                            <th class="px-2 py-1.5">欄位／日期</th>
+                            <th class="px-2 py-1.5">舊值 → 新值</th>
+                          </tr>
+                        </thead>
+                        <tbody class="divide-y divide-emerald-500/10">
+                          {ev.diff_rows.map((r) => (
+                            <tr>
+                              <td class="px-2 py-1.5 text-white">{r.name}</td>
+                              <td class="px-2 py-1.5 font-mono text-emerald-200/80">{r.change_type}</td>
+                              <td class="px-2 py-1.5 font-mono text-emerald-200/75">{r.field}</td>
+                              <td class="px-2 py-1.5 font-mono text-amber-200">
+                                {r.old_value} → {r.new_value}
+                              </td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </details>
+                )}
+
+                {ev.impact_targets && ev.impact_targets.length > 0 && (
+                  <div class="mt-3 flex flex-wrap items-center gap-1.5">
+                    <span class="text-[11px] font-semibold text-emerald-300/80">影響對象：</span>
+                    {ev.impact_targets.map((tag) => (
+                      <span class="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] text-emerald-100">{tag}</span>
+                    ))}
+                  </div>
+                )}
+
+                {ev.recommended_actions && ev.recommended_actions.length > 0 && (
+                  <ul class="mt-2.5 list-disc space-y-1 pl-5 text-xs text-emerald-100/80">
+                    {ev.recommended_actions.map((act) => (
+                      <li>{act}</li>
+                    ))}
+                  </ul>
+                )}
+
+                <div class="mt-3.5">
+                  <a
+                    href={ev.official_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-1.5 text-xs font-semibold text-emerald-100 transition hover:bg-emerald-500/25"
+                  >
+                    前往官方來源 ↗
+                  </a>
+                </div>
+              </article>
+            ))
+          )}
+        </div>
+        <div id="radar-empty-filter" class="mt-4 hidden rounded-2xl border border-emerald-500/20 bg-black/25 px-6 py-8 text-center text-xs text-emerald-100/75">
+          沒有符合目前篩選條件的異動事件。
+        </div>
+      </section>
+
+      <!-- 監測清冊總覽區塊 -->
+      <section>
+        <div class="mb-4">
+          <span class="font-mono text-[11px] font-bold tracking-widest text-emerald-300">MONITOR REGISTRY</span>
+          <h2 class="mt-0.5 font-serif text-2xl font-bold text-white">監測清冊總覽</h2>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-emerald-500/20 bg-black/25">
+          <table class="w-full min-w-[680px] text-left text-xs">
+            <thead>
+              <tr class="border-b border-emerald-500/20 bg-emerald-950/50 font-mono text-[11px] text-emerald-300">
+                <th class="px-4 py-3">ID</th>
+                <th class="px-4 py-3">機關</th>
+                <th class="px-4 py-3">系統名稱</th>
+                <th class="px-4 py-3">類型</th>
+                <th class="px-4 py-3">狀態</th>
+                <th class="px-4 py-3">筆數</th>
+                <th class="px-4 py-3">最後成功時間</th>
+                <th class="px-4 py-3">官方入口</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-emerald-500/10">
+              {targets.map((t) => {
+                const th = healthTargets[t.id];
+                const sb = statusBadge(t.enabled, th);
+                return (
+                  <tr class="hover:bg-emerald-900/20">
+                    <td class="px-4 py-3 font-mono text-[11px] text-emerald-300">{t.id}</td>
+                    <td class="px-4 py-3 text-emerald-100/85">{t.agency}</td>
+                    <td class="px-4 py-3 font-medium text-white">{t.name}</td>
+                    <td class="px-4 py-3 text-emerald-200/80">{t.category}</td>
+                    <td class="px-4 py-3">
+                      <span class:list={['inline-flex rounded-full border px-2 py-0.5 font-mono text-[10px] font-bold', sb.cls]}>
+                        {sb.label}
+                      </span>
+                    </td>
+                    <td class="px-4 py-3 font-mono text-emerald-100">{th?.last_record_count ?? '—'}</td>
+                    <td class="px-4 py-3 font-mono text-[11px] text-emerald-100/75">
+                      {th?.last_success_at ? formatTaipeiTimestamp(th.last_success_at) : '—'}
+                    </td>
+                    <td class="px-4 py-3">
+                      <a
+                        href={t.official_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="font-semibold text-amber-300 hover:underline"
+                      >
+                        開啟 ↗
+                      </a>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const sysSel = document.getElementById('radar-filter-system') as HTMLSelectElement | null;
+    const catSel = document.getElementById('radar-filter-category') as HTMLSelectElement | null;
+    const sevSel = document.getElementById('radar-filter-severity') as HTMLSelectElement | null;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('.radar-event-card'));
+    const emptyMsg = document.getElementById('radar-empty-filter');
+
+    function applyFilter() {
+      const sys = sysSel?.value ?? '';
+      const cat = catSel?.value ?? '';
+      const sev = sevSel?.value ?? '';
+      let visible = 0;
+      for (const c of cards) {
+        const match =
+          (!sys || c.dataset.target === sys) &&
+          (!cat || c.dataset.category === cat) &&
+          (!sev || c.dataset.severity === sev);
+        c.classList.toggle('hidden', !match);
+        if (match) visible += 1;
+      }
+      if (emptyMsg && cards.length > 0) {
+        emptyMsg.classList.toggle('hidden', visible > 0);
+      }
+    }
+
+    sysSel?.addEventListener('change', applyFilter);
+    catSel?.addEventListener('change', applyFilter);
+    sevSel?.addEventListener('change', applyFilter);
+  </script>
+</BaseLayout>

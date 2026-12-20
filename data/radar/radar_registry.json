@@ -1,0 +1,162 @@
+{
+  "schema_version": "2.0",
+  "project": "環策晧脈 · 環境情報雷達",
+  "updated_at": "2026-12-21T00:00:00+08:00",
+  "defaults": {
+    "drop_guard_ratio": 0.2,
+    "batch_merge_threshold": 5,
+    "max_sample_rows": 10,
+    "http_timeout_seconds": 30,
+    "head_timeout_seconds": 15,
+    "max_retries": 3
+  },
+  "targets": [
+    {
+      "id": "T1-01-cfp-factors",
+      "tier": "Tier 1",
+      "agency": "氣候變遷署",
+      "name": "碳足跡排放係數開放資料 (CFP_P_02)",
+      "category": "API 係數",
+      "official_url": "https://data.moenv.gov.tw/dataset/detail/CFP_P_02",
+      "endpoint": "https://data.moenv.gov.tw/api/v2/CFP_P_02",
+      "monitor_type": "api_snapshot_diff",
+      "primary_keys": ["name", "unit", "departmentname", "announcementyear"],
+      "watch_fields": ["coe_value", "scpoe3_iso", "scpoe3_ghg"],
+      "drop_guard_ratio": 0.2,
+      "enabled": true,
+      "notes": "官方 API 欄位全小寫且拼字為 scpoe3_iso / scpoe3_ghg。"
+    },
+    {
+      "id": "T1-03-cfp-pcr",
+      "tier": "Tier 1",
+      "agency": "氣候變遷署",
+      "name": "碳足跡 PCR 文件清單 (CFP_P_06)",
+      "category": "PCR",
+      "official_url": "https://data.moenv.gov.tw/dataset/detail/CFP_P_06",
+      "endpoint": "https://data.moenv.gov.tw/api/v2/CFP_P_06",
+      "monitor_type": "api_snapshot_diff",
+      "primary_keys": ["pcrno.", "filename"],
+      "watch_fields": ["version", "issuedate", "expireddate", "framer"],
+      "drop_guard_ratio": 0.2,
+      "enabled": true,
+      "notes": "實測端點回傳欄位全小寫，主鍵含句點 pcrno.。"
+    },
+    {
+      "id": "T1-05-ghgrs",
+      "tier": "Tier 1",
+      "agency": "氣候變遷署",
+      "name": "事業溫室氣體排放量資訊平台 (GHGRS)",
+      "category": "公告",
+      "official_url": "https://ghgregistry.moenv.gov.tw/",
+      "endpoint": "https://ghgregistry.moenv.gov.tw/",
+      "monitor_type": "html_list_and_file_head",
+      "watch_files": [],
+      "link_include_keywords": ["公告", "消息", "新聞", "盤查", "熱值", "係數", "指引", "下載", "法規", "申報", "辦法"],
+      "max_entries": 40,
+      "enabled": true,
+      "notes": "偵測最新消息／燃料熱值／盤查指引列表，並預留 watch_files 陣列做檔案指紋監測。"
+    },
+    {
+      "id": "T1-07-cca-carbon-fee",
+      "tier": "Tier 1",
+      "agency": "氣候變遷署",
+      "name": "氣候變遷署 — 碳費專區",
+      "category": "檔案換版",
+      "official_url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html",
+      "endpoint": "https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html",
+      "monitor_type": "html_list_and_file_head",
+      "watch_files": [],
+      "link_include_keywords": ["碳費", "自主減量", "費率", "辦法", "申請", "附件", "公告", "徵收", "下載"],
+      "max_entries": 40,
+      "enabled": true,
+      "notes": "追蹤碳費辦法、自主減量計畫申請表與公告附件。"
+    },
+    {
+      "id": "T1-08-tvro",
+      "tier": "Tier 1",
+      "agency": "氣候變遷署",
+      "name": "溫室氣體自願減量暨抵換資訊平臺 (TVRO)",
+      "category": "API 係數",
+      "official_url": "https://carbonoffset.moenv.gov.tw/",
+      "endpoint": "https://carbonoffset.moenv.gov.tw/",
+      "monitor_type": "html_list_and_api_diff",
+      "api_sources": [
+        {
+          "sub_id": "CLIM_P_11",
+          "label": "自願減量專案註冊 (CLIM_P_11)",
+          "endpoint": "https://data.moenv.gov.tw/api/v2/CLIM_P_11",
+          "primary_keys": ["projectno"],
+          "watch_fields": ["projectname", "applicantname", "projectstage", "reductmethodno", "passdate"]
+        },
+        {
+          "sub_id": "CLIM_P_12",
+          "label": "早期專案／抵換專案註冊 (CLIM_P_12)",
+          "endpoint": "https://data.moenv.gov.tw/api/v2/CLIM_P_12",
+          "primary_keys": ["projectno"],
+          "watch_fields": ["projectname", "applicantname", "projectstage", "reductmethodno", "passdate"]
+        },
+        {
+          "sub_id": "CLIM_P_13",
+          "label": "自願減量額度核發 (CLIM_P_13)",
+          "endpoint": "https://data.moenv.gov.tw/api/v2/CLIM_P_13",
+          "primary_keys": ["projectno"],
+          "watch_fields": ["projectname", "applicantname", "projectstage", "passdate", "totalvalue"]
+        },
+        {
+          "sub_id": "CLIM_P_14",
+          "label": "抵換專案額度核發 (CLIM_P_14)",
+          "endpoint": "https://data.moenv.gov.tw/api/v2/CLIM_P_14",
+          "primary_keys": ["projectno"],
+          "watch_fields": ["projectname", "applicantname", "projectstage", "passdate", "totalvalue"]
+        }
+      ],
+      "link_include_keywords": ["方法學", "草案", "公眾意見", "公告", "徵集", "自願減量", "抵換", "額度", "審查"],
+      "max_entries": 40,
+      "drop_guard_ratio": 0.2,
+      "enabled": true,
+      "notes": "同時監測 TVRO 網頁公告列表與 CLIM_P_11~14 開放資料 API。"
+    },
+    {
+      "id": "T1-09-moenv-law",
+      "tier": "Tier 1",
+      "agency": "環境部法制單位",
+      "name": "環境部主管法規查詢系統",
+      "category": "法規",
+      "official_url": "https://oaout.moenv.gov.tw/law/",
+      "endpoint": "https://oaout.moenv.gov.tw/law/",
+      "monitor_type": "html_list_diff",
+      "link_include_keywords": ["法規", "草案", "預告", "訂定", "修正", "廢止", "函釋", "公告", "準則", "辦法", "標準"],
+      "max_entries": 40,
+      "enabled": true,
+      "notes": "過濾瀏覽計數器與導覽頁尾雜訊，專注法規異動條目。"
+    },
+    {
+      "id": "T1-02-cfp-portal",
+      "tier": "Tier 1",
+      "agency": "氣候變遷署",
+      "name": "產品碳足跡資訊網（公告與附件）",
+      "category": "公告",
+      "official_url": "https://cfp.moenv.gov.tw/WebPage/Index.aspx",
+      "endpoint": "https://cfp.moenv.gov.tw/WebPage/Index.aspx",
+      "monitor_type": "html_list_and_file_head",
+      "watch_files": [],
+      "enabled": false,
+      "notes": "預備項目（ASP.NET 頁面，Phase 2.5 視需求開啟）。"
+    },
+    {
+      "id": "T1-04-cfp-labels",
+      "tier": "Tier 1",
+      "agency": "氣候變遷署",
+      "name": "台灣產品碳足跡／碳標籤 (CFP_P_01)",
+      "category": "API 係數",
+      "official_url": "https://data.moenv.gov.tw/dataset/detail/CFP_P_01",
+      "endpoint": "https://data.moenv.gov.tw/api/v2/CFP_P_01",
+      "monitor_type": "api_snapshot_diff",
+      "primary_keys": ["cfpl_code", "product_name", "company_name"],
+      "watch_fields": ["product_carbon_footprint_data", "expireddate"],
+      "drop_guard_ratio": 0.2,
+      "enabled": false,
+      "notes": "預備項目，Phase 2.5 視需求開啟。"
+    }
+  ]
+}

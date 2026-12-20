@@ -1,0 +1,23 @@
+{
+  "seen_hashes": [
+    "966e8fab523b8c42",
+    "fe6a8c1b1c868079"
+  ],
+  "entries": [
+    {
+      "hash": "966e8fab523b8c42",
+      "date": "",
+      "title": "碳費資料下載專區",
+      "url": "https://www.cca.gov.tw/information-service/publications/carbon-fee-info/2351.html"
+    },
+    {
+      "hash": "fe6a8c1b1c868079",
+      "date": "",
+      "title": "自主減量計畫資訊公開",
+      "url": "https://carbonfee.moenv.gov.tw/front/reductionpublic/list"
+    }
+  ],
+  "target_id": "T1-07-cca-carbon-fee",
+  "updated_at": "2026-12-21T05:33:10+08:00",
+  "record_count": 2
+}

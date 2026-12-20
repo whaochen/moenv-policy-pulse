@@ -1,0 +1,112 @@
+name: Environmental Intelligence Radar
+
+on:
+  schedule:
+    # 台灣時間 09:00 (01:00 UTC) scan
+    - cron: '0 1 * * *'
+    # 台灣時間 19:30 (11:30 UTC) scan
+    - cron: '30 11 * * *'
+    # 台灣時間 20:00 (12:00 UTC) evening email digest
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '執行模式'
+        required: true
+        default: 'scan'
+        type: choice
+        options:
+          - scan
+          - digest
+          - scan_and_digest
+      dry_run:
+        description: '試跑模式（不覆寫快照、不寄信）'
+        required: false
+        default: false
+        type: boolean
+      force_digest:
+        description: '強制寄出測試彙整信（即使無異動）'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: moenv-radar-monitor
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Resolve execution mode
+        id: resolve
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+            echo "dry_run=${{ inputs.dry_run }}" >> "$GITHUB_OUTPUT"
+            echo "force_digest=${{ inputs.force_digest }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 12 * * *" ]; then
+            echo "mode=digest" >> "$GITHUB_OUTPUT"
+            echo "dry_run=false" >> "$GITHUB_OUTPUT"
+            echo "force_digest=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=scan" >> "$GITHUB_OUTPUT"
+            echo "dry_run=false" >> "$GITHUB_OUTPUT"
+            echo "force_digest=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run Environmental Intelligence Radar
+        env:
+          MOENV_API_KEY: ${{ secrets.MOENV_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.gmail.com' }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          RADAR_EMAIL_TO: ${{ secrets.RADAR_EMAIL_TO }}
+        run: |
+          ARGS="--mode ${{ steps.resolve.outputs.mode }}"
+          if [ "${{ steps.resolve.outputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ "${{ steps.resolve.outputs.force_digest }}" = "true" ]; then
+            ARGS="$ARGS --force-digest"
+          fi
+          echo "Executing: python3 scripts/radar/run_radar.py $ARGS"
+          python3 scripts/radar/run_radar.py $ARGS
+
+      - name: Commit and push radar state changes
+        if: steps.resolve.outputs.dry_run != 'true'
+        run: |
+          git add data/radar/
+          if git diff --cached --quiet; then
+            echo "No changes in data/radar/; skipping commit."
+            exit 0
+          fi
+
+          SYNC_DATE=$(TZ='Asia/Taipei' date +%F)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(radar): update radar state ${SYNC_DATE} (${{ steps.resolve.outputs.mode }})"
+          if ! git push origin main; then
+            echo "Push rejected; rebasing onto latest origin/main and retrying..."
+            git pull --rebase --autostash origin main
+            git push origin main
+          fi

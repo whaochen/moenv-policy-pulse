@@ -1,0 +1,100 @@
+{
+  "seen_hashes": [
+    "14513b1ab90a5772",
+    "173a23c418bcd89f",
+    "49d3e55847824930",
+    "55b6562067035b0b",
+    "7c7eb18988f4b1e2",
+    "82622accb6dd8e46",
+    "9d143f9edb3db78e",
+    "a7ec5cc6aafdb594",
+    "ada4fd426b8315ed",
+    "b9cde9d9abba4d86",
+    "d2b38050dc70e51e",
+    "dfb65737ec00111a",
+    "ef7daac6195957f4"
+  ],
+  "entries": [
+    {
+      "hash": "d2b38050dc70e51e",
+      "date": "",
+      "title": "公告及新聞資訊",
+      "url": "https://ghgregistry.moenv.gov.tw/News/NewsList.aspx?Type_ID=1"
+    },
+    {
+      "hash": "82622accb6dd8e46",
+      "date": "",
+      "title": "下載專區",
+      "url": "https://ghgregistry.moenv.gov.tw/Downloads/00_0_info_FileDownloads.aspx"
+    },
+    {
+      "hash": "49d3e55847824930",
+      "date": "",
+      "title": "應盤查登錄及查驗對象之盤查作業指引",
+      "url": "https://ghgregistry.moenv.gov.tw/GuideAndCalculation/GuideAndCalculation.aspx"
+    },
+    {
+      "hash": "a7ec5cc6aafdb594",
+      "date": "",
+      "title": "應盤查登錄對象之盤查作業指引",
+      "url": "https://ghgregistry.moenv.gov.tw/GuideAndCalculation/GuideAndCalculation_02.aspx"
+    },
+    {
+      "hash": "14513b1ab90a5772",
+      "date": "",
+      "title": "擴大盤查事業公開資訊",
+      "url": "https://ghgregistry.moenv.gov.tw/Accession/PublicInformation_Expand.aspx"
+    },
+    {
+      "hash": "7c7eb18988f4b1e2",
+      "date": "",
+      "title": "盤查系統登入",
+      "url": "https://ghgregistry.moenv.gov.tw/ghg_New/_login/inventory/login"
+    },
+    {
+      "hash": "b9cde9d9abba4d86",
+      "date": "",
+      "title": "114年度車用汽油、柴油、液化石油氣及天然氣之熱值",
+      "url": "https://ghgregistry.moenv.gov.tw/News/NewsCont.aspx?Type_ID=1&Record_ID=3268"
+    },
+    {
+      "hash": "9d143f9edb3db78e",
+      "date": "",
+      "title": "更多公告及新聞資訊",
+      "url": "https://ghgregistry.moenv.gov.tw/News/NewsList.aspx?Type_ID=1"
+    },
+    {
+      "hash": "55b6562067035b0b",
+      "date": "",
+      "title": "事業溫室氣體應盤查登錄與查驗之實務交流說明會（北區、中區、南區）（第1、2批應盤查登錄之事業單位）",
+      "url": "https://ghgregistry.moenv.gov.tw/News/NewsCont.aspx?Type_ID=4&Record_ID=1191"
+    },
+    {
+      "hash": "dfb65737ec00111a",
+      "date": "",
+      "title": "非製造業溫室氣體盤查執行檢討與意見交流會",
+      "url": "https://ghgregistry.moenv.gov.tw/News/NewsCont.aspx?Type_ID=4&Record_ID=1190"
+    },
+    {
+      "hash": "ada4fd426b8315ed",
+      "date": "",
+      "title": "115年政府機關溫室氣體排放量盤查作業輔導工作坊",
+      "url": "https://ghgregistry.moenv.gov.tw/News/NewsCont.aspx?Type_ID=4&Record_ID=1189"
+    },
+    {
+      "hash": "173a23c418bcd89f",
+      "date": "",
+      "title": "盤查登錄",
+      "url": "https://ghgregistry.moenv.gov.tw/Accession/Accession.aspx"
+    },
+    {
+      "hash": "ef7daac6195957f4",
+      "date": "",
+      "title": "盤查指引與試算",
+      "url": "https://ghgregistry.moenv.gov.tw/GuideAndCalculation/GuideAndCalculation.aspx"
+    }
+  ],
+  "target_id": "T1-05-ghgrs",
+  "updated_at": "2026-12-21T05:33:10+08:00",
+  "record_count": 13
+}
