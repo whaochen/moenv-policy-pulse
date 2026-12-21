@@ -9,6 +9,7 @@
     "94ed3e5ba606669b",
     "96fcc2b46fcc8ce0",
     "b3b055192a960e5a",
+    "bc01a6d8c01b6581",
     "cc9568d922bd52c3",
     "db4f5aaa836fe79b",
     "fab8dfe7335de97d",
@@ -70,12 +71,6 @@
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170016&log=detailLog"
     },
     {
-      "hash": "fab8dfe7335de97d",
-      "date": "",
-      "title": "環境部公告：預告「廢鉛蓄電池回收貯存清除處理方法及設施標準」修正草案",
-      "url": "https://join.gov.tw/policies/gazette/metaId/169953"
-    },
-    {
       "hash": "cc9568d922bd52c3",
       "date": "",
       "title": "環境部公告：修正「網際網路購物包裝限制使用對象及實施方式」公告事項第8項、第9項規定，自即日生效",
@@ -92,9 +87,15 @@
       "date": "",
       "title": "環境部公告：預告「環境教育法施行細則」第7條、第9條修正草案",
       "url": "https://join.gov.tw/policies/gazette/metaId/169824"
+    },
+    {
+      "hash": "bc01a6d8c01b6581",
+      "date": "",
+      "title": "環境部公告：修正「一次用塑膠吸管限制使用對象及實施方式」依據，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169753&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-21T14:58:43+08:00",
+  "updated_at": "2026-12-22T04:23:41+08:00",
   "record_count": 13
 }

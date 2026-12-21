@@ -1,0 +1,133 @@
+[
+  {
+    "event_id": "T1-01-cfp-factors:ADDED:2026-12-22T042328_0800:30",
+    "detected_at": "2026-12-22T04:23:28+08:00",
+    "target_id": "T1-01-cfp-factors",
+    "agency": "氣候變遷署",
+    "system_name": "碳足跡排放係數開放資料 (CFP_P_02)",
+    "category": "API 係數",
+    "change_type": "ADDED",
+    "count": 30,
+    "merged_batch": true,
+    "title": "碳足跡排放係數開放資料 (CFP_P_02)新增 30 筆資料",
+    "official_url": "https://data.moenv.gov.tw/dataset/detail/CFP_P_02",
+    "diff_rows": [
+      {
+        "name": "交流充電樁（7kW、220VAC＠32A） / 組 / 經濟部標準檢驗局 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "90.25"
+      },
+      {
+        "name": "天然氣(1) (於固定源使用，2024) / 立方公尺(m3) / 環境部氣候變遷署 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "2.421"
+      },
+      {
+        "name": "天然氣(1) (未燃燒，2024) / 立方公尺(m3) / 環境部氣候變遷署 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "0.5146"
+      },
+      {
+        "name": "天然氣(2) (於固定源使用，2024) / 立方公尺(m3) / 環境部氣候變遷署 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "2.588"
+      },
+      {
+        "name": "天然氣(2) (未燃燒，2024) / 立方公尺(m3) / 環境部氣候變遷署 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "0.5299"
+      },
+      {
+        "name": "太陽光電模組用玻璃 / 公斤(kg) / 經濟部標準檢驗局 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "1.216"
+      },
+      {
+        "name": "太陽光電模組用鋁框 / 公斤(kg) / 經濟部標準檢驗局 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "4.991"
+      },
+      {
+        "name": "旅館住宿服務（僅提供住宿服務） / 平均每人次-每晚 / 交通部觀光署 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "12.89"
+      },
+      {
+        "name": "旅館住宿服務（含泳池或溫泉、三溫暖等服務設施） / 平均每人次-每晚 / 交通部觀光署 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "32.34"
+      },
+      {
+        "name": "柴油(於公路運輸移動源使用，2024) / 公升(L) / 環境部氣候變遷署 / 2026",
+        "change_type": "ADDED",
+        "field": "coe_value",
+        "old_value": "（無）",
+        "new_value": "3.393"
+      }
+    ],
+    "severity": "MEDIUM",
+    "summary_zh": "碳足跡排放係數開放資料 (CFP_P_02)偵測到新增 30 筆資料（前版 1188 筆 → 本版 1218 筆）。",
+    "impact_targets": [
+      "企業碳管理人員",
+      "碳足跡顧問",
+      "政策研究人員"
+    ],
+    "recommended_actions": [
+      "前往官方資料集核對本次異動明細與生效日期。",
+      "確認內部盤查係數庫或引用清單是否需要同步更新。"
+    ],
+    "ai_enriched": false
+  },
+  {
+    "event_id": "T1-09-moenv-law:NEW_ANNOUNCEMENT:2026-12-22T042341_0800:1",
+    "detected_at": "2026-12-22T04:23:41+08:00",
+    "target_id": "T1-09-moenv-law",
+    "agency": "環境部法制單位",
+    "system_name": "環境部主管法規查詢系統",
+    "category": "法規",
+    "change_type": "NEW_ANNOUNCEMENT",
+    "count": 1,
+    "merged_batch": false,
+    "title": "環境部主管法規查詢系統新公告：環境部公告：修正「一次用塑膠吸管限制使用對象及實施方式」依據，自即日生效",
+    "official_url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169753&log=detailLog",
+    "diff_rows": [
+      {
+        "name": "環境部公告：修正「一次用塑膠吸管限制使用對象及實施方式」依據，自即日生效",
+        "change_type": "NEW_ANNOUNCEMENT",
+        "field": "公告",
+        "old_value": "（未收錄）",
+        "new_value": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169753&log=detailLog"
+      }
+    ],
+    "severity": "MEDIUM",
+    "summary_zh": "環境部主管法規查詢系統偵測到 1 則新公告或法規動態。",
+    "impact_targets": [
+      "法規遵循人員",
+      "企業永續團隊",
+      "政策研究人員"
+    ],
+    "recommended_actions": [
+      "開啟官方公告頁面確認內容與適用時程。",
+      "評估是否需調整內部申報或作業規範。"
+    ],
+    "ai_enriched": false
+  }
+]
