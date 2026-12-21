@@ -1,12 +1,12 @@
 {
-  "total_news": 11557,
-  "total_relation_edges": 56480,
+  "total_news": 11561,
+  "total_relation_edges": 56499,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-20",
-  "updated_at": "2026-12-20T17:25:56+08:00",
-  "dataset_version": "3f67f69d4ce3040a",
-  "dataset_sha256": "3f67f69d4ce3040aa058087be2dfe2f521ffc63c9522a5a1066d37e45990ec7d",
+  "date_end": "2026-12-21",
+  "updated_at": "2026-12-21T18:39:14+08:00",
+  "dataset_version": "d89f90428976684a",
+  "dataset_sha256": "d89f90428976684a3faa284e4825d2b1789621a2ca43e5e26045d9c078774bee",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,83 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 58,
-  "prev_30_days_count": 65,
-  "last_30_days_delta": -7,
-  "last_30_days_pct": -10.8,
+  "last_30_days_count": 60,
+  "prev_30_days_count": 63,
+  "last_30_days_delta": -3,
+  "last_30_days_pct": -4.8,
   "latest_news": [
+    {
+      "news_id": "20261221170022",
+      "date": "2026-12-21",
+      "roc_date": "115-12-21",
+      "title": "環境部頒發首批循環標誌 89家業者獲證 四大政策驅動循環經濟新動能",
+      "unit": "環境部資源循環署",
+      "summary": "環境部今（21）日下午舉辦「循環啟航－首批循環標誌授證」活動，由部長彭啓明頒發證書，資源循環署賴瑩瑩署長共同見證。截至12月11日，循環標誌累計受理758件申請、發證434件，共有89家業者的產品或服務取得循環標誌。環境部將透過循環標誌打造市場機制，讓綠色設計被看見、消費有依據、採購有方向、金融投資有標的，以穩定需求帶動循環經濟成為臺灣產業新動能。",
+      "policy_keywords": [
+        "資源循環",
+        "減塑與一次用產品",
+        "綠色消費與標章",
+        "國際環境合作",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
+    },
+    {
+      "news_id": "20261221160736",
+      "date": "2026-12-21",
+      "roc_date": "115-12-21",
+      "title": "環境部籌組「美好食光大聯盟」 號召社會各界共同減少食物浪費",
+      "unit": "環境部環境保護司",
+      "summary": "為減少食物浪費，環境部正積極籌組「美好食光大聯盟」，串聯社會力量，邀請餐館、百貨零售、飯店旅宿業者及相關公協會共同研商解方。聯盟目前熱烈徵求夥伴中，誠摯歡迎各界踴躍參與倡議，攜手共創永續飲食新生活。",
+      "policy_keywords": [
+        "環境教育與綠領人才"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14743",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/Pl4UZkg0jaMOKpV"
+    },
+    {
+      "news_id": "20261221123820",
+      "date": "2026-12-21",
+      "roc_date": "115-12-21",
+      "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+      "unit": "環境部國家環境研究院",
+      "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+      "policy_keywords": [
+        "碳費徵收",
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "資源循環",
+        "環境教育與綠領人才",
+        "國際環境合作",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+    },
+    {
+      "news_id": "20261221093352",
+      "date": "2026-12-21",
+      "roc_date": "115-12-21",
+      "title": "誰說化學是理工專利？藝術、園藝也來跨界！大專綠色化學競賽20強出爐，報名暴增2.3倍",
+      "unit": "環境部化學物質管理署",
+      "summary": "提起「綠色化學」，你腦中浮現的是穿著白袍的理工研究員還是化工廠嗎？這個刻板印象已經被徹底翻轉！環境部化學物質管理署辦理的「第5屆大專校院綠色化學創意競賽」決選20強名單剛剛出爐，本屆不僅報名隊數首度破百，創下140隊的歷史新高，相較上屆成長為2.3倍，更驚喜的是，參賽者不再侷限於傳統理工科系，包含資訊管理、園藝甚至藝術設計的學生都紛紛跨界組隊，展現年輕世代用多元創意翻轉永續未來的強大動能！",
+      "policy_keywords": [
+        "淨零轉型",
+        "廢棄物與環保犯罪",
+        "化學物質與毒化物"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14741",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4twewa32.t24.jpg"
+    },
     {
       "news_id": "20261220090039",
       "date": "2026-12-20",
@@ -142,74 +214,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
       "source_url_status": "",
       "attach_url": ""
-    },
-    {
-      "news_id": "20261214165123",
-      "date": "2026-12-14",
-      "roc_date": "115-12-14",
-      "title": "科技防疫再升級 無人機築起空中防線",
-      "unit": "環境部化學物質管理署",
-      "summary": "為克服屋頂天溝等高處登革熱病媒蚊的人力防治死角，保障第一線人員作業安全，環境部化學物質管理署（下稱化學署），參考高雄市等地方政府實戰經驗及執行方式，擬訂「無人機輔助高空病媒蚊防治作業實務參考資料（草案）」，並於今（14）日在高雄市果菜市場辦理實地觀摩交流說明會，邀集各縣市衛生、環保局處代表與會。透過現場飛行投藥演練與指引解析，廣納地方建議，完善防治方法，提升全國登革熱精準防疫量能。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "化學物質與毒化物"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14701",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/b1bemxc4.wpz.jpg"
-    },
-    {
-      "news_id": "20261214124906",
-      "date": "2026-12-14",
-      "roc_date": "115-12-14",
-      "title": "別讓隱形化學危機近身！環境部聚焦女性健康與日常烹調，專家教你遠離環境荷爾蒙",
-      "unit": "環境部化學物質管理署",
-      "summary": "每天接觸的貼身用品、餐桌上香噴噴的氣炸鍋料理，其實都可能藏著看不見的健康考驗！環境部化學署長期投入與民眾日常息息相關的「環境荷爾蒙」議題，不僅積極接軌國際，更攜手各部會推動「環境荷爾蒙管理計畫」與「PFAS管理行動計畫」等，從源頭替全民健康把關。為了讓生硬的化學安全知識走入生活，化學署特別與主婦聯盟合作規劃了系列講座，並於今（14）日舉辦第一場「守護女性與未來—環境荷爾蒙的健康風險與防護對策」座談會，從民眾與女性最切身的生活情境出發，與主婦聯盟、屏東科技大學、國家環境醫學研究所及台灣性平教育協會等專家學者齊聚一堂，交流日常防護之道。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "空氣品質",
-        "化學物質與毒化物"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14697",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/z5kapgdp.gf5.jpg"
-    },
-    {
-      "news_id": "20261213155135",
-      "date": "2026-12-13",
-      "roc_date": "115-12-13",
-      "title": "畜牧糞尿變綠能、資源循環創永續！ 「臺南市八翁里畜牧糞尿資源化處理中心（二期）」 正式啟用",
-      "unit": "環境部水質保護司",
-      "summary": "「臺南市八翁里畜牧糞尿資源化處理中心（二期）」，今(12/13)日在臺南市副市長殷世熙及環境部彭啓明部長的共同見證下，正式啟用。環境部與臺南市政府攜手合作，延續八翁里一期畜牧糞尿資源化推動成果，彭啓明部長表示，自己也是臺南的女婿，對臺南有著深厚的情感。牛奶是民眾日常喜愛的飲品，透過畜牧糞尿資源化及循環經濟模式，不僅能讓民眾享用優質乳品，也能兼顧畜牧產業發展與環境污染改善，創造環境與產業雙贏。未來環境部也將積極推動資源循環產業與金融市場接軌，規劃推出資源循環產業ETF，期盼於未來一年內上市發行，引導民間資金投入資源循環產業發展；同時也期待未來能與米其林餐廳結合，將資源循環理念融入餐飲及日常生活，從產地到餐桌，打造兼具環境永續與經濟價值的循環經濟模式。",
-      "policy_keywords": [
-        "淨零轉型",
-        "資源循環",
-        "水質保護",
-        "生質能與再生能源"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14694",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xir3xfnh.ien.JPG"
-    },
-    {
-      "news_id": "20261213144623",
-      "date": "2026-12-13",
-      "roc_date": "115-12-13",
-      "title": "告別歷史包袱! 環境部補助13億元 攜手南高二市啟動二仁溪廢棄物清理",
-      "unit": "環境部環境管理署",
-      "summary": "環境部彭部長啓明今(13)日參加臺南市政府於南萣橋下舉辦之「二仁溪河道廢棄物清理第二期專案計畫」開工典禮，與地方各界及在地鄉親共同見證二仁溪揮別歷史包袱、走向蛻變重生的重要里程碑。",
-      "policy_keywords": [
-        "廢棄物與環保犯罪",
-        "空氣品質",
-        "水質保護"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14693",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/iypeg1aw.sil.jpg"
     }
   ]
 }

@@ -10,8 +10,8 @@
       "碳費徵收",
       "碳費申報"
     ],
-    "total_count": 102,
-    "last_30_days_count": 9,
+    "total_count": 103,
+    "last_30_days_count": 10,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 0,
@@ -39,9 +39,30 @@
       "2023": 10,
       "2024": 37,
       "2025": 17,
-      "2026": 32
+      "2026": 33
     },
     "latest_news": [
+      {
+        "news_id": "20261221123820",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+        "unit": "環境部國家環境研究院",
+        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "資源循環",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+      },
       {
         "news_id": "20261211201746",
         "date": "2026-12-11",
@@ -227,31 +248,6 @@
         ],
         "ai_tags": [],
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
-        "source_url_status": "",
-        "attach_url": ""
-      },
-      {
-        "news_id": "20261120201727",
-        "date": "2026-11-20",
-        "roc_date": "115-11-20",
-        "title": "呼應《安塔利亞 AI承諾》臺灣願以全球 AI 供應鏈核心之力，打造 AI 與氣候共生的未來",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第31屆締約方大會（COP31）即將落幕，在土耳其安塔利亞舉行期間，主席國土耳其與國際電信聯盟（ITU）共同發起《安塔利亞人工智慧承諾》（Antalya Artificial Intelligence Pledge）。環境部長彭啓明今（20）日表示，臺灣歡迎並呼應這項承諾，也認同承諾中「讓 AI 成為氣候解決方案的一部分」的共同抱負，臺灣將以全球 AI 供應鏈核心的角色，協助世界各國創造 AI 與氣候共生的價值。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "空氣品質",
-          "國際環境合作",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14537",
         "source_url_status": "",
         "attach_url": ""
       }
@@ -524,8 +520,8 @@
       "碳權"
     ],
     "total_count": 111,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 6,
+    "last_30_days_count": 6,
+    "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -786,8 +782,8 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 449,
-    "last_30_days_count": 12,
+    "total_count": 450,
+    "last_30_days_count": 13,
     "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 1,
@@ -815,9 +811,30 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 39
+      "2026": 40
     },
     "latest_news": [
+      {
+        "news_id": "20261221123820",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+        "unit": "環境部國家環境研究院",
+        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "資源循環",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+      },
       {
         "news_id": "20261217163904",
         "date": "2026-12-17",
@@ -994,25 +1011,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/otjYIeDtplPc2hL"
-      },
-      {
-        "news_id": "20261201144824",
-        "date": "2026-12-01",
-        "roc_date": "115-12-01",
-        "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部氣候變遷署即日起公開徵求116年度「氣候變遷署補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」，預計每案補助上限為新臺幣50萬元。歡迎全臺依法立案之非營利團體與各級學校，於116年2月26日前（以郵戳為憑）踴躍提案。",
-        "policy_keywords": [
-          "碳費徵收",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/uUEF7VftdDSmpVe"
       }
     ]
   },
@@ -1029,9 +1027,9 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 964,
+    "total_count": 966,
     "last_30_days_count": 22,
-    "prev_30_days_count": 21,
+    "prev_30_days_count": 22,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1058,9 +1056,47 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 186
+      "2026": 188
     },
     "latest_news": [
+      {
+        "news_id": "20261221123820",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+        "unit": "環境部國家環境研究院",
+        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "資源循環",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+      },
+      {
+        "news_id": "20261221093352",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "誰說化學是理工專利？藝術、園藝也來跨界！大專綠色化學競賽20強出爐，報名暴增2.3倍",
+        "unit": "環境部化學物質管理署",
+        "summary": "提起「綠色化學」，你腦中浮現的是穿著白袍的理工研究員還是化工廠嗎？這個刻板印象已經被徹底翻轉！環境部化學物質管理署辦理的「第5屆大專校院綠色化學創意競賽」決選20強名單剛剛出爐，本屆不僅報名隊數首度破百，創下140隊的歷史新高，相較上屆成長為2.3倍，更驚喜的是，參賽者不再侷限於傳統理工科系，包含資訊管理、園藝甚至藝術設計的學生都紛紛跨界組隊，展現年輕世代用多元創意翻轉永續未來的強大動能！",
+        "policy_keywords": [
+          "淨零轉型",
+          "廢棄物與環保犯罪",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14741",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4twewa32.t24.jpg"
+      },
       {
         "news_id": "20261215115006",
         "date": "2026-12-15",
@@ -1218,50 +1254,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14671",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/rdr3k2xj.zo2.jpg"
-      },
-      {
-        "news_id": "20261207171635",
-        "date": "2026-12-07",
-        "roc_date": "115-12-07",
-        "title": "跨部會攜手深耕環境教育　共創全民永續行動新篇章",
-        "unit": "環境部環境保護司",
-        "summary": "環境部今（7）日召開國家環境教育審議會115年第2次委員會議，由彭啓明部長主持，並頒獎表揚114年「國家環境教育行動方案執行成果」績優部會，肯定各部會結合施政特色及專業資源，持續深耕環境教育，帶動全民參與環境保護及永續行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14654",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/if3zv41m.nbp.jpg"
-      },
-      {
-        "news_id": "20261204153905",
-        "date": "2026-12-04",
-        "roc_date": "115-12-04",
-        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
       }
     ]
   },
@@ -1515,8 +1507,8 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1612,
-    "last_30_days_count": 26,
+    "total_count": 1614,
+    "last_30_days_count": 27,
     "prev_30_days_count": 19,
     "yearly_counts": {
       "2001": 13,
@@ -1544,9 +1536,49 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 207
+      "2026": 209
     },
     "latest_news": [
+      {
+        "news_id": "20261221170022",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "環境部頒發首批循環標誌 89家業者獲證 四大政策驅動循環經濟新動能",
+        "unit": "環境部資源循環署",
+        "summary": "環境部今（21）日下午舉辦「循環啟航－首批循環標誌授證」活動，由部長彭啓明頒發證書，資源循環署賴瑩瑩署長共同見證。截至12月11日，循環標誌累計受理758件申請、發證434件，共有89家業者的產品或服務取得循環標誌。環境部將透過循環標誌打造市場機制，讓綠色設計被看見、消費有依據、採購有方向、金融投資有標的，以穩定需求帶動循環經濟成為臺灣產業新動能。",
+        "policy_keywords": [
+          "資源循環",
+          "減塑與一次用產品",
+          "綠色消費與標章",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
+      },
+      {
+        "news_id": "20261221123820",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+        "unit": "環境部國家環境研究院",
+        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "資源循環",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+      },
       {
         "news_id": "20261218144139",
         "date": "2026-12-18",
@@ -1691,41 +1723,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
-      },
-      {
-        "news_id": "20261208113947",
-        "date": "2026-12-08",
-        "roc_date": "115-12-08",
-        "title": "環境部攜手中興大學深化跨域合作 聚焦氣候調適、資源循環及都市環境衛生生物治理",
-        "unit": "環境部化學物質管理署",
-        "summary": "為強化環境政策與學術研究的連結，環境部與國立中興大學今(8)日簽署合作備忘錄，將整合政府政策推動與大學科研能量，聚焦氣候調適、資源循環，以及都市生態與有害環境衛生生物綜合管理等議題，透過跨領域研究、技術交流及人才培育，促進科研成果實務應用，共同提升國家環境治理效能。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "化學物質與毒化物",
-          "環境教育與綠領人才"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14658",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/j4dq1aes.lb5.jpg"
-      },
-      {
-        "news_id": "20261208094804",
-        "date": "2026-12-08",
-        "roc_date": "115-12-08",
-        "title": "破獲假再利用真棄置混雜廢棄物管路土 向法院聲請沒收不肖集團不法獲利9,200萬元",
-        "unit": "環境部環境管理署",
-        "summary": "環境部環境管理署中區環境管理中心與臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之司法警察機關組成專案小組，破獲合法再利用機構假藉再利用，實則非法棄置廢棄物之環保犯罪集團。臺中地檢署近日偵結，依犯廢棄物清理法及詐欺得利等罪嫌，起訴6人及2家法人，並向法院聲請沒收高達新臺幣9,200萬餘元之犯罪所得。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
       }
     ]
   },
@@ -1743,9 +1740,9 @@
       "袋袋箱傳",
       "包裝減量"
     ],
-    "total_count": 295,
-    "last_30_days_count": 6,
-    "prev_30_days_count": 7,
+    "total_count": 296,
+    "last_30_days_count": 7,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1772,9 +1769,28 @@
       "2023": 21,
       "2024": 20,
       "2025": 14,
-      "2026": 66
+      "2026": 67
     },
     "latest_news": [
+      {
+        "news_id": "20261221170022",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "環境部頒發首批循環標誌 89家業者獲證 四大政策驅動循環經濟新動能",
+        "unit": "環境部資源循環署",
+        "summary": "環境部今（21）日下午舉辦「循環啟航－首批循環標誌授證」活動，由部長彭啓明頒發證書，資源循環署賴瑩瑩署長共同見證。截至12月11日，循環標誌累計受理758件申請、發證434件，共有89家業者的產品或服務取得循環標誌。環境部將透過循環標誌打造市場機制，讓綠色設計被看見、消費有依據、採購有方向、金融投資有標的，以穩定需求帶動循環經濟成為臺灣產業新動能。",
+        "policy_keywords": [
+          "資源循環",
+          "減塑與一次用產品",
+          "綠色消費與標章",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
+      },
       {
         "news_id": "20261217163904",
         "date": "2026-12-17",
@@ -1938,23 +1954,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14488",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14438",
-        "date": "2026-11-05",
-        "roc_date": "115-11-05",
-        "title": "「袋袋箱傳」建國花市不塑購物近六成　週年慶自備袋送50元抵用券",
-        "unit": "環境部資源循環署",
-        "summary": "環境部攜手臺北建國假日花市推動「袋袋箱傳」二手袋循環，今（115）年3月至10月累積使用逾15.6萬個二手袋，每週平均使用逾5,300個，最高達7,000個；經AI影像辨識9月26日及27日下午之消費行為統計，民眾透過自備購物袋及使用二手袋之不塑購物比例較114年推動初期1.57%已提昇至近60%，展現花市減塑成果。時值花市44週年慶，環境部資源循環署於11月7日至8日擴大減塑行動，於第3區及第6區推動「減塑淨區」並加碼辦理盆器回收；11月7日下午，環境部氣候變遷署已辦理17場的『國土綠蔭、氣候調適及木質資源循環』系列說明會，本週也要走進建國花市，與花友及攤商面對面交流。此外，11月7日至8日、14日至15日推出自備購物袋消費並合影減塑標語，打卡送50元現金抵用券活動，邀請民眾自備購物袋逛花市，共同實踐減塑與資源循環。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "資源循環",
-          "減塑與一次用產品"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14438",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1972,9 +1971,9 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2425,
+    "total_count": 2426,
     "last_30_days_count": 13,
-    "prev_30_days_count": 8,
+    "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -2001,9 +2000,26 @@
       "2023": 59,
       "2024": 82,
       "2025": 107,
-      "2026": 106
+      "2026": 107
     },
     "latest_news": [
+      {
+        "news_id": "20261221093352",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "誰說化學是理工專利？藝術、園藝也來跨界！大專綠色化學競賽20強出爐，報名暴增2.3倍",
+        "unit": "環境部化學物質管理署",
+        "summary": "提起「綠色化學」，你腦中浮現的是穿著白袍的理工研究員還是化工廠嗎？這個刻板印象已經被徹底翻轉！環境部化學物質管理署辦理的「第5屆大專校院綠色化學創意競賽」決選20強名單剛剛出爐，本屆不僅報名隊數首度破百，創下140隊的歷史新高，相較上屆成長為2.3倍，更驚喜的是，參賽者不再侷限於傳統理工科系，包含資訊管理、園藝甚至藝術設計的學生都紛紛跨界組隊，展現年輕世代用多元創意翻轉永續未來的強大動能！",
+        "policy_keywords": [
+          "淨零轉型",
+          "廢棄物與環保犯罪",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14741",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4twewa32.t24.jpg"
+      },
       {
         "news_id": "20261218144139",
         "date": "2026-12-18",
@@ -2163,26 +2179,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
-      },
-      {
-        "news_id": "20261127152640",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "從知識到行動！環境部攜手亞太夥伴將永續理念轉化為具體區域行動",
-        "unit": "環境部環境保護司",
-        "summary": "為深化亞太地區環境教育跨國合作，環境部（全球環境教育夥伴亞太中心，GEEP APRC）今（27）日舉辦「2026年環境教育線上國際研討會」。本次研討會以「從知識到行動」為主題，深入探討「氣候調適與韌性環境」、「資源循環與永續生活」、「綠色創新與行動」及「亞太青年實習與國際交流沙龍」等四大面向，吸引來自臺灣、不丹、印度、印尼、日本、南韓、泰國及菲律賓等亞太國家環境教育專家、政府代表、民間實務推動者及青年行動者齊聚線上，進行深度跨國對談，共同將永續理念轉化為具體區域行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
       }
     ]
   },
@@ -2203,7 +2199,7 @@
     ],
     "total_count": 1582,
     "last_30_days_count": 9,
-    "prev_30_days_count": 7,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 36,
       "2002": 20,
@@ -3087,9 +3083,9 @@
       "石綿",
       "PFAS"
     ],
-    "total_count": 631,
-    "last_30_days_count": 8,
-    "prev_30_days_count": 7,
+    "total_count": 632,
+    "last_30_days_count": 9,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 8,
       "2002": 6,
@@ -3116,9 +3112,26 @@
       "2023": 22,
       "2024": 37,
       "2025": 30,
-      "2026": 51
+      "2026": 52
     },
     "latest_news": [
+      {
+        "news_id": "20261221093352",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "誰說化學是理工專利？藝術、園藝也來跨界！大專綠色化學競賽20強出爐，報名暴增2.3倍",
+        "unit": "環境部化學物質管理署",
+        "summary": "提起「綠色化學」，你腦中浮現的是穿著白袍的理工研究員還是化工廠嗎？這個刻板印象已經被徹底翻轉！環境部化學物質管理署辦理的「第5屆大專校院綠色化學創意競賽」決選20強名單剛剛出爐，本屆不僅報名隊數首度破百，創下140隊的歷史新高，相較上屆成長為2.3倍，更驚喜的是，參賽者不再侷限於傳統理工科系，包含資訊管理、園藝甚至藝術設計的學生都紛紛跨界組隊，展現年輕世代用多元創意翻轉永續未來的強大動能！",
+        "policy_keywords": [
+          "淨零轉型",
+          "廢棄物與環保犯罪",
+          "化學物質與毒化物"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14741",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4twewa32.t24.jpg"
+      },
       {
         "news_id": "20261214165123",
         "date": "2026-12-14",
@@ -3279,21 +3292,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14496",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14487",
-        "date": "2026-11-12",
-        "roc_date": "115-11-12",
-        "title": "環境部超前準備強化PFAS資訊蒐集與傳遞",
-        "unit": "環境部化學物質管理署",
-        "summary": "環境部11月10日召開「列管全氟及多氟烷基物質與其運作管理事項」草案第2次研商會議，有231位環保團體、產學界代表以線上及實體方式參與，並蒐集數十則精進意見，針對外界「管制清單從269種減少為169種」等疑慮，化學物質管理署強調本草案曾於 114 年 8 月預告並通報 WTO，經多次研商會及與利害關係人溝通，環境部重新檢視後，基於科學評估與國際管理趨勢進行務實調整。",
-        "policy_keywords": [
-          "化學物質與毒化物"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14487",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3310,9 +3308,9 @@
       "環境教育人員",
       "證照"
     ],
-    "total_count": 1069,
+    "total_count": 1071,
     "last_30_days_count": 16,
-    "prev_30_days_count": 14,
+    "prev_30_days_count": 15,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3339,9 +3337,45 @@
       "2023": 41,
       "2024": 51,
       "2025": 75,
-      "2026": 112
+      "2026": 114
     },
     "latest_news": [
+      {
+        "news_id": "20261221160736",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "環境部籌組「美好食光大聯盟」 號召社會各界共同減少食物浪費",
+        "unit": "環境部環境保護司",
+        "summary": "為減少食物浪費，環境部正積極籌組「美好食光大聯盟」，串聯社會力量，邀請餐館、百貨零售、飯店旅宿業者及相關公協會共同研商解方。聯盟目前熱烈徵求夥伴中，誠摯歡迎各界踴躍參與倡議，攜手共創永續飲食新生活。",
+        "policy_keywords": [
+          "環境教育與綠領人才"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14743",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/Pl4UZkg0jaMOKpV"
+      },
+      {
+        "news_id": "20261221123820",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+        "unit": "環境部國家環境研究院",
+        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "資源循環",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+      },
       {
         "news_id": "20261215115006",
         "date": "2026-12-15",
@@ -3491,50 +3525,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14649",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/r50ggok0.faw.JPG"
-      },
-      {
-        "news_id": "20261204181428",
-        "date": "2026-12-04",
-        "roc_date": "115-12-04",
-        "title": "彭啓明部長接見國際白海豚保育專家 攜手推動棲地永續",
-        "unit": "環境部國家環境研究院",
-        "summary": "來臺出席「第8屆臺灣漁民福祉與白海豚復育國際研討會暨工作坊」的國際鯨豚保育專家學者，由臺灣媽祖魚保育聯盟理事長文魯彬陪同，在4日拜會環境部部長彭啓明。雙方就臺灣西海岸白海豚棲地環境保護與生態共存，以及沿海漁民生計轉型等核心議題展開深度對話，期盼借重國際科學經驗，為臺灣白海豚保育與海洋環境治理注入新動能。",
-        "policy_keywords": [
-          "氣候變遷與調適",
-          "水質保護",
-          "環評制度",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14642",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jo0ngwn4.bmz.jpg"
-      },
-      {
-        "news_id": "20261204153905",
-        "date": "2026-12-04",
-        "roc_date": "115-12-04",
-        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
       }
     ]
   },
@@ -3551,9 +3541,9 @@
       "淨零綠生活",
       "友善食力"
     ],
-    "total_count": 379,
+    "total_count": 380,
     "last_30_days_count": 6,
-    "prev_30_days_count": 4,
+    "prev_30_days_count": 5,
     "yearly_counts": {
       "2001": 5,
       "2002": 3,
@@ -3580,9 +3570,28 @@
       "2023": 20,
       "2024": 20,
       "2025": 36,
-      "2026": 51
+      "2026": 52
     },
     "latest_news": [
+      {
+        "news_id": "20261221170022",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "環境部頒發首批循環標誌 89家業者獲證 四大政策驅動循環經濟新動能",
+        "unit": "環境部資源循環署",
+        "summary": "環境部今（21）日下午舉辦「循環啟航－首批循環標誌授證」活動，由部長彭啓明頒發證書，資源循環署賴瑩瑩署長共同見證。截至12月11日，循環標誌累計受理758件申請、發證434件，共有89家業者的產品或服務取得循環標誌。環境部將透過循環標誌打造市場機制，讓綠色設計被看見、消費有依據、採購有方向、金融投資有標的，以穩定需求帶動循環經濟成為臺灣產業新動能。",
+        "policy_keywords": [
+          "資源循環",
+          "減塑與一次用產品",
+          "綠色消費與標章",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
+      },
       {
         "news_id": "20261215115006",
         "date": "2026-12-15",
@@ -3756,22 +3765,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14427",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "14392",
-        "date": "2026-10-31",
-        "roc_date": "115-10-31",
-        "title": "修理代替丟棄！環境部攜手臺南橋南社區 11/1 體驗修惜綠生活",
-        "unit": "環境部環境保護司",
-        "summary": "想體驗如何將「淨零轉型」與「惜物永續」融入日常生活嗎？環境部將於 115 年 11 月 1 日（星期日）攜手臺南市鹽水區橋南社區，搭配年度盛事「115 年鹽水意麵嘉年華－意暖鹽水 光映月津」，辦理「橋南老街修惜趣」淨零共享綠村里活動。現場除了有歷史老街走讀與維修工作坊外，更特別提供電扇免費檢修服務、循環容器體驗、共享成果展示與互動遊戲，歡迎廣大民眾踴躍前往體驗，以實際行動支持淨零綠生活！",
-        "policy_keywords": [
-          "淨零轉型",
-          "綠色消費與標章"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14392",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -3790,9 +3783,9 @@
       "日本",
       "國際研討會"
     ],
-    "total_count": 510,
-    "last_30_days_count": 13,
-    "prev_30_days_count": 17,
+    "total_count": 512,
+    "last_30_days_count": 14,
+    "prev_30_days_count": 18,
     "yearly_counts": {
       "2001": 7,
       "2002": 8,
@@ -3819,9 +3812,49 @@
       "2023": 15,
       "2024": 25,
       "2025": 37,
-      "2026": 60
+      "2026": 62
     },
     "latest_news": [
+      {
+        "news_id": "20261221170022",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "環境部頒發首批循環標誌 89家業者獲證 四大政策驅動循環經濟新動能",
+        "unit": "環境部資源循環署",
+        "summary": "環境部今（21）日下午舉辦「循環啟航－首批循環標誌授證」活動，由部長彭啓明頒發證書，資源循環署賴瑩瑩署長共同見證。截至12月11日，循環標誌累計受理758件申請、發證434件，共有89家業者的產品或服務取得循環標誌。環境部將透過循環標誌打造市場機制，讓綠色設計被看見、消費有依據、採購有方向、金融投資有標的，以穩定需求帶動循環經濟成為臺灣產業新動能。",
+        "policy_keywords": [
+          "資源循環",
+          "減塑與一次用產品",
+          "綠色消費與標章",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
+      },
+      {
+        "news_id": "20261221123820",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+        "unit": "環境部國家環境研究院",
+        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "資源循環",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+      },
       {
         "news_id": "20261207171635",
         "date": "2026-12-07",
@@ -3977,44 +4010,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14574",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/jy5gbl0b.rzi.JPG"
-      },
-      {
-        "news_id": "20261123173045",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "減少一次性包裝 多增一分環境友善 環境部綠色包裝論壇助產業接軌歐盟新制",
-        "unit": "環境部環境保護司",
-        "summary": "因應2026年歐盟《包裝及包裝廢棄物法規》（PPWR）已於今(115)年8月12日開始適用，為使產業界接軌國際，讓商品自源頭即符合相關規範供民眾選購，環境部於今(23)日舉辦「歐盟PPWR新制與臺灣綠色包裝」實務論壇，邀集產官學界交流，聚焦國內資源循環政策與國際法規趨勢，並由業者分享PPWR規範下的包裝設計與實務經驗，協助企業接軌國際綠色標準，同時展示裸包裝、循環包裝及無包裝銷售模式等「淨零綠生活」落地應用。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "減塑與一次用產品",
-          "廢棄物與環保犯罪",
-          "綠色消費與標章",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14563",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5uqugewy.unq.jpg"
-      },
-      {
-        "news_id": "20261123150624",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "臺灣環保技術輸出新里程碑！ 臺菲簽署土水合作備忘錄 打造綠色技術「國際通行證」",
-        "unit": "環境部環境管理署",
-        "summary": "臺灣環保技術國際合作再傳捷報！為協助國內優質環境科技拓展東南亞市場，環境部特別邀請菲律賓科技部工業技術發展研究院(ITDI)代表團來臺，於11月2日至6日展開為期一週的「2026臺菲土壤及地下水環境技術合作與交流活動」，並於11月5日在環境部完成「臺菲土壤及地下水保護技術暨科學合作瞭解備忘錄（MOU）」簽署儀式，讓臺灣環保技術輸出邁入新的里程碑。",
-        "policy_keywords": [
-          "水質保護",
-          "土壤及地下水",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14561",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/cpb3tkdc.5uh.jpg"
       }
     ]
   },
@@ -4245,9 +4240,9 @@
       "金融資源",
       "永續長"
     ],
-    "total_count": 56,
-    "last_30_days_count": 9,
-    "prev_30_days_count": 2,
+    "total_count": 58,
+    "last_30_days_count": 10,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -4274,9 +4269,49 @@
       "2023": 3,
       "2024": 6,
       "2025": 5,
-      "2026": 29
+      "2026": 31
     },
     "latest_news": [
+      {
+        "news_id": "20261221170022",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "環境部頒發首批循環標誌 89家業者獲證 四大政策驅動循環經濟新動能",
+        "unit": "環境部資源循環署",
+        "summary": "環境部今（21）日下午舉辦「循環啟航－首批循環標誌授證」活動，由部長彭啓明頒發證書，資源循環署賴瑩瑩署長共同見證。截至12月11日，循環標誌累計受理758件申請、發證434件，共有89家業者的產品或服務取得循環標誌。環境部將透過循環標誌打造市場機制，讓綠色設計被看見、消費有依據、採購有方向、金融投資有標的，以穩定需求帶動循環經濟成為臺灣產業新動能。",
+        "policy_keywords": [
+          "資源循環",
+          "減塑與一次用產品",
+          "綠色消費與標章",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
+      },
+      {
+        "news_id": "20261221123820",
+        "date": "2026-12-21",
+        "roc_date": "115-12-21",
+        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
+        "unit": "環境部國家環境研究院",
+        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
+        "policy_keywords": [
+          "碳費徵收",
+          "溫室氣體盤查登錄",
+          "淨零轉型",
+          "資源循環",
+          "環境教育與綠領人才",
+          "國際環境合作",
+          "ESG與永續金融"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
+      },
       {
         "news_id": "20261211201746",
         "date": "2026-12-11",
@@ -4445,41 +4480,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261121180111",
-        "date": "2026-11-21",
-        "roc_date": "115-11-21",
-        "title": "環境部舉辦「企業ESG人才培育」階段實習成果分享會 攜手青年企業共創永續新亮點",
-        "unit": "環境部環境保護司",
-        "summary": "為回應全球淨零轉型與ESG發展趨勢，環境部積極推動「企業ESG人才培育計畫」，並於今（21）日舉辦「青年企業實習：階段實習成果分享會」。本次活動以「企業 × 青年 × 永續行動」為核心理念，邀請參與企業代表與青年齊聚一堂，展示青年提早進入企業實習的豐碩成果。",
-        "policy_keywords": [
-          "淨零轉型",
-          "環境教育與綠領人才",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14540",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/li452ghb.zcv.jpg"
-      },
-      {
-        "news_id": "14501",
-        "date": "2026-11-14",
-        "roc_date": "115-11-14",
-        "title": "「旗山糖廠環教中心」成為首座通過碳足跡查證環教場所 科技大廠低碳培訓首選 助企業防漂綠",
-        "unit": "環境部國家環境研究院",
-        "summary": "「旗山糖廠社區環境教育中心」（下稱旗山糖廠環教中心）今(14)日在國家環境研究院（下稱國環院）院長張順欽的見證下，正式獲頒第三方機構所核發的「碳足跡查證聲明書」，成為全臺首座取得第三方碳足跡查證的環境教育設施場所，為臺灣環境教育樹立全新里程碑。此項查證不僅提升「旗山糖廠環教中心」在低碳旅遊的競爭力，更有助於吸引重視ESG評比及綠色供應鏈的出口導向科技大廠辦理企業培訓、家庭日與志工服務。",
-        "policy_keywords": [
-          "淨零轉型",
-          "環境教育與綠領人才",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14501",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -4498,8 +4498,8 @@
       "能源化"
     ],
     "total_count": 418,
-    "last_30_days_count": 12,
-    "prev_30_days_count": 6,
+    "last_30_days_count": 11,
+    "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 3,
       "2002": 2,
