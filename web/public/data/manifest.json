@@ -1,12 +1,12 @@
 {
-  "total_news": 11561,
-  "total_relation_edges": 56499,
+  "total_news": 11562,
+  "total_relation_edges": 56503,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
   "date_end": "2026-12-21",
-  "updated_at": "2026-12-21T18:39:14+08:00",
-  "dataset_version": "d89f90428976684a",
-  "dataset_sha256": "d89f90428976684a3faa284e4825d2b1789621a2ca43e5e26045d9c078774bee",
+  "updated_at": "2026-12-22T01:54:11+08:00",
+  "dataset_version": "672da6713cf1f6fb",
+  "dataset_sha256": "672da6713cf1f6fbd4cbd2210b73f911574097de6d780c56d5460a7d60bb6b55",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,28 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 60,
+  "last_30_days_count": 61,
   "prev_30_days_count": 63,
-  "last_30_days_delta": -3,
-  "last_30_days_pct": -4.8,
+  "last_30_days_delta": -2,
+  "last_30_days_pct": -3.2,
   "latest_news": [
+    {
+      "news_id": "20261221190352",
+      "date": "2026-12-21",
+      "roc_date": "115-12-21",
+      "title": "熱湯裝塑膠袋、餐盒直接微波？環境部攜手專家教你減塑保健康",
+      "unit": "環境部化學物質管理署",
+      "summary": "用塑膠袋直接裝熱湯、外帶餐盒直接微波、保鮮膜接觸高油熱食，甚至孩子手中的玩具與家中地墊，這些日常生活中都可能藏著塑化劑的暴露風險！環境部化學署繼上週聚焦女性健康議題後，今（21）日再度攜手主婦聯盟舉辦第二場「無所不在的塑化劑——從生活風險辨識到健康防護與源頭治理」座談會。本次活動不僅邀集臺灣大學、慈濟大學、海洋大學及國家衛生研究院等專家學者齊聚一堂，更端出兩大亮點：一是從客廳到廚房全面盤點居家暴露途徑，傳授超實用的「5少5多」減量撇步；二是透過長期科學數據，揭露我國兒少體內塑化劑濃度明顯下降的治理成果，讓民眾安心為全家健康把關。",
+      "policy_keywords": [
+        "減塑與一次用產品",
+        "水質保護",
+        "化學物質與毒化物"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14752",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/onnkjcde.zcq.JPG"
+    },
     {
       "news_id": "20261221170022",
       "date": "2026-12-21",
@@ -196,24 +213,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14704",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/r5l0rnie.wo2.jpg"
-    },
-    {
-      "news_id": "20261214174213",
-      "date": "2026-12-14",
-      "roc_date": "115-12-14",
-      "title": "環境部攜手縣市完備116年全面禁止廚餘養豬配套措施",
-      "unit": "環境部環境管理署",
-      "summary": "因應116年起全面禁止廚餘養豬政策，環境部於今(14)日下午召開「116年廚餘全面禁止養豬廚餘清理費用及流向管控會議」，由沈志修常務次長主持，邀集各縣市環保機關及公有大型焚化廠等單位共同研商廚餘去化、清理價格合理性與流向管控措施。環境部表示，目前部分縣市已訂有公有再利用設施之事業廚餘收費標準，相關價格均已公開供民眾及業者參考；針對尚未訂定收費標準之縣市，環境部已請各縣市加速訂定對外收費標準，以協助事業廚餘去化並維持市場價格透明合理。",
-      "policy_keywords": [
-        "資源循環",
-        "廢棄物與環保犯罪",
-        "環境執法與稽查",
-        "生質能與再生能源"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
-      "source_url_status": "",
-      "attach_url": ""
     }
   ]
 }

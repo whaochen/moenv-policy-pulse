@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:39:14+08:00",
+  "updated_at": "2026-12-22T01:54:11+08:00",
   "yearly_totals": [
     {
       "year": "2001",
@@ -103,7 +103,7 @@
     },
     {
       "year": "2026",
-      "count": 669
+      "count": 670
     }
   ],
   "topic_yearly_matrix": {
@@ -397,7 +397,7 @@
           21,
           20,
           14,
-          67
+          68
         ]
       },
       {
@@ -496,7 +496,7 @@
           41,
           53,
           70,
-          75
+          76
         ]
       },
       {
@@ -595,7 +595,7 @@
           22,
           37,
           30,
-          52
+          53
         ]
       },
       {
@@ -803,10 +803,10 @@
     "window_end": "2026-12-21",
     "prev_start": "2026-10-23",
     "prev_end": "2026-11-21",
-    "current_total": 60,
+    "current_total": 61,
     "previous_total": 63,
-    "delta": -3,
-    "pct_change": -4.8,
+    "delta": -2,
+    "pct_change": -3.2,
     "topics": [
       {
         "slug": "climate_adaptation",
@@ -839,10 +839,10 @@
         "slug": "water_quality",
         "title": "水質保護",
         "group": "污染防制",
-        "current": 18,
+        "current": 19,
         "previous": 2,
-        "delta": 16,
-        "pct_change": 800.0
+        "delta": 17,
+        "pct_change": 850.0
       },
       {
         "slug": "environmental_education",
@@ -911,10 +911,10 @@
         "slug": "chemical_management",
         "title": "化學物質與毒化物",
         "group": "污染防制",
-        "current": 9,
+        "current": 10,
         "previous": 6,
-        "delta": 3,
-        "pct_change": 50.0
+        "delta": 4,
+        "pct_change": 66.7
       },
       {
         "slug": "air_quality",
@@ -929,10 +929,10 @@
         "slug": "plastic_reduction",
         "title": "減塑與一次用產品",
         "group": "資源循環與廢棄物",
-        "current": 7,
+        "current": 8,
         "previous": 6,
-        "delta": 1,
-        "pct_change": 16.7
+        "delta": 2,
+        "pct_change": 33.3
       },
       {
         "slug": "green_consumption",
@@ -1028,7 +1028,7 @@
       {
         "week_start": "2026-12-15",
         "week_end": "2026-12-21",
-        "count": 9
+        "count": 10
       }
     ]
   },
@@ -1064,7 +1064,7 @@
       },
       {
         "unit": "環境部化學物質管理署",
-        "count": 41
+        "count": 42
       },
       {
         "unit": "環境部綜合規劃司",
@@ -1190,7 +1190,7 @@
       },
       {
         "unit": "環境部化學物質管理署",
-        "count": 87
+        "count": 88
       }
     ]
   }
