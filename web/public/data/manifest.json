@@ -1,12 +1,12 @@
 {
-  "total_news": 11562,
-  "total_relation_edges": 56503,
+  "total_news": 11563,
+  "total_relation_edges": 56508,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-21",
-  "updated_at": "2026-12-22T01:54:11+08:00",
-  "dataset_version": "672da6713cf1f6fb",
-  "dataset_sha256": "672da6713cf1f6fbd4cbd2210b73f911574097de6d780c56d5460a7d60bb6b55",
+  "date_end": "2026-12-22",
+  "updated_at": "2026-12-22T18:17:35+08:00",
+  "dataset_version": "6b55defb874a115c",
+  "dataset_sha256": "6b55defb874a115cd4bd6b84e5945fff89c0e264f287958c50f3d13c1f4ce756",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,30 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 61,
-  "prev_30_days_count": 63,
-  "last_30_days_delta": -2,
-  "last_30_days_pct": -3.2,
+  "last_30_days_count": 60,
+  "prev_30_days_count": 65,
+  "last_30_days_delta": -5,
+  "last_30_days_pct": -7.7,
   "latest_news": [
+    {
+      "news_id": "20261222095803",
+      "date": "2026-12-22",
+      "roc_date": "115-12-22",
+      "title": "跨域轉綠領薪資最高翻3倍！國環院攜手104揭密轉職地圖",
+      "unit": "環境部國家環境研究院",
+      "summary": "「數位與淨零」雙軸轉型時代來臨，全球產業面臨結構性變革，職場人士該如何突破薪資天花板、搶佔高薪先機？為協助人才精準佈局，環境部國家環境研究院（下稱國環院）攜手104人力銀行，邀請多位成功轉戰「綠領」的職場代表現身說法。國環院院長張順欽表示，與會專家一致指出，具備專業的「綠領能力證明或相關執照」，已成為跨領域轉職、強化競爭力，並成功叩關高薪行列的關鍵動能。",
+      "policy_keywords": [
+        "淨零轉型",
+        "廢棄物與環保犯罪",
+        "水質保護",
+        "環境教育與綠領人才",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14753",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xscrzh3p.ifo.jpg"
+    },
     {
       "news_id": "20261221190352",
       "date": "2026-12-21",
@@ -196,23 +215,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14705",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zjh1crot.fxa.jpg"
-    },
-    {
-      "news_id": "20261215111933",
-      "date": "2026-12-15",
-      "roc_date": "115-12-15",
-      "title": "環境部舉辦Open Data社群小聚　宣布 832 筆開放資料集全數通過 AI 整備檢核",
-      "unit": "環境部環境資訊科技司",
-      "summary": "環境部昨（14）日在「Open Data 社群小聚」宣布，環境資料開放平臺上的 832 筆開放資料集已全數通過 AI-Ready Data 檢核，讓使用者更容易查找資料、確認來源與更新頻率，也方便 AI 讀取及運用。環境部並完成官網的 AI 搜尋與取用架構，且釋出 1.4 萬本研究報告至主權 AI 語料庫。環境部長彭啓明出席活動，與專家學者及平臺會員交流，聽取資料使用與系統串接經驗，作為後續改善資料品質與平臺服務的依據。",
-      "policy_keywords": [
-        "廢棄物與環保犯罪",
-        "空氣品質",
-        "水質保護"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14704",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/r5l0rnie.wo2.jpg"
     }
   ]
 }
