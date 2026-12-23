@@ -4,6 +4,7 @@
     "19b74809076c5723",
     "490a7e44f28adbc1",
     "5556be9ca22f2149",
+    "559d665366055ad7",
     "766147d2d8deb028",
     "7c358ed2de393620",
     "94ed3e5ba606669b",
@@ -33,6 +34,12 @@
       "date": "",
       "title": "草案預告(請按下ENTER查看清單)",
       "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
+    },
+    {
+      "hash": "559d665366055ad7",
+      "date": "",
+      "title": "環境部公告：修正「鉛蓄電池回收清除處理費費率」，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170292&log=detailLog"
     },
     {
       "hash": "94ed3e5ba606669b",
@@ -87,15 +94,9 @@
       "date": "",
       "title": "環境部公告：預告「環境教育法施行細則」第7條、第9條修正草案",
       "url": "https://join.gov.tw/policies/gazette/metaId/169824"
-    },
-    {
-      "hash": "bc01a6d8c01b6581",
-      "date": "",
-      "title": "環境部公告：修正「一次用塑膠吸管限制使用對象及實施方式」依據，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169753&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-23T02:07:57+08:00",
+  "updated_at": "2026-12-23T14:56:05+08:00",
   "record_count": 13
 }

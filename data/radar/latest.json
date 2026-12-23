@@ -1,11 +1,45 @@
 {
-  "generated_at": "2026-12-23T02:07:47+08:00",
+  "generated_at": "2026-12-23T14:55:54+08:00",
   "total_registered": 8,
   "enabled_count": 6,
   "healthy_count": 6,
-  "events_last_30d": 2,
-  "pending_digest_count": 0,
+  "events_last_30d": 3,
+  "pending_digest_count": 1,
   "recent_events": [
+    {
+      "event_id": "T1-09-moenv-law:NEW_ANNOUNCEMENT:2026-12-23T145605_0800:1",
+      "detected_at": "2026-12-23T14:56:05+08:00",
+      "target_id": "T1-09-moenv-law",
+      "agency": "環境部法制單位",
+      "system_name": "環境部主管法規查詢系統",
+      "category": "法規",
+      "change_type": "NEW_ANNOUNCEMENT",
+      "count": 1,
+      "merged_batch": false,
+      "title": "環境部主管法規查詢系統新公告：環境部公告：修正「鉛蓄電池回收清除處理費費率」，自即日生效",
+      "official_url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170292&log=detailLog",
+      "diff_rows": [
+        {
+          "name": "環境部公告：修正「鉛蓄電池回收清除處理費費率」，自即日生效",
+          "change_type": "NEW_ANNOUNCEMENT",
+          "field": "公告",
+          "old_value": "（未收錄）",
+          "new_value": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170292&log=detailLog"
+        }
+      ],
+      "severity": "MEDIUM",
+      "summary_zh": "環境部主管法規查詢系統偵測到 1 則新公告或法規動態。",
+      "impact_targets": [
+        "法規遵循人員",
+        "企業永續團隊",
+        "政策研究人員"
+      ],
+      "recommended_actions": [
+        "開啟官方公告頁面確認內容與適用時程。",
+        "評估是否需調整內部申報或作業規範。"
+      ],
+      "ai_enriched": false
+    },
     {
       "event_id": "T1-09-moenv-law:NEW_ANNOUNCEMENT:2026-12-22T042341_0800:1",
       "detected_at": "2026-12-22T04:23:41+08:00",
@@ -139,54 +173,54 @@
     }
   ],
   "health": {
-    "last_scan_at": "2026-12-23T02:07:47+08:00",
+    "last_scan_at": "2026-12-23T14:55:54+08:00",
     "enabled_count": 6,
     "healthy_count": 6,
     "targets": {
       "T1-01-cfp-factors": {
         "status": "UNCHANGED",
-        "last_checked_at": "2026-12-23T02:07:48+08:00",
-        "last_success_at": "2026-12-23T02:07:48+08:00",
+        "last_checked_at": "2026-12-23T14:55:56+08:00",
+        "last_success_at": "2026-12-23T14:55:56+08:00",
         "last_record_count": 1218,
         "consecutive_failures": 0,
         "last_error": ""
       },
       "T1-03-cfp-pcr": {
         "status": "UNCHANGED",
-        "last_checked_at": "2026-12-23T02:07:49+08:00",
-        "last_success_at": "2026-12-23T02:07:49+08:00",
+        "last_checked_at": "2026-12-23T14:55:56+08:00",
+        "last_success_at": "2026-12-23T14:55:56+08:00",
         "last_record_count": 50,
         "consecutive_failures": 0,
         "last_error": ""
       },
       "T1-05-ghgrs": {
         "status": "UNCHANGED",
-        "last_checked_at": "2026-12-23T02:07:51+08:00",
-        "last_success_at": "2026-12-23T02:07:51+08:00",
+        "last_checked_at": "2026-12-23T14:55:59+08:00",
+        "last_success_at": "2026-12-23T14:55:59+08:00",
         "last_record_count": 13,
         "consecutive_failures": 0,
         "last_error": ""
       },
       "T1-07-cca-carbon-fee": {
         "status": "UNCHANGED",
-        "last_checked_at": "2026-12-23T02:07:53+08:00",
-        "last_success_at": "2026-12-23T02:07:53+08:00",
+        "last_checked_at": "2026-12-23T14:56:00+08:00",
+        "last_success_at": "2026-12-23T14:56:00+08:00",
         "last_record_count": 2,
         "consecutive_failures": 0,
         "last_error": ""
       },
       "T1-08-tvro": {
         "status": "UNCHANGED",
-        "last_checked_at": "2026-12-23T02:07:56+08:00",
-        "last_success_at": "2026-12-23T02:07:56+08:00",
+        "last_checked_at": "2026-12-23T14:56:03+08:00",
+        "last_success_at": "2026-12-23T14:56:03+08:00",
         "last_record_count": 228,
         "consecutive_failures": 0,
         "last_error": ""
       },
       "T1-09-moenv-law": {
-        "status": "UNCHANGED",
-        "last_checked_at": "2026-12-23T02:07:57+08:00",
-        "last_success_at": "2026-12-23T02:07:57+08:00",
+        "status": "CHANGED",
+        "last_checked_at": "2026-12-23T14:56:05+08:00",
+        "last_success_at": "2026-12-23T14:56:05+08:00",
         "last_record_count": 13,
         "consecutive_failures": 0,
         "last_error": ""
