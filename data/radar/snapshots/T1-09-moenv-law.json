@@ -12,7 +12,9 @@
     "b3b055192a960e5a",
     "bc01a6d8c01b6581",
     "cc9568d922bd52c3",
+    "d02545b30417aa38",
     "db4f5aaa836fe79b",
+    "ebef7980b47e7dcf",
     "fab8dfe7335de97d",
     "fc09ed292d7b26e6"
   ],
@@ -34,6 +36,18 @@
       "date": "",
       "title": "草案預告(請按下ENTER查看清單)",
       "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
+    },
+    {
+      "hash": "d02545b30417aa38",
+      "date": "",
+      "title": "環境部公告：預告「資源回收管理基金信託基金部分收支保管及運用辦法」第1條、第5條、第7條修正草案",
+      "url": "https://join.gov.tw/policies/gazette/metaId/170315"
+    },
+    {
+      "hash": "ebef7980b47e7dcf",
+      "date": "",
+      "title": "環境部公告：修正「限制產品過度包裝」部分公告事項，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170314&log=detailLog"
     },
     {
       "hash": "559d665366055ad7",
@@ -82,21 +96,9 @@
       "date": "",
       "title": "環境部公告：修正「網際網路購物包裝限制使用對象及實施方式」公告事項第8項、第9項規定，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169952&log=detailLog"
-    },
-    {
-      "hash": "490a7e44f28adbc1",
-      "date": "",
-      "title": "環境部公告：修正「一次用旅宿用品限制使用對象及實施方式」公告事項第4項、第5項規定，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169826&log=detailLog"
-    },
-    {
-      "hash": "766147d2d8deb028",
-      "date": "",
-      "title": "環境部公告：預告「環境教育法施行細則」第7條、第9條修正草案",
-      "url": "https://join.gov.tw/policies/gazette/metaId/169824"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-24T15:08:09+08:00",
+  "updated_at": "2026-12-25T01:53:06+08:00",
   "record_count": 13
 }
