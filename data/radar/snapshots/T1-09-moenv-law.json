@@ -13,6 +13,7 @@
     "bc01a6d8c01b6581",
     "cc9568d922bd52c3",
     "d02545b30417aa38",
+    "d33a1f58ff1ecc52",
     "db4f5aaa836fe79b",
     "ebef7980b47e7dcf",
     "fab8dfe7335de97d",
@@ -48,6 +49,12 @@
       "date": "",
       "title": "環境部公告：修正「限制產品過度包裝」部分公告事項，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170314&log=detailLog"
+    },
+    {
+      "hash": "d33a1f58ff1ecc52",
+      "date": "",
+      "title": "修正「環境部補（捐）助民間團體、傳播媒體及學校經費處理注意事項」第5點，自即日生效",
+      "url": "https://oaout.moenv.gov.tw/law/NewsContent.aspx?id=44283"
     },
     {
       "hash": "559d665366055ad7",
@@ -90,15 +97,9 @@
       "date": "",
       "title": "環境部公告：修正「環境部再生利用之再生資源項目及管理方式」公告事項附表，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170016&log=detailLog"
-    },
-    {
-      "hash": "cc9568d922bd52c3",
-      "date": "",
-      "title": "環境部公告：修正「網際網路購物包裝限制使用對象及實施方式」公告事項第8項、第9項規定，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169952&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-28T01:29:05+08:00",
+  "updated_at": "2026-12-28T15:49:14+08:00",
   "record_count": 13
 }

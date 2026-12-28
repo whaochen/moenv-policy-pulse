@@ -1,52 +1,52 @@
 {
-  "last_scan_at": "2026-12-28T01:28:51+08:00",
+  "last_scan_at": "2026-12-28T15:49:04+08:00",
   "enabled_count": 6,
   "healthy_count": 6,
   "targets": {
     "T1-01-cfp-factors": {
       "status": "UNCHANGED",
-      "last_checked_at": "2026-12-28T01:28:53+08:00",
-      "last_success_at": "2026-12-28T01:28:53+08:00",
+      "last_checked_at": "2026-12-28T15:49:05+08:00",
+      "last_success_at": "2026-12-28T15:49:05+08:00",
       "last_record_count": 1218,
       "consecutive_failures": 0,
       "last_error": ""
     },
     "T1-03-cfp-pcr": {
       "status": "UNCHANGED",
-      "last_checked_at": "2026-12-28T01:28:54+08:00",
-      "last_success_at": "2026-12-28T01:28:54+08:00",
+      "last_checked_at": "2026-12-28T15:49:06+08:00",
+      "last_success_at": "2026-12-28T15:49:06+08:00",
       "last_record_count": 50,
       "consecutive_failures": 0,
       "last_error": ""
     },
     "T1-05-ghgrs": {
       "status": "UNCHANGED",
-      "last_checked_at": "2026-12-28T01:28:57+08:00",
-      "last_success_at": "2026-12-28T01:28:57+08:00",
+      "last_checked_at": "2026-12-28T15:49:08+08:00",
+      "last_success_at": "2026-12-28T15:49:08+08:00",
       "last_record_count": 13,
       "consecutive_failures": 0,
       "last_error": ""
     },
     "T1-07-cca-carbon-fee": {
       "status": "UNCHANGED",
-      "last_checked_at": "2026-12-28T01:28:59+08:00",
-      "last_success_at": "2026-12-28T01:28:59+08:00",
+      "last_checked_at": "2026-12-28T15:49:10+08:00",
+      "last_success_at": "2026-12-28T15:49:10+08:00",
       "last_record_count": 2,
       "consecutive_failures": 0,
       "last_error": ""
     },
     "T1-08-tvro": {
       "status": "UNCHANGED",
-      "last_checked_at": "2026-12-28T01:29:03+08:00",
-      "last_success_at": "2026-12-28T01:29:03+08:00",
+      "last_checked_at": "2026-12-28T15:49:13+08:00",
+      "last_success_at": "2026-12-28T15:49:13+08:00",
       "last_record_count": 228,
       "consecutive_failures": 0,
       "last_error": ""
     },
     "T1-09-moenv-law": {
-      "status": "UNCHANGED",
-      "last_checked_at": "2026-12-28T01:29:05+08:00",
-      "last_success_at": "2026-12-28T01:29:05+08:00",
+      "status": "CHANGED",
+      "last_checked_at": "2026-12-28T15:49:14+08:00",
+      "last_success_at": "2026-12-28T15:49:14+08:00",
       "last_record_count": 13,
       "consecutive_failures": 0,
       "last_error": ""
