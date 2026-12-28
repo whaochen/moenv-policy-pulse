@@ -1,12 +1,12 @@
 {
-  "total_news": 11563,
-  "total_relation_edges": 56508,
+  "total_news": 11570,
+  "total_relation_edges": 56545,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-22",
-  "updated_at": "2026-12-22T18:17:35+08:00",
-  "dataset_version": "6b55defb874a115c",
-  "dataset_sha256": "6b55defb874a115cd4bd6b84e5945fff89c0e264f287958c50f3d13c1f4ce756",
+  "date_end": "2026-12-28",
+  "updated_at": "2026-12-28T19:35:13+08:00",
+  "dataset_version": "bc2e7094853bd52f",
+  "dataset_sha256": "bc2e7094853bd52fb4b750209ea7cb273d2b7f21a2bf61933ca17e4c30aa6238",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,135 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 60,
-  "prev_30_days_count": 65,
-  "last_30_days_delta": -5,
-  "last_30_days_pct": -7.7,
+  "last_30_days_count": 53,
+  "prev_30_days_count": 72,
+  "last_30_days_delta": -19,
+  "last_30_days_pct": -26.4,
   "latest_news": [
+    {
+      "news_id": "20261228155409",
+      "date": "2026-12-28",
+      "roc_date": "115-12-28",
+      "title": "讓永續有行動、有實績、有信任－環境部舉辦「企業使用永續獎項與永續標章反漂綠指引」發布記者會",
+      "unit": "環境部氣候變遷署",
+      "summary": "呼應 COP31「從承諾到行動」（From Commitments to Action）的精神，企業除應將永續承諾轉化為具體行動，更應透過真實、透明且具公信力的資訊揭露，讓永續成果獲得社會信任。環境部今（28）日舉辦「企業使用永續獎項與永續標章反漂綠指引」發布記者會，旨在協助企業正確使用永續獎項及永續標章，建立資訊揭露及自我檢核機制，避免不當或誤導性的永續宣稱。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "氣候變遷與調適",
+        "環境教育與綠領人才",
+        "國際環境合作",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14778",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/y3v01ww4.tkv.jpg"
+    },
+    {
+      "news_id": "20261228134551",
+      "date": "2026-12-28",
+      "roc_date": "115-12-28",
+      "title": "歲末大掃除認明「環保標章」垃圾袋，耐裝安全又愛地球！",
+      "unit": "環境部綜合規劃司",
+      "summary": "年底大掃除正要開始，家家戶戶提垃圾下樓最怕袋子太薄突然破掉、湯水灑滿地的崩潰瞬間！其實，天天用的垃圾袋也有國家認證的「環保標章」，不僅用上超過一半的台灣回收塑膠，還通過耐重耐摔測試、嚴格把關不添加 PVC 與重金屬，兼顧好用與安心。目前全台已有 16 家廠商、共 23 件產品取得認證，民眾只要上環境部「淨零綠生活網站」一查，就能輕鬆在各地五金百貨或生活賣場買回家，讓不需使用垃圾專用袋且需購置垃圾袋的民眾每天倒垃圾的小動作，也能為地球盡一份力！",
+      "policy_keywords": [
+        "淨零轉型",
+        "化學物質與毒化物",
+        "綠色消費與標章"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14776",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kgi5z1l3.izv.png"
+    },
+    {
+      "news_id": "20261226234327",
+      "date": "2026-12-27",
+      "roc_date": "115-12-27",
+      "title": "國環院辦企業ESG踩線媒合會 助環教場所商務轉型、創三贏",
+      "unit": "環境部國家環境研究院",
+      "summary": "為促進環境教育與企業永續發展接軌，負責環教場所認證的環境部國家環境研究院（簡稱國環院），日前在高雄「旗山糖廠社區環教中心」舉辦「企業ESG永續行動踩線暨商務媒合活動」。活動吸引12家企業、35名來自人資、永續及採購部門的代表參與，實地體驗特色環教課程。活動當天即有一家企業拍板下單，訂購明年度員工旅遊。國環院院長張順欽表示，期待藉由務實的商務媒合，為環教場所注入活水、突破經營瓶頸，進一步加速轉型升級。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "淨零轉型",
+        "氣候變遷與調適",
+        "環境教育與綠領人才",
+        "ESG與永續金融"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14775",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/phft0cqf.km1.jpg"
+    },
+    {
+      "news_id": "20261224163710",
+      "date": "2026-12-24",
+      "roc_date": "115-12-24",
+      "title": "因應116年廚餘養豬政策調整 環境部啟動多元去化與配套措施",
+      "unit": "環境部環境管理署",
+      "summary": "因應廚餘養豬政策調整，環境部持續盤點全國廚餘產生量變化及各縣市再利用設施量能盤點情形，並輔導量能不足之縣市優先運用民間再利用機構量能，再輔以焚化妥善處理，同時結合跨部會源頭減量、清理價格透明化，降低源頭廚餘產生量並防範價格哄抬。",
+      "policy_keywords": [
+        "氣候變遷與調適",
+        "資源循環",
+        "廢棄物與環保犯罪",
+        "環境執法與稽查",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14770",
+      "source_url_status": "",
+      "attach_url": ""
+    },
+    {
+      "news_id": "20261224163100",
+      "date": "2026-12-24",
+      "roc_date": "115-12-24",
+      "title": "寒流挾帶境外污染影響臺灣空品 29日好轉",
+      "unit": "環境部大氣環境司",
+      "summary": "環境部依據最新觀測資料、中央氣象署氣象模式及空氣品質模式模擬結果，今(24)日中國河北至山東半島一帶出現霾害現象，PM2.5濃度偏高，研判明(25)日午後起境外污染物將伴隨寒流南下，臺灣及離島地區空氣品質指標(AQI)多為橘色提醒等級，氣溫亦明顯下降。預估28日境外影響趨緩，29日中部以北可望回升為普通至良好等級，南部地區則介於普通至橘色提醒等級。環境部已於今（24）日14時邀集地方環保局召開下週空品展望會議，提前因應境外污染影響，請民眾留意空氣品質變化。",
+      "policy_keywords": [
+        "空氣品質"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14768",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yf5ikhzs.5cs.png"
+    },
+    {
+      "news_id": "20261224144104",
+      "date": "2026-12-24",
+      "roc_date": "115-12-24",
+      "title": "歲末清櫃好袋別急著丟！「袋袋箱傳」走進食衣住行育樂",
+      "unit": "環境部資源循環署",
+      "summary": "歲末年終大掃除，家裡櫃子是不是清出一疊疊只用過一次的紙袋與環保袋？丟掉可惜、留著又占空間，其實它們還有更好的去處！環境部資源循環署今年持續推動「袋袋箱傳－二手袋循環平台」，透過企業、地方政府、學校及民間團體共同參與，逐步擴大二手袋循環應用場域，目前已串聯超市、量販通路逾200處門市，以及國道6處服務區，並延伸至校園、社區及假日市集等生活場域。從日常買菜採買、學生領取制服、國道出遊到假日逛市集，二手好袋已悄悄融入民眾的食衣住行育樂，讓資源循環成為隨手可得的生活日常。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "資源循環",
+        "減塑與一次用產品"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14767",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/anutvn2g.qiy.png"
+    },
+    {
+      "news_id": "20261224142216",
+      "date": "2026-12-24",
+      "roc_date": "115-12-24",
+      "title": "翻轉一滴廢水、創造新價值！環境部將修法推動含銅廢水資源化",
+      "unit": "環境部水質保護司",
+      "summary": "為邁向2050淨零排放，環境部積極推動事業廢水綠色轉型，讓過去被視為污染源的「廢水」，變身為可再利用的「資源」。環境部先透過加嚴放流水銅管制限值，驅動廢水銅資源化，繼與桃園市政府環保局攜手輔導業者從廢水中回收銅後，近期更規劃修法，擴大引導高科技與金屬加工等五大產業投入「廢水煉銅」。以某印刷電路板廠為例，每年可從廢水中回收高達54公噸的銅，創造新臺幣2,180萬元的經濟效益，不僅使放流水銅濃度遠低於排放標準，每年更可減少3公噸的銅排入承受水體，展現顯著的環境效益。預估修法後將帶動9家印刷電路板廠採行銅資源化措施，創造至少1.09億元的經濟產值，達成河川變乾淨與產業賺綠金的雙贏局面。",
+      "policy_keywords": [
+        "淨零轉型",
+        "資源循環",
+        "水質保護"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14766",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/uupcfy2e.em0.jpg"
+    },
     {
       "news_id": "20261222095803",
       "date": "2026-12-22",
@@ -95,126 +219,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
-    },
-    {
-      "news_id": "20261221160736",
-      "date": "2026-12-21",
-      "roc_date": "115-12-21",
-      "title": "環境部籌組「美好食光大聯盟」 號召社會各界共同減少食物浪費",
-      "unit": "環境部環境保護司",
-      "summary": "為減少食物浪費，環境部正積極籌組「美好食光大聯盟」，串聯社會力量，邀請餐館、百貨零售、飯店旅宿業者及相關公協會共同研商解方。聯盟目前熱烈徵求夥伴中，誠摯歡迎各界踴躍參與倡議，攜手共創永續飲食新生活。",
-      "policy_keywords": [
-        "環境教育與綠領人才"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14743",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/Pl4UZkg0jaMOKpV"
-    },
-    {
-      "news_id": "20261221123820",
-      "date": "2026-12-21",
-      "roc_date": "115-12-21",
-      "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
-      "unit": "環境部國家環境研究院",
-      "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
-      "policy_keywords": [
-        "碳費徵收",
-        "溫室氣體盤查登錄",
-        "淨零轉型",
-        "資源循環",
-        "環境教育與綠領人才",
-        "國際環境合作",
-        "ESG與永續金融"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
-    },
-    {
-      "news_id": "20261221093352",
-      "date": "2026-12-21",
-      "roc_date": "115-12-21",
-      "title": "誰說化學是理工專利？藝術、園藝也來跨界！大專綠色化學競賽20強出爐，報名暴增2.3倍",
-      "unit": "環境部化學物質管理署",
-      "summary": "提起「綠色化學」，你腦中浮現的是穿著白袍的理工研究員還是化工廠嗎？這個刻板印象已經被徹底翻轉！環境部化學物質管理署辦理的「第5屆大專校院綠色化學創意競賽」決選20強名單剛剛出爐，本屆不僅報名隊數首度破百，創下140隊的歷史新高，相較上屆成長為2.3倍，更驚喜的是，參賽者不再侷限於傳統理工科系，包含資訊管理、園藝甚至藝術設計的學生都紛紛跨界組隊，展現年輕世代用多元創意翻轉永續未來的強大動能！",
-      "policy_keywords": [
-        "淨零轉型",
-        "廢棄物與環保犯罪",
-        "化學物質與毒化物"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14741",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4twewa32.t24.jpg"
-    },
-    {
-      "news_id": "20261220090039",
-      "date": "2026-12-20",
-      "roc_date": "115-12-20",
-      "title": "從工業歲月到科技綠意的華麗轉身！環境部攜手地方共創土地活化新價值！",
-      "unit": "環境部環境管理署",
-      "summary": "每一塊曾為臺灣經濟打拚的土地，都值得擁有下一個精彩篇章。過去，曾受工業活動影響的土地在休養與改善期間，往往需要漫長等待才能重新開放。為了讓珍貴的土地資源儘快回歸市民生活與國家發展，環境部環境管理署積極推動土地活化，在中央與地方緊密合作下，不僅牢牢守住環境安全，更讓土地提早展開全新的旅程及任務。",
-      "policy_keywords": [],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14740",
-      "source_url_status": "",
-      "attach_url": ""
-    },
-    {
-      "news_id": "20261218144139",
-      "date": "2026-12-18",
-      "roc_date": "115-12-18",
-      "title": "環境部預告修正「應檢具事業廢棄物清理計畫書之事業」草案",
-      "unit": "環境部資源循環署",
-      "summary": "環境部為完善連鎖餐館業管理體系及明確廢食用油源頭管制，持續精進廢棄物清理流向管制，調整連鎖餐館業納管條件，並配合地方實務執行情形及管理需求，強化自行再利用之事業管理，預告修正「應檢具事業廢棄物清理計畫書之事業」公告條文草案。",
-      "policy_keywords": [
-        "資源循環",
-        "廢棄物與環保犯罪",
-        "生質能與再生能源"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14727",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/FEHoCBWuemGaxNU"
-    },
-    {
-      "news_id": "20261217163904",
-      "date": "2026-12-17",
-      "roc_date": "115-12-17",
-      "title": "「袋袋箱傳」年末辦公室提案　設募集箱輕鬆支持 在地減塑",
-      "unit": "環境部資源循環署",
-      "summary": "年末整理辦公室，也能讓閒置好袋成為支持在地減塑的力量！環境部資源循環署邀請企業、機關團體在辦公室設置二手袋募集箱，下載並運用「袋袋箱傳」公版圖樣，號召同仁整理家中及辦公室用不到的紙袋、環保袋，以低成本參與資源循環。隨著歲末市集及年貨採買陸續展開，每位同仁帶來的幾只袋子，透過募集與媒合，就有機會成為民眾採買時的好幫手，讓年終整理多一份溫暖，也為在地減塑盡一份心力。",
-      "policy_keywords": [
-        "溫室氣體盤查登錄",
-        "資源循環",
-        "減塑與一次用產品"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14721",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/qgqdptfj.4op.png"
-    },
-    {
-      "news_id": "20261215115006",
-      "date": "2026-12-15",
-      "roc_date": "115-12-15",
-      "title": "環境部認證新增「八塊厝民俗藝術村」等6處環教場所",
-      "unit": "環境部國家環境研究院",
-      "summary": "環境部今日認證通過「八塊厝民俗藝術村」、「玉山國家公園東部園區」、「屏東縣動物之家」、「竹南啤酒廠環境教育園區」、「中央公園」及「斗六礫間水質淨化廠」等6處環境教育設施場所。國家環境研究院院長張順欽表示，本次通過認證的場域橫跨北、中、南、東，除結合閩南文化、原民山林智慧與生命教育外，更納入水資源再生與工業零廢棄等硬實力，引領民眾從多元視角實踐淨零綠生活。",
-      "policy_keywords": [
-        "淨零轉型",
-        "氣候變遷與調適",
-        "水質保護",
-        "環境教育與綠領人才",
-        "綠色消費與標章",
-        "生質能與再生能源"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14705",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/zjh1crot.fxa.jpg"
     }
   ]
 }
