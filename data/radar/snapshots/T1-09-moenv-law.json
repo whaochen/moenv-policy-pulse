@@ -2,19 +2,23 @@
   "seen_hashes": [
     "0cb051897be91de7",
     "19b74809076c5723",
+    "24ac4a2da2f89af0",
     "490a7e44f28adbc1",
     "5556be9ca22f2149",
     "559d665366055ad7",
+    "68c3495df5f1a90b",
     "766147d2d8deb028",
     "7c358ed2de393620",
     "94ed3e5ba606669b",
     "96fcc2b46fcc8ce0",
+    "a2676b9fb967eed2",
     "b3b055192a960e5a",
     "bc01a6d8c01b6581",
     "cc9568d922bd52c3",
     "d02545b30417aa38",
     "d33a1f58ff1ecc52",
     "db4f5aaa836fe79b",
+    "e4402a73fea7618e",
     "ebef7980b47e7dcf",
     "fab8dfe7335de97d",
     "fc09ed292d7b26e6"
@@ -37,6 +41,30 @@
       "date": "",
       "title": "草案預告(請按下ENTER查看清單)",
       "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
+    },
+    {
+      "hash": "a2676b9fb967eed2",
+      "date": "",
+      "title": "環境部令：修正「廢輪胎回收貯存清除處理方法及設施標準」",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170391&log=detailLog"
+    },
+    {
+      "hash": "68c3495df5f1a90b",
+      "date": "116年4月15",
+      "title": "環境部公告：訂定「飲用水水質採樣方法（NIEA W101.58A）」，自116年4月15日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170377&log=detailLog"
+    },
+    {
+      "hash": "e4402a73fea7618e",
+      "date": "",
+      "title": "環境部公告：修正「物品回收清除處理費（機動車輛類）費率」，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170376&log=detailLog"
+    },
+    {
+      "hash": "24ac4a2da2f89af0",
+      "date": "116年4月15",
+      "title": "環境部公告：廢止「飲用水水質採樣方法（NIEA W101.57A）」，自116年4月15日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170375&log=detailLog"
     },
     {
       "hash": "d02545b30417aa38",
@@ -73,33 +101,9 @@
       "date": "",
       "title": "環境部令：修正「應回收廢棄物回收清除處理補貼申請審核管理辦法」第2條條文及第13條附表",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170090&log=detailLog"
-    },
-    {
-      "hash": "0cb051897be91de7",
-      "date": "",
-      "title": "環境部公告：修正「限制含聚氯乙烯之平板包材、公告應回收容器及非平板類免洗餐具不得製造、輸入及販賣」公告事項第1項規定，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170063&log=detailLog"
-    },
-    {
-      "hash": "7c358ed2de393620",
-      "date": "",
-      "title": "環境部公告：修正「未經公告為再生資源項目申請再生利用計畫書格式及內容」，名稱並修正為「未經公告為再生資源項目申請再生利用計畫書應載明事項」，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170039&log=detailLog"
-    },
-    {
-      "hash": "db4f5aaa836fe79b",
-      "date": "",
-      "title": "環境部公告：修正「限制含塑膠微粒之化粧品與個人清潔用品製造、輸入及販賣」，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170017&log=detailLog"
-    },
-    {
-      "hash": "96fcc2b46fcc8ce0",
-      "date": "",
-      "title": "環境部公告：修正「環境部再生利用之再生資源項目及管理方式」公告事項附表，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170016&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-28T15:49:14+08:00",
+  "updated_at": "2026-12-29T05:39:34+08:00",
   "record_count": 13
 }
