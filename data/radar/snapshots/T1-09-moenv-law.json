@@ -20,6 +20,7 @@
     "db4f5aaa836fe79b",
     "e4402a73fea7618e",
     "ebef7980b47e7dcf",
+    "f187b286d8e6a8d4",
     "fab8dfe7335de97d",
     "fc09ed292d7b26e6"
   ],
@@ -41,6 +42,12 @@
       "date": "",
       "title": "草案預告(請按下ENTER查看清單)",
       "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
+    },
+    {
+      "hash": "f187b286d8e6a8d4",
+      "date": "116年1月1",
+      "title": "環境部公告：修正「列管關注化學物質及其運作管理事項」公告事項第1項附表1、附表2、第2項附表4，自116年1月1日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170407&log=detailLog"
     },
     {
       "hash": "a2676b9fb967eed2",
@@ -95,15 +102,9 @@
       "date": "",
       "title": "環境部公告：修正「限制含聚氯乙烯之平板包材、公告應回收容器及非平板類免洗餐具不得製造、輸入及販賣」公告事項第1項規定，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170063&log=detailLog"
-    },
-    {
-      "hash": "7c358ed2de393620",
-      "date": "",
-      "title": "環境部公告：修正「未經公告為再生資源項目申請再生利用計畫書格式及內容」，名稱並修正為「未經公告為再生資源項目申請再生利用計畫書應載明事項」，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170039&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-29T15:56:10+08:00",
+  "updated_at": "2026-12-30T03:00:12+08:00",
   "record_count": 13
 }
