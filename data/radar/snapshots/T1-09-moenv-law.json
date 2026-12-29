@@ -49,22 +49,10 @@
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170391&log=detailLog"
     },
     {
-      "hash": "68c3495df5f1a90b",
-      "date": "116年4月15",
-      "title": "環境部公告：訂定「飲用水水質採樣方法（NIEA W101.58A）」，自116年4月15日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170377&log=detailLog"
-    },
-    {
       "hash": "e4402a73fea7618e",
       "date": "",
       "title": "環境部公告：修正「物品回收清除處理費（機動車輛類）費率」，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170376&log=detailLog"
-    },
-    {
-      "hash": "24ac4a2da2f89af0",
-      "date": "116年4月15",
-      "title": "環境部公告：廢止「飲用水水質採樣方法（NIEA W101.57A）」，自116年4月15日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170375&log=detailLog"
     },
     {
       "hash": "d02545b30417aa38",
@@ -101,9 +89,21 @@
       "date": "",
       "title": "環境部令：修正「應回收廢棄物回收清除處理補貼申請審核管理辦法」第2條條文及第13條附表",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170090&log=detailLog"
+    },
+    {
+      "hash": "0cb051897be91de7",
+      "date": "",
+      "title": "環境部公告：修正「限制含聚氯乙烯之平板包材、公告應回收容器及非平板類免洗餐具不得製造、輸入及販賣」公告事項第1項規定，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170063&log=detailLog"
+    },
+    {
+      "hash": "7c358ed2de393620",
+      "date": "",
+      "title": "環境部公告：修正「未經公告為再生資源項目申請再生利用計畫書格式及內容」，名稱並修正為「未經公告為再生資源項目申請再生利用計畫書應載明事項」，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170039&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-29T05:39:34+08:00",
+  "updated_at": "2026-12-29T15:56:10+08:00",
   "record_count": 13
 }
