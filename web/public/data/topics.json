@@ -11,8 +11,8 @@
       "碳費申報"
     ],
     "total_count": 103,
-    "last_30_days_count": 8,
-    "prev_30_days_count": 7,
+    "last_30_days_count": 7,
+    "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1030,9 +1030,9 @@
       "減碳",
       "低碳"
     ],
-    "total_count": 971,
-    "last_30_days_count": 19,
-    "prev_30_days_count": 27,
+    "total_count": 972,
+    "last_30_days_count": 20,
+    "prev_30_days_count": 26,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1059,9 +1059,27 @@
       "2023": 71,
       "2024": 92,
       "2025": 133,
-      "2026": 193
+      "2026": 194
     },
     "latest_news": [
+      {
+        "news_id": "20261230144757",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "115年空氣品質「科學監測、展望未來」 啟動三期方案守護國人健康",
+        "unit": "環境部大氣環境司",
+        "summary": "環境部公布115年空氣品質監測初步統計結果，全國細懸浮微粒(PM2.5)年平均濃度已從108年的16.2 μg/m3大幅降至12.0 μg/m3，臭氧8小時紅色警示站日數則由108年的310站日縮減為35站日，減幅近9成。近6年多數空氣污染物濃度呈改善趨勢，顯示整體防制政策已見成效，惟臭氧平均濃度略升7%，為後續治理關鍵課題。",
+        "policy_keywords": [
+          "淨零轉型",
+          "氣候變遷與調適",
+          "空氣品質",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14802",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/movw1inv.u4p.jpg"
+      },
       {
         "news_id": "20261228155409",
         "date": "2026-12-28",
@@ -1229,25 +1247,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14694",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xir3xfnh.ien.JPG"
-      },
-      {
-        "news_id": "20261212172727",
-        "date": "2026-12-12",
-        "roc_date": "115-12-12",
-        "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
-        "unit": "環境部水質保護司",
-        "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
-        "policy_keywords": [
-          "淨零轉型",
-          "資源循環",
-          "水質保護",
-          "環境教育與綠領人才",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
       }
     ]
   },
@@ -1265,9 +1264,9 @@
       "韌性",
       "國土綠蔭"
     ],
-    "total_count": 776,
-    "last_30_days_count": 22,
-    "prev_30_days_count": 32,
+    "total_count": 777,
+    "last_30_days_count": 21,
+    "prev_30_days_count": 33,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1294,9 +1293,27 @@
       "2023": 62,
       "2024": 90,
       "2025": 124,
-      "2026": 198
+      "2026": 199
     },
     "latest_news": [
+      {
+        "news_id": "20261230144757",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "115年空氣品質「科學監測、展望未來」 啟動三期方案守護國人健康",
+        "unit": "環境部大氣環境司",
+        "summary": "環境部公布115年空氣品質監測初步統計結果，全國細懸浮微粒(PM2.5)年平均濃度已從108年的16.2 μg/m3大幅降至12.0 μg/m3，臭氧8小時紅色警示站日數則由108年的310站日縮減為35站日，減幅近9成。近6年多數空氣污染物濃度呈改善趨勢，顯示整體防制政策已見成效，惟臭氧平均濃度略升7%，為後續治理關鍵課題。",
+        "policy_keywords": [
+          "淨零轉型",
+          "氣候變遷與調適",
+          "空氣品質",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14802",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/movw1inv.u4p.jpg"
+      },
       {
         "news_id": "20261228155409",
         "date": "2026-12-28",
@@ -1465,28 +1482,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14689",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/oipcjkvm.lzv.png"
-      },
-      {
-        "news_id": "20261210155610",
-        "date": "2026-12-10",
-        "roc_date": "115-12-10",
-        "title": "從化學安全到永續校園 環境部攜手全國大學推動淨零減碳與校園風險管理",
-        "unit": "環境部化學物質管理署",
-        "summary": "環境部主任秘書陳淑玲今(10)日赴國立中興大學出席「115年度全國大專校院環境安全衛生主管聯席會議」，偕同教育部資訊及科技教育司、勞動部職業安全衛生署及全國大專校院主管，共同推動校園環安衛工作升級為校務永續治理。本次會議為期兩天，由教育部及環境部化學物質管理署指導、中興大學主辦，會中鎖定「大學永續長跨單位整合」、「淨零減碳與極端高溫調適」及「校園化學品三級管理」三大重點，期盼在全國逾百校已設置永續長的基礎上，結合中央政策與大學教研專長，讓校園成為兼顧師生安全、減碳實作與抗熱調適的示範場域。",
-        "policy_keywords": [
-          "碳費徵收",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "化學物質與毒化物",
-          "環境教育與綠領人才",
-          "綠色消費與標章",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14675",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l2lhlzit.jjb.jpg"
       }
     ]
   },
@@ -1503,7 +1498,7 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1618,
+    "total_count": 1619,
     "last_30_days_count": 21,
     "prev_30_days_count": 25,
     "yearly_counts": {
@@ -1532,9 +1527,26 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 213
+      "2026": 214
     },
     "latest_news": [
+      {
+        "news_id": "20261230170221",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "公私協力應對廚餘轉型 攜手業者盛食不剩食 共創永續未來",
+        "unit": "環境部環境保護司",
+        "summary": "因應116年1月1日起全面禁止廚餘養豬，環境部今（30）日召開「美好食光大聯盟」籌備座談會，邀集餐飲、百貨零售、旅宿業者及公協會面對面交流，除說明廚餘去化與補助配套外，更聚焦源頭減量與跨界資源整合，共同推動綠色飲食生態系。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14806",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/3syutubt.vnd.jpg"
+      },
       {
         "news_id": "20261229101057",
         "date": "2026-12-29",
@@ -1696,24 +1708,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261213155135",
-        "date": "2026-12-13",
-        "roc_date": "115-12-13",
-        "title": "畜牧糞尿變綠能、資源循環創永續！ 「臺南市八翁里畜牧糞尿資源化處理中心（二期）」 正式啟用",
-        "unit": "環境部水質保護司",
-        "summary": "「臺南市八翁里畜牧糞尿資源化處理中心（二期）」，今(12/13)日在臺南市副市長殷世熙及環境部彭啓明部長的共同見證下，正式啟用。環境部與臺南市政府攜手合作，延續八翁里一期畜牧糞尿資源化推動成果，彭啓明部長表示，自己也是臺南的女婿，對臺南有著深厚的情感。牛奶是民眾日常喜愛的飲品，透過畜牧糞尿資源化及循環經濟模式，不僅能讓民眾享用優質乳品，也能兼顧畜牧產業發展與環境污染改善，創造環境與產業雙贏。未來環境部也將積極推動資源循環產業與金融市場接軌，規劃推出資源循環產業ETF，期盼於未來一年內上市發行，引導民間資金投入資源循環產業發展；同時也期待未來能與米其林餐廳結合，將資源循環理念融入餐飲及日常生活，從產地到餐桌，打造兼具環境永續與經濟價值的循環經濟模式。",
-        "policy_keywords": [
-          "淨零轉型",
-          "資源循環",
-          "水質保護",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14694",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xir3xfnh.ien.JPG"
       }
     ]
   },
@@ -1732,8 +1726,8 @@
       "包裝減量"
     ],
     "total_count": 298,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 6,
+    "last_30_days_count": 6,
+    "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1963,9 +1957,9 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2429,
-    "last_30_days_count": 13,
-    "prev_30_days_count": 10,
+    "total_count": 2430,
+    "last_30_days_count": 14,
+    "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 34,
       "2002": 32,
@@ -1992,9 +1986,26 @@
       "2023": 59,
       "2024": 82,
       "2025": 107,
-      "2026": 110
+      "2026": 111
     },
     "latest_news": [
+      {
+        "news_id": "20261230170221",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "公私協力應對廚餘轉型 攜手業者盛食不剩食 共創永續未來",
+        "unit": "環境部環境保護司",
+        "summary": "因應116年1月1日起全面禁止廚餘養豬，環境部今（30）日召開「美好食光大聯盟」籌備座談會，邀集餐飲、百貨零售、旅宿業者及公協會面對面交流，除說明廚餘去化與補助配套外，更聚焦源頭減量與跨界資源整合，共同推動綠色飲食生態系。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14806",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/3syutubt.vnd.jpg"
+      },
       {
         "news_id": "20261229101057",
         "date": "2026-12-29",
@@ -2151,23 +2162,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14656",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vnnsrou5.fa5.jpg"
-      },
-      {
-        "news_id": "20261208094804",
-        "date": "2026-12-08",
-        "roc_date": "115-12-08",
-        "title": "破獲假再利用真棄置混雜廢棄物管路土 向法院聲請沒收不肖集團不法獲利9,200萬元",
-        "unit": "環境部環境管理署",
-        "summary": "環境部環境管理署中區環境管理中心與臺中市政府環境保護局及臺灣臺中地方檢察署及其指揮之司法警察機關組成專案小組，破獲合法再利用機構假藉再利用，實則非法棄置廢棄物之環保犯罪集團。臺中地檢署近日偵結，依犯廢棄物清理法及詐欺得利等罪嫌，起訴6人及2家法人，並向法院聲請沒收高達新臺幣9,200萬餘元之犯罪所得。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
       }
     ]
   },
@@ -2186,9 +2180,9 @@
       "空污費",
       "移動污染源"
     ],
-    "total_count": 1583,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 9,
+    "total_count": 1585,
+    "last_30_days_count": 8,
+    "prev_30_days_count": 10,
     "yearly_counts": {
       "2001": 36,
       "2002": 20,
@@ -2215,9 +2209,42 @@
       "2023": 69,
       "2024": 84,
       "2025": 59,
-      "2026": 51
+      "2026": 53
     },
     "latest_news": [
+      {
+        "news_id": "20261230171048",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "環境部預告「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」第七條及第十一條附表一修正草案",
+        "unit": "環境部大氣環境司",
+        "summary": "環境部預告修正「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」（下稱補助辦法）草案，延長115年調修燃油控制系統補助額度之申請期間至116年6月30日。",
+        "policy_keywords": [
+          "空氣品質"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14807",
+        "source_url_status": "",
+        "attach_url": ""
+      },
+      {
+        "news_id": "20261230144757",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "115年空氣品質「科學監測、展望未來」 啟動三期方案守護國人健康",
+        "unit": "環境部大氣環境司",
+        "summary": "環境部公布115年空氣品質監測初步統計結果，全國細懸浮微粒(PM2.5)年平均濃度已從108年的16.2 μg/m3大幅降至12.0 μg/m3，臭氧8小時紅色警示站日數則由108年的310站日縮減為35站日，減幅近9成。近6年多數空氣污染物濃度呈改善趨勢，顯示整體防制政策已見成效，惟臭氧平均濃度略升7%，為後續治理關鍵課題。",
+        "policy_keywords": [
+          "淨零轉型",
+          "氣候變遷與調適",
+          "空氣品質",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14802",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/movw1inv.u4p.jpg"
+      },
       {
         "news_id": "20261224163100",
         "date": "2026-12-24",
@@ -2361,49 +2388,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
-      },
-      {
-        "news_id": "20261123165556",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "全國環保夥伴齊聚一堂，強化技師專業把關",
-        "unit": "環境部環境管理署",
-        "summary": "環境部環境管理署今(23)日於國立中興大學舉辦「115年度專業技師簽證環保許可文件共識營」，邀集中央及地方環保機關、環境工程技師、應用地質技師、技師公會及相關單位等超過300位環保夥伴共同參與，透過空污、水污及土污許可文件常見疑義案例分享、技師懲戒制度解析及綜合座談，促進技師與審查機關雙向交流，凝聚簽證與審查共識，攜手守護環境品質。",
-        "policy_keywords": [
-          "空氣品質",
-          "水質保護",
-          "土壤及地下水"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14562",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/idu5ezic.qit.jpg"
-      },
-      {
-        "news_id": "20261122220745",
-        "date": "2026-11-22",
-        "roc_date": "115-11-22",
-        "title": "COP31 未達共識 臺灣不等待、加速落實　攜手國際推動碳市場、循環經濟與 AI 減碳韌性",
-        "unit": "環境部氣候變遷署",
-        "summary": "聯合國氣候變化綱要公約第 31 屆締約方大會(COP31)在土耳其安塔利亞舉行，原訂11月20日閉幕，延長兩日仍因各國對化石燃料轉型等議題立場分歧，主決議「安塔利亞協議（Antalya Pact）」未能達成共識，未通過主要決議。雖然談判受挫，仍通過多項實質議程項目，全球氣候治理「從談判承諾走向具體落實」的趨勢不會改變。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "水質保護",
-          "國際環境合作",
-          "ESG與永續金融",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -2422,8 +2406,8 @@
       "污水"
     ],
     "total_count": 2425,
-    "last_30_days_count": 18,
-    "prev_30_days_count": 5,
+    "last_30_days_count": 15,
+    "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 30,
       "2002": 53,
@@ -3062,8 +3046,8 @@
       "PFAS"
     ],
     "total_count": 635,
-    "last_30_days_count": 12,
-    "prev_30_days_count": 5,
+    "last_30_days_count": 11,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 8,
       "2002": 6,
@@ -3283,7 +3267,7 @@
     ],
     "total_count": 1074,
     "last_30_days_count": 16,
-    "prev_30_days_count": 15,
+    "prev_30_days_count": 14,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3520,7 +3504,7 @@
     ],
     "total_count": 381,
     "last_30_days_count": 5,
-    "prev_30_days_count": 7,
+    "prev_30_days_count": 6,
     "yearly_counts": {
       "2001": 5,
       "2002": 3,
@@ -3760,8 +3744,8 @@
       "日本",
       "國際研討會"
     ],
-    "total_count": 514,
-    "last_30_days_count": 9,
+    "total_count": 515,
+    "last_30_days_count": 10,
     "prev_30_days_count": 24,
     "yearly_counts": {
       "2001": 7,
@@ -3789,9 +3773,27 @@
       "2023": 15,
       "2024": 25,
       "2025": 37,
-      "2026": 64
+      "2026": 65
     },
     "latest_news": [
+      {
+        "news_id": "20261230144757",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "115年空氣品質「科學監測、展望未來」 啟動三期方案守護國人健康",
+        "unit": "環境部大氣環境司",
+        "summary": "環境部公布115年空氣品質監測初步統計結果，全國細懸浮微粒(PM2.5)年平均濃度已從108年的16.2 μg/m3大幅降至12.0 μg/m3，臭氧8小時紅色警示站日數則由108年的310站日縮減為35站日，減幅近9成。近6年多數空氣污染物濃度呈改善趨勢，顯示整體防制政策已見成效，惟臭氧平均濃度略升7%，為後續治理關鍵課題。",
+        "policy_keywords": [
+          "淨零轉型",
+          "氣候變遷與調適",
+          "空氣品質",
+          "國際環境合作"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14802",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/movw1inv.u4p.jpg"
+      },
       {
         "news_id": "20261229143627",
         "date": "2026-12-29",
@@ -3965,26 +3967,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
-      },
-      {
-        "news_id": "20261127152640",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "從知識到行動！環境部攜手亞太夥伴將永續理念轉化為具體區域行動",
-        "unit": "環境部環境保護司",
-        "summary": "為深化亞太地區環境教育跨國合作，環境部（全球環境教育夥伴亞太中心，GEEP APRC）今（27）日舉辦「2026年環境教育線上國際研討會」。本次研討會以「從知識到行動」為主題，深入探討「氣候調適與韌性環境」、「資源循環與永續生活」、「綠色創新與行動」及「亞太青年實習與國際交流沙龍」等四大面向，吸引來自臺灣、不丹、印度、印尼、日本、南韓、泰國及菲律賓等亞太國家環境教育專家、政府代表、民間實務推動者及青年行動者齊聚線上，進行深度跨國對談，共同將永續理念轉化為具體區域行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14597",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/v5zsh0vo.qjh.jpg"
       }
     ]
   },
@@ -4003,8 +3985,8 @@
       "移送法辦"
     ],
     "total_count": 1865,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 3,
+    "last_30_days_count": 6,
+    "prev_30_days_count": 4,
     "yearly_counts": {
       "2001": 28,
       "2002": 37,
@@ -4468,8 +4450,8 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 419,
-    "last_30_days_count": 9,
+    "total_count": 420,
+    "last_30_days_count": 10,
     "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 3,
@@ -4497,9 +4479,26 @@
       "2023": 13,
       "2024": 21,
       "2025": 43,
-      "2026": 44
+      "2026": 45
     },
     "latest_news": [
+      {
+        "news_id": "20261230170221",
+        "date": "2026-12-30",
+        "roc_date": "115-12-30",
+        "title": "公私協力應對廚餘轉型 攜手業者盛食不剩食 共創永續未來",
+        "unit": "環境部環境保護司",
+        "summary": "因應116年1月1日起全面禁止廚餘養豬，環境部今（30）日召開「美好食光大聯盟」籌備座談會，邀集餐飲、百貨零售、旅宿業者及公協會面對面交流，除說明廚餘去化與補助配套外，更聚焦源頭減量與跨界資源整合，共同推動綠色飲食生態系。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14806",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/3syutubt.vnd.jpg"
+      },
       {
         "news_id": "20261224163710",
         "date": "2026-12-24",
@@ -4671,25 +4670,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14634",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/k5tbbxhv.vfh.jpg"
-      },
-      {
-        "news_id": "20261127160741",
-        "date": "2026-11-27",
-        "roc_date": "115-11-27",
-        "title": "小小環境記者大哉問！彭啓明與臺北歐洲學校學童暢談永續飲食",
-        "unit": "環境部環境保護司",
-        "summary": "每天吃的午餐和氣候變遷有什麼關係？學校午餐可以更環保嗎？我們又能為地球做些什麼？環境部長彭啓明今（27）日迎來一群特別的訪客——臺北歐洲學校（Taipei European School, TES）小學部「青年環境記者社團（Young Reporters for the Environment, YRE）」師生一行。小小記者們帶著滿滿的好奇心，與彭部長交流低碳飲食、糧食安全及食物浪費等議題，發表「食物永續：我們的聲音，我們的未來」專題簡報，彭部長也透過生活化的例子，一一回應孩子們的提問，分享環境部正在推動的各項永續行動。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "綠色消費與標章",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14599",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wwk2dnaj.bke.JPG"
       }
     ]
   }

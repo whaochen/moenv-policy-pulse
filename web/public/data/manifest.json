@@ -1,12 +1,12 @@
 {
-  "total_news": 11572,
-  "total_relation_edges": 56555,
+  "total_news": 11575,
+  "total_relation_edges": 56570,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-29",
-  "updated_at": "2026-12-29T19:06:00+08:00",
-  "dataset_version": "612dc09217156ca5",
-  "dataset_sha256": "612dc09217156ca513e2bfa5a833303eeddb4f5bd959b976c16e0c5e562048e1",
+  "date_end": "2026-12-30",
+  "updated_at": "2026-12-30T18:48:05+08:00",
+  "dataset_version": "d919f7a91e7a1c79",
+  "dataset_sha256": "d919f7a91e7a1c79936b081f9030297f793762a32cc20e4094e60982b39bf5d8",
   "topic_count": 20,
   "years": [
     "2001",
@@ -41,6 +41,56 @@
   "last_30_days_delta": -13,
   "last_30_days_pct": -19.1,
   "latest_news": [
+    {
+      "news_id": "20261230171048",
+      "date": "2026-12-30",
+      "roc_date": "115-12-30",
+      "title": "環境部預告「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」第七條及第十一條附表一修正草案",
+      "unit": "環境部大氣環境司",
+      "summary": "環境部預告修正「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」（下稱補助辦法）草案，延長115年調修燃油控制系統補助額度之申請期間至116年6月30日。",
+      "policy_keywords": [
+        "空氣品質"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14807",
+      "source_url_status": "",
+      "attach_url": ""
+    },
+    {
+      "news_id": "20261230170221",
+      "date": "2026-12-30",
+      "roc_date": "115-12-30",
+      "title": "公私協力應對廚餘轉型 攜手業者盛食不剩食 共創永續未來",
+      "unit": "環境部環境保護司",
+      "summary": "因應116年1月1日起全面禁止廚餘養豬，環境部今（30）日召開「美好食光大聯盟」籌備座談會，邀集餐飲、百貨零售、旅宿業者及公協會面對面交流，除說明廚餘去化與補助配套外，更聚焦源頭減量與跨界資源整合，共同推動綠色飲食生態系。",
+      "policy_keywords": [
+        "資源循環",
+        "廢棄物與環保犯罪",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14806",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/3syutubt.vnd.jpg"
+    },
+    {
+      "news_id": "20261230144757",
+      "date": "2026-12-30",
+      "roc_date": "115-12-30",
+      "title": "115年空氣品質「科學監測、展望未來」 啟動三期方案守護國人健康",
+      "unit": "環境部大氣環境司",
+      "summary": "環境部公布115年空氣品質監測初步統計結果，全國細懸浮微粒(PM2.5)年平均濃度已從108年的16.2 μg/m3大幅降至12.0 μg/m3，臭氧8小時紅色警示站日數則由108年的310站日縮減為35站日，減幅近9成。近6年多數空氣污染物濃度呈改善趨勢，顯示整體防制政策已見成效，惟臭氧平均濃度略升7%，為後續治理關鍵課題。",
+      "policy_keywords": [
+        "淨零轉型",
+        "氣候變遷與調適",
+        "空氣品質",
+        "國際環境合作"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14802",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/movw1inv.u4p.jpg"
+    },
     {
       "news_id": "20261229143627",
       "date": "2026-12-29",
@@ -163,59 +213,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14768",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yf5ikhzs.5cs.png"
-    },
-    {
-      "news_id": "20261224144104",
-      "date": "2026-12-24",
-      "roc_date": "115-12-24",
-      "title": "歲末清櫃好袋別急著丟！「袋袋箱傳」走進食衣住行育樂",
-      "unit": "環境部資源循環署",
-      "summary": "歲末年終大掃除，家裡櫃子是不是清出一疊疊只用過一次的紙袋與環保袋？丟掉可惜、留著又占空間，其實它們還有更好的去處！環境部資源循環署今年持續推動「袋袋箱傳－二手袋循環平台」，透過企業、地方政府、學校及民間團體共同參與，逐步擴大二手袋循環應用場域，目前已串聯超市、量販通路逾200處門市，以及國道6處服務區，並延伸至校園、社區及假日市集等生活場域。從日常買菜採買、學生領取制服、國道出遊到假日逛市集，二手好袋已悄悄融入民眾的食衣住行育樂，讓資源循環成為隨手可得的生活日常。",
-      "policy_keywords": [
-        "溫室氣體盤查登錄",
-        "資源循環",
-        "減塑與一次用產品"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14767",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/anutvn2g.qiy.png"
-    },
-    {
-      "news_id": "20261224142216",
-      "date": "2026-12-24",
-      "roc_date": "115-12-24",
-      "title": "翻轉一滴廢水、創造新價值！環境部將修法推動含銅廢水資源化",
-      "unit": "環境部水質保護司",
-      "summary": "為邁向2050淨零排放，環境部積極推動事業廢水綠色轉型，讓過去被視為污染源的「廢水」，變身為可再利用的「資源」。環境部先透過加嚴放流水銅管制限值，驅動廢水銅資源化，繼與桃園市政府環保局攜手輔導業者從廢水中回收銅後，近期更規劃修法，擴大引導高科技與金屬加工等五大產業投入「廢水煉銅」。以某印刷電路板廠為例，每年可從廢水中回收高達54公噸的銅，創造新臺幣2,180萬元的經濟效益，不僅使放流水銅濃度遠低於排放標準，每年更可減少3公噸的銅排入承受水體，展現顯著的環境效益。預估修法後將帶動9家印刷電路板廠採行銅資源化措施，創造至少1.09億元的經濟產值，達成河川變乾淨與產業賺綠金的雙贏局面。",
-      "policy_keywords": [
-        "淨零轉型",
-        "資源循環",
-        "水質保護"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14766",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/uupcfy2e.em0.jpg"
-    },
-    {
-      "news_id": "20261222095803",
-      "date": "2026-12-22",
-      "roc_date": "115-12-22",
-      "title": "跨域轉綠領薪資最高翻3倍！國環院攜手104揭密轉職地圖",
-      "unit": "環境部國家環境研究院",
-      "summary": "「數位與淨零」雙軸轉型時代來臨，全球產業面臨結構性變革，職場人士該如何突破薪資天花板、搶佔高薪先機？為協助人才精準佈局，環境部國家環境研究院（下稱國環院）攜手104人力銀行，邀請多位成功轉戰「綠領」的職場代表現身說法。國環院院長張順欽表示，與會專家一致指出，具備專業的「綠領能力證明或相關執照」，已成為跨領域轉職、強化競爭力，並成功叩關高薪行列的關鍵動能。",
-      "policy_keywords": [
-        "淨零轉型",
-        "廢棄物與環保犯罪",
-        "水質保護",
-        "環境教育與綠領人才",
-        "ESG與永續金融"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14753",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xscrzh3p.ifo.jpg"
     }
   ]
 }
