@@ -1,6 +1,7 @@
 {
   "seen_hashes": [
     "0cb051897be91de7",
+    "10f65ff2e39b1202",
     "19b74809076c5723",
     "24ac4a2da2f89af0",
     "490a7e44f28adbc1",
@@ -9,14 +10,18 @@
     "68c3495df5f1a90b",
     "766147d2d8deb028",
     "7c358ed2de393620",
+    "863a1e83e28e9fe4",
     "94ed3e5ba606669b",
     "96fcc2b46fcc8ce0",
     "a2676b9fb967eed2",
+    "af87223990ecaa1b",
     "b3b055192a960e5a",
     "bc01a6d8c01b6581",
+    "c43d0ac367e5945c",
     "cc9568d922bd52c3",
     "d02545b30417aa38",
     "d33a1f58ff1ecc52",
+    "d78954f0869199a5",
     "db4f5aaa836fe79b",
     "e4402a73fea7618e",
     "ebef7980b47e7dcf",
@@ -42,6 +47,36 @@
       "date": "",
       "title": "草案預告(請按下ENTER查看清單)",
       "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
+    },
+    {
+      "hash": "af87223990ecaa1b",
+      "date": "116年4月15",
+      "title": "環境部公告：訂定「燃料中生質碳比率檢測方法－液態閃爍計數器測定放射性同位素碳十四（14C）法（NIEA M506.00B）」，自116年4月15日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170474&log=detailLog"
+    },
+    {
+      "hash": "c43d0ac367e5945c",
+      "date": "116年4月15",
+      "title": "環境部公告：訂定「燃料中生質碳比率檢測方法－選擇性溶解法（NIEA M504.00B）」，自116年4月15日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170472&log=detailLog"
+    },
+    {
+      "hash": "d78954f0869199a5",
+      "date": "",
+      "title": "環境部令：修正「限制產品過度包裝檢驗收費標準」第1條條文",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170463&log=detailLog"
+    },
+    {
+      "hash": "863a1e83e28e9fe4",
+      "date": "",
+      "title": "環境部令：修正「限制產品過度包裝個案審查收費標準」第1條條文",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170462&log=detailLog"
+    },
+    {
+      "hash": "10f65ff2e39b1202",
+      "date": "",
+      "title": "環境部公告：預告「大型柴油車調修燃油控制系統或加裝空氣污染防制設備補助辦法」第7條及第11條附表1修正草案",
+      "url": "https://join.gov.tw/policies/gazette/metaId/170440"
     },
     {
       "hash": "f187b286d8e6a8d4",
@@ -72,39 +107,9 @@
       "date": "",
       "title": "環境部公告：修正「限制產品過度包裝」部分公告事項，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170314&log=detailLog"
-    },
-    {
-      "hash": "d33a1f58ff1ecc52",
-      "date": "",
-      "title": "修正「環境部補（捐）助民間團體、傳播媒體及學校經費處理注意事項」第5點，自即日生效",
-      "url": "https://oaout.moenv.gov.tw/law/NewsContent.aspx?id=44283"
-    },
-    {
-      "hash": "559d665366055ad7",
-      "date": "",
-      "title": "環境部公告：修正「鉛蓄電池回收清除處理費費率」，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170292&log=detailLog"
-    },
-    {
-      "hash": "94ed3e5ba606669b",
-      "date": "",
-      "title": "環境部公告：修正「購物用塑膠袋限制使用對象、實施方式及實施日期」，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170123&log=detailLog"
-    },
-    {
-      "hash": "19b74809076c5723",
-      "date": "",
-      "title": "環境部令：修正「應回收廢棄物回收清除處理補貼申請審核管理辦法」第2條條文及第13條附表",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170090&log=detailLog"
-    },
-    {
-      "hash": "0cb051897be91de7",
-      "date": "",
-      "title": "環境部公告：修正「限制含聚氯乙烯之平板包材、公告應回收容器及非平板類免洗餐具不得製造、輸入及販賣」公告事項第1項規定，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170063&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-30T15:41:38+08:00",
+  "updated_at": "2026-12-31T02:39:30+08:00",
   "record_count": 13
 }
