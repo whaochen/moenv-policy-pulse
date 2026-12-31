@@ -49,18 +49,6 @@
       "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
     },
     {
-      "hash": "af87223990ecaa1b",
-      "date": "116年4月15",
-      "title": "環境部公告：訂定「燃料中生質碳比率檢測方法－液態閃爍計數器測定放射性同位素碳十四（14C）法（NIEA M506.00B）」，自116年4月15日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170474&log=detailLog"
-    },
-    {
-      "hash": "c43d0ac367e5945c",
-      "date": "116年4月15",
-      "title": "環境部公告：訂定「燃料中生質碳比率檢測方法－選擇性溶解法（NIEA M504.00B）」，自116年4月15日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170472&log=detailLog"
-    },
-    {
       "hash": "d78954f0869199a5",
       "date": "",
       "title": "環境部令：修正「限制產品過度包裝檢驗收費標準」第1條條文",
@@ -107,9 +95,21 @@
       "date": "",
       "title": "環境部公告：修正「限制產品過度包裝」部分公告事項，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170314&log=detailLog"
+    },
+    {
+      "hash": "d33a1f58ff1ecc52",
+      "date": "",
+      "title": "修正「環境部補（捐）助民間團體、傳播媒體及學校經費處理注意事項」第5點，自即日生效",
+      "url": "https://oaout.moenv.gov.tw/law/NewsContent.aspx?id=44283"
+    },
+    {
+      "hash": "559d665366055ad7",
+      "date": "",
+      "title": "環境部公告：修正「鉛蓄電池回收清除處理費費率」，自即日生效",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170292&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-31T02:39:30+08:00",
+  "updated_at": "2026-12-31T15:45:02+08:00",
   "record_count": 13
 }
