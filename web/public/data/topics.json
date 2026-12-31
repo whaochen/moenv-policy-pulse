@@ -11,8 +11,8 @@
       "碳費申報"
     ],
     "total_count": 103,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 8,
+    "last_30_days_count": 5,
+    "prev_30_days_count": 10,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -520,8 +520,8 @@
       "碳權"
     ],
     "total_count": 111,
-    "last_30_days_count": 4,
-    "prev_30_days_count": 9,
+    "last_30_days_count": 3,
+    "prev_30_days_count": 10,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -782,9 +782,9 @@
       "範疇三",
       "GHG"
     ],
-    "total_count": 453,
-    "last_30_days_count": 14,
-    "prev_30_days_count": 7,
+    "total_count": 454,
+    "last_30_days_count": 13,
+    "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 1,
       "2002": 4,
@@ -811,9 +811,26 @@
       "2023": 32,
       "2024": 36,
       "2025": 28,
-      "2026": 43
+      "2026": 44
     },
     "latest_news": [
+      {
+        "news_id": "20261231160957",
+        "date": "2026-12-31",
+        "roc_date": "115-12-31",
+        "title": "「袋袋箱傳」前進迪化街、臺南年貨大街　邀企業募好袋",
+        "unit": "環境部資源循環署",
+        "summary": "迎接農曆春節年貨採買旺季，環境部資源循環署推動的「袋袋箱傳」將與地方政府合作前進臺北市迪化街及臺南市年貨大街，初步規劃每日分別提供5,000個及2,000個二手袋，連同建國假日花市，三處同時開放時，年節前採買單日供袋目標達1.3萬個。今（115）年「袋袋箱傳」已完成逾33萬個二手袋媒合配送，循環署邀請更多企業及機關團體響應歲末募袋，共同支持年節採買減塑。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14808",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ly5csjc.lvb.png"
+      },
       {
         "news_id": "20261228155409",
         "date": "2026-12-28",
@@ -989,31 +1006,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14672",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/suosasj3.txw.jpg"
-      },
-      {
-        "news_id": "20261204153905",
-        "date": "2026-12-04",
-        "roc_date": "115-12-04",
-        "title": "國家永續新行動 環境部攜手金融業扮演火車頭 接軌COP31氣候治理 共推國土綠蔭與永續協作新方案",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（4）日舉辦「COP31 後綠色金融座談會：國土綠蔭氣候調適與金融新契機」，環境部彭啓明部長指出，COP31 全球氣候治理已從設定目標走向落實行動，臺灣以碳市場、循環經濟與 AI 減碳韌性三大主軸加速落實，環境部力邀金融業運用資金與通路影響力，在國家永續行動中扮演引領產業轉型的「火車頭」。",
-        "policy_keywords": [
-          "碳費徵收",
-          "自主減量計畫",
-          "碳定價與ETS",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境教育與綠領人才",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14638",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ig4hlg41.r1t.JPG"
       }
     ]
   },
@@ -1031,8 +1023,8 @@
       "低碳"
     ],
     "total_count": 972,
-    "last_30_days_count": 20,
-    "prev_30_days_count": 26,
+    "last_30_days_count": 19,
+    "prev_30_days_count": 27,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1265,8 +1257,8 @@
       "國土綠蔭"
     ],
     "total_count": 777,
-    "last_30_days_count": 21,
-    "prev_30_days_count": 33,
+    "last_30_days_count": 19,
+    "prev_30_days_count": 35,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1498,8 +1490,8 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1619,
-    "last_30_days_count": 21,
+    "total_count": 1620,
+    "last_30_days_count": 22,
     "prev_30_days_count": 25,
     "yearly_counts": {
       "2001": 13,
@@ -1527,9 +1519,26 @@
       "2023": 92,
       "2024": 110,
       "2025": 128,
-      "2026": 214
+      "2026": 215
     },
     "latest_news": [
+      {
+        "news_id": "20261231160957",
+        "date": "2026-12-31",
+        "roc_date": "115-12-31",
+        "title": "「袋袋箱傳」前進迪化街、臺南年貨大街　邀企業募好袋",
+        "unit": "環境部資源循環署",
+        "summary": "迎接農曆春節年貨採買旺季，環境部資源循環署推動的「袋袋箱傳」將與地方政府合作前進臺北市迪化街及臺南市年貨大街，初步規劃每日分別提供5,000個及2,000個二手袋，連同建國假日花市，三處同時開放時，年節前採買單日供袋目標達1.3萬個。今（115）年「袋袋箱傳」已完成逾33萬個二手袋媒合配送，循環署邀請更多企業及機關團體響應歲末募袋，共同支持年節採買減塑。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14808",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ly5csjc.lvb.png"
+      },
       {
         "news_id": "20261230170221",
         "date": "2026-12-30",
@@ -1690,24 +1699,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14721",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/qgqdptfj.4op.png"
-      },
-      {
-        "news_id": "20261214174213",
-        "date": "2026-12-14",
-        "roc_date": "115-12-14",
-        "title": "環境部攜手縣市完備116年全面禁止廚餘養豬配套措施",
-        "unit": "環境部環境管理署",
-        "summary": "因應116年起全面禁止廚餘養豬政策，環境部於今(14)日下午召開「116年廚餘全面禁止養豬廚餘清理費用及流向管控會議」，由沈志修常務次長主持，邀集各縣市環保機關及公有大型焚化廠等單位共同研商廚餘去化、清理價格合理性與流向管控措施。環境部表示，目前部分縣市已訂有公有再利用設施之事業廚餘收費標準，相關價格均已公開供民眾及業者參考；針對尚未訂定收費標準之縣市，環境部已請各縣市加速訂定對外收費標準，以協助事業廚餘去化並維持市場價格透明合理。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "環境執法與稽查",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
-        "source_url_status": "",
-        "attach_url": ""
       }
     ]
   },
@@ -1725,8 +1716,8 @@
       "袋袋箱傳",
       "包裝減量"
     ],
-    "total_count": 298,
-    "last_30_days_count": 6,
+    "total_count": 299,
+    "last_30_days_count": 7,
     "prev_30_days_count": 7,
     "yearly_counts": {
       "2001": 3,
@@ -1754,9 +1745,26 @@
       "2023": 21,
       "2024": 20,
       "2025": 14,
-      "2026": 69
+      "2026": 70
     },
     "latest_news": [
+      {
+        "news_id": "20261231160957",
+        "date": "2026-12-31",
+        "roc_date": "115-12-31",
+        "title": "「袋袋箱傳」前進迪化街、臺南年貨大街　邀企業募好袋",
+        "unit": "環境部資源循環署",
+        "summary": "迎接農曆春節年貨採買旺季，環境部資源循環署推動的「袋袋箱傳」將與地方政府合作前進臺北市迪化街及臺南市年貨大街，初步規劃每日分別提供5,000個及2,000個二手袋，連同建國假日花市，三處同時開放時，年節前採買單日供袋目標達1.3萬個。今（115）年「袋袋箱傳」已完成逾33萬個二手袋媒合配送，循環署邀請更多企業及機關團體響應歲末募袋，共同支持年節採買減塑。",
+        "policy_keywords": [
+          "溫室氣體盤查登錄",
+          "資源循環",
+          "減塑與一次用產品"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14808",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ly5csjc.lvb.png"
+      },
       {
         "news_id": "20261224144104",
         "date": "2026-12-24",
@@ -1920,26 +1928,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14563",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5uqugewy.unq.jpg"
-      },
-      {
-        "news_id": "20261119192059",
-        "date": "2026-11-19",
-        "roc_date": "115-11-19",
-        "title": "環境部舉辦 COP31 青年論壇 串聯國小雨水花園、高中淨零對話到大專海外圓夢 許下 2050 世代約定",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今 (19) 日舉辦「COP31 氣候脈動．臺灣同行」線上論壇，以「氣候世代的接力賽：臺灣青世代的氣候韌性與圓夢行動」為題，串聯從小學、高中到大專海外實踐的完整拼圖，展現臺灣由校園扎根、生活自覺到走向世界的跨世代氣候行動力。",
-        "policy_keywords": [
-          "碳定價與ETS",
-          "淨零轉型",
-          "氣候變遷與調適",
-          "減塑與一次用產品",
-          "環境教育與綠領人才",
-          "國際環境合作"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14529",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/etwzlyvf.1p3.jpg"
       }
     ]
   },
@@ -2180,8 +2168,8 @@
       "空污費",
       "移動污染源"
     ],
-    "total_count": 1585,
-    "last_30_days_count": 8,
+    "total_count": 1586,
+    "last_30_days_count": 9,
     "prev_30_days_count": 10,
     "yearly_counts": {
       "2001": 36,
@@ -2209,9 +2197,24 @@
       "2023": 69,
       "2024": 84,
       "2025": 59,
-      "2026": 53
+      "2026": 54
     },
     "latest_news": [
+      {
+        "news_id": "20261231171252",
+        "date": "2026-12-31",
+        "roc_date": "115-12-31",
+        "title": "元旦冷氣團挾帶境外污染影響空品 2日逐漸好轉",
+        "unit": "環境部大氣環境司",
+        "summary": "環境部依據最新觀測資料、氣象模式及空氣品質模式模擬結果，今(31)日中國山東半島至上海一帶出現霾害現象，PM2.5濃度偏高，研判明(1)日清晨起大陸冷氣團挾帶境外污染南下，臺灣及離島地區空氣品質指標(AQI)多為橘色提醒等級，氣溫亦明顯下降。預估2日境外影響逐漸趨緩，2日午後中部以北AQI可望好轉為良好至普通等級，南部地區位於下風處，風速較弱，空氣品質介於普通至橘色提醒等級，請民眾留意空氣品質變化。",
+        "policy_keywords": [
+          "空氣品質"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14811",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l3oprom4.03i.jpg"
+      },
       {
         "news_id": "20261230171048",
         "date": "2026-12-30",
@@ -2368,26 +2371,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14603",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/wszdhzqe.ap0.jpg"
-      },
-      {
-        "news_id": "20261123193317",
-        "date": "2026-11-23",
-        "roc_date": "115-11-23",
-        "title": "環境部表揚空品淨化區優良認養單位，凝聚公私協力，共同推動國土綠蔭！",
-        "unit": "環境部氣候變遷署",
-        "summary": "環境部今（23）日舉辦「國土綠蔭氣候調適計畫暨推動木質資源循環」說明會及「115年度空氣品質淨化區優良認養單位頒獎典禮」，由部長彭啓明主持，邀集地方環保局、評審委員及認養單位等線上線下共226人與會，聚焦都市林政策、樹木養護及木質資源循環等議題。環境部期盼以既有空品淨化區為基礎，串聯地方政府、企業與社區資源，將單點綠地擴展為兼具降溫、生態與休憩功能的綠色網絡，強化城市氣候韌性。",
-        "policy_keywords": [
-          "淨零轉型",
-          "氣候變遷與調適",
-          "資源循環",
-          "空氣品質",
-          "環境教育與綠領人才",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14564",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kaozbqmp.si4.jpg"
       }
     ]
   },
@@ -2406,8 +2389,8 @@
       "污水"
     ],
     "total_count": 2425,
-    "last_30_days_count": 15,
-    "prev_30_days_count": 8,
+    "last_30_days_count": 14,
+    "prev_30_days_count": 9,
     "yearly_counts": {
       "2001": 30,
       "2002": 53,
@@ -2629,8 +2612,8 @@
       "污染場址"
     ],
     "total_count": 493,
-    "last_30_days_count": 2,
-    "prev_30_days_count": 2,
+    "last_30_days_count": 1,
+    "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 2,
       "2002": 17,

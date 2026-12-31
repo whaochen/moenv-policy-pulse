@@ -1,12 +1,12 @@
 {
-  "total_news": 11575,
-  "total_relation_edges": 56570,
+  "total_news": 11577,
+  "total_relation_edges": 56581,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-30",
-  "updated_at": "2026-12-30T18:48:05+08:00",
-  "dataset_version": "d919f7a91e7a1c79",
-  "dataset_sha256": "d919f7a91e7a1c79936b081f9030297f793762a32cc20e4094e60982b39bf5d8",
+  "date_end": "2026-12-31",
+  "updated_at": "2026-12-31T18:59:44+08:00",
+  "dataset_version": "3609f7d8ef1dd1de",
+  "dataset_sha256": "3609f7d8ef1dd1de8cec4cda7334dc98dcf1d2e32a7c171b7ac70397793468f9",
   "topic_count": 20,
   "years": [
     "2001",
@@ -36,11 +36,43 @@
     "2025",
     "2026"
   ],
-  "last_30_days_count": 55,
-  "prev_30_days_count": 68,
-  "last_30_days_delta": -13,
-  "last_30_days_pct": -19.1,
+  "last_30_days_count": 54,
+  "prev_30_days_count": 70,
+  "last_30_days_delta": -16,
+  "last_30_days_pct": -22.9,
   "latest_news": [
+    {
+      "news_id": "20261231171252",
+      "date": "2026-12-31",
+      "roc_date": "115-12-31",
+      "title": "元旦冷氣團挾帶境外污染影響空品 2日逐漸好轉",
+      "unit": "環境部大氣環境司",
+      "summary": "環境部依據最新觀測資料、氣象模式及空氣品質模式模擬結果，今(31)日中國山東半島至上海一帶出現霾害現象，PM2.5濃度偏高，研判明(1)日清晨起大陸冷氣團挾帶境外污染南下，臺灣及離島地區空氣品質指標(AQI)多為橘色提醒等級，氣溫亦明顯下降。預估2日境外影響逐漸趨緩，2日午後中部以北AQI可望好轉為良好至普通等級，南部地區位於下風處，風速較弱，空氣品質介於普通至橘色提醒等級，請民眾留意空氣品質變化。",
+      "policy_keywords": [
+        "空氣品質"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14811",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/l3oprom4.03i.jpg"
+    },
+    {
+      "news_id": "20261231160957",
+      "date": "2026-12-31",
+      "roc_date": "115-12-31",
+      "title": "「袋袋箱傳」前進迪化街、臺南年貨大街　邀企業募好袋",
+      "unit": "環境部資源循環署",
+      "summary": "迎接農曆春節年貨採買旺季，環境部資源循環署推動的「袋袋箱傳」將與地方政府合作前進臺北市迪化街及臺南市年貨大街，初步規劃每日分別提供5,000個及2,000個二手袋，連同建國假日花市，三處同時開放時，年節前採買單日供袋目標達1.3萬個。今（115）年「袋袋箱傳」已完成逾33萬個二手袋媒合配送，循環署邀請更多企業及機關團體響應歲末募袋，共同支持年節採買減塑。",
+      "policy_keywords": [
+        "溫室氣體盤查登錄",
+        "資源循環",
+        "減塑與一次用產品"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14808",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ly5csjc.lvb.png"
+    },
     {
       "news_id": "20261230171048",
       "date": "2026-12-30",
@@ -179,40 +211,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14775",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/phft0cqf.km1.jpg"
-    },
-    {
-      "news_id": "20261224163710",
-      "date": "2026-12-24",
-      "roc_date": "115-12-24",
-      "title": "因應116年廚餘養豬政策調整 環境部啟動多元去化與配套措施",
-      "unit": "環境部環境管理署",
-      "summary": "因應廚餘養豬政策調整，環境部持續盤點全國廚餘產生量變化及各縣市再利用設施量能盤點情形，並輔導量能不足之縣市優先運用民間再利用機構量能，再輔以焚化妥善處理，同時結合跨部會源頭減量、清理價格透明化，降低源頭廚餘產生量並防範價格哄抬。",
-      "policy_keywords": [
-        "氣候變遷與調適",
-        "資源循環",
-        "廢棄物與環保犯罪",
-        "環境執法與稽查",
-        "生質能與再生能源"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14770",
-      "source_url_status": "",
-      "attach_url": ""
-    },
-    {
-      "news_id": "20261224163100",
-      "date": "2026-12-24",
-      "roc_date": "115-12-24",
-      "title": "寒流挾帶境外污染影響臺灣空品 29日好轉",
-      "unit": "環境部大氣環境司",
-      "summary": "環境部依據最新觀測資料、中央氣象署氣象模式及空氣品質模式模擬結果，今(24)日中國河北至山東半島一帶出現霾害現象，PM2.5濃度偏高，研判明(25)日午後起境外污染物將伴隨寒流南下，臺灣及離島地區空氣品質指標(AQI)多為橘色提醒等級，氣溫亦明顯下降。預估28日境外影響趨緩，29日中部以北可望回升為普通至良好等級，南部地區則介於普通至橘色提醒等級。環境部已於今（24）日14時邀集地方環保局召開下週空品展望會議，提前因應境外污染影響，請民眾留意空氣品質變化。",
-      "policy_keywords": [
-        "空氣品質"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14768",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/yf5ikhzs.5cs.png"
     }
   ]
 }

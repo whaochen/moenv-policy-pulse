@@ -37,27 +37,27 @@
       "name": "氣候與碳定價",
       "kind": "group",
       "category": "氣候與碳定價",
-      "value": 2464,
-      "last30": 69,
-      "delta30": -17
+      "value": 2465,
+      "last30": 62,
+      "delta30": -32
     },
     {
       "id": "group:circular",
       "name": "資源循環與廢棄物",
       "kind": "group",
       "category": "資源循環與廢棄物",
-      "value": 4767,
-      "last30": 51,
-      "delta30": 1
+      "value": 4769,
+      "last30": 53,
+      "delta30": 3
     },
     {
       "id": "group:pollution",
       "name": "污染防制",
       "kind": "group",
       "category": "污染防制",
-      "value": 5138,
-      "last30": 36,
-      "delta30": 10
+      "value": 5139,
+      "last30": 35,
+      "delta30": 7
     },
     {
       "id": "group:governance",
@@ -85,9 +85,9 @@
       "category": "氣候與碳定價",
       "description": "碳費申報、費率、徵收、收費制度與企業因應。",
       "value": 103,
-      "last30": 7,
-      "delta30": -1,
-      "pct30": -12.5,
+      "last30": 5,
+      "delta30": -5,
+      "pct30": -50.0,
       "url": "/topics/carbon_fee"
     },
     {
@@ -111,9 +111,9 @@
       "category": "氣候與碳定價",
       "description": "碳定價、排放交易、碳市場、碳權與國際接軌。",
       "value": 111,
-      "last30": 4,
-      "delta30": -5,
-      "pct30": -55.6,
+      "last30": 3,
+      "delta30": -7,
+      "pct30": -70.0,
       "url": "/topics/carbon_pricing_ets"
     },
     {
@@ -123,10 +123,10 @@
       "kind": "topic",
       "category": "氣候與碳定價",
       "description": "溫室氣體盤查、登錄、排放清冊與範疇三係數。",
-      "value": 453,
-      "last30": 14,
-      "delta30": 7,
-      "pct30": 100.0,
+      "value": 454,
+      "last30": 13,
+      "delta30": 4,
+      "pct30": 44.4,
       "url": "/topics/ghg_inventory"
     },
     {
@@ -137,9 +137,9 @@
       "category": "氣候與碳定價",
       "description": "2050 淨零、減碳路徑、綠色轉型與企業競爭力。",
       "value": 972,
-      "last30": 20,
-      "delta30": -6,
-      "pct30": -23.1,
+      "last30": 19,
+      "delta30": -8,
+      "pct30": -29.6,
       "url": "/topics/net_zero_transition"
     },
     {
@@ -150,9 +150,9 @@
       "category": "氣候與碳定價",
       "description": "氣候變遷、高溫、熱浪、韌性城市與調適政策。",
       "value": 777,
-      "last30": 21,
-      "delta30": -12,
-      "pct30": -36.4,
+      "last30": 19,
+      "delta30": -16,
+      "pct30": -45.7,
       "url": "/topics/climate_adaptation"
     },
     {
@@ -162,10 +162,10 @@
       "kind": "topic",
       "category": "資源循環與廢棄物",
       "description": "資源循環、資源回收、再利用與循環經濟政策。",
-      "value": 1619,
-      "last30": 21,
-      "delta30": -4,
-      "pct30": -16.0,
+      "value": 1620,
+      "last30": 22,
+      "delta30": -3,
+      "pct30": -12.0,
       "url": "/topics/resource_circulation"
     },
     {
@@ -175,10 +175,10 @@
       "kind": "topic",
       "category": "資源循環與廢棄物",
       "description": "減塑、一次用產品、塑膠袋、免洗餐具與循環容器。",
-      "value": 298,
-      "last30": 6,
-      "delta30": -1,
-      "pct30": -14.3,
+      "value": 299,
+      "last30": 7,
+      "delta30": 0,
+      "pct30": 0.0,
       "url": "/topics/plastic_reduction"
     },
     {
@@ -201,10 +201,10 @@
       "kind": "topic",
       "category": "污染防制",
       "description": "空污、PM2.5、臭氧、空污費、移動污染源與空氣品質管理。",
-      "value": 1585,
-      "last30": 8,
-      "delta30": -2,
-      "pct30": -20.0,
+      "value": 1586,
+      "last30": 9,
+      "delta30": -1,
+      "pct30": -10.0,
       "url": "/topics/air_quality"
     },
     {
@@ -215,9 +215,9 @@
       "category": "污染防制",
       "description": "水污染防治、河川污染、飲用水、放流水與水質監測。",
       "value": 2425,
-      "last30": 15,
-      "delta30": 7,
-      "pct30": 87.5,
+      "last30": 14,
+      "delta30": 5,
+      "pct30": 55.6,
       "url": "/topics/water_quality"
     },
     {
@@ -228,9 +228,9 @@
       "category": "污染防制",
       "description": "土壤污染、地下水污染、農地污染與場址整治。",
       "value": 493,
-      "last30": 2,
-      "delta30": 0,
-      "pct30": 0.0,
+      "last30": 1,
+      "delta30": -2,
+      "pct30": -66.7,
       "url": "/topics/soil_groundwater"
     },
     {
@@ -372,9 +372,9 @@
       "name": "資源循環雙法",
       "kind": "cluster",
       "category": "資源循環與廢棄物",
-      "value": 408,
-      "last30": 8,
-      "delta30": 8,
+      "value": 409,
+      "last30": 9,
+      "delta30": 9,
       "url": "/news?q=循環雙法"
     },
     {
@@ -392,9 +392,9 @@
       "name": "一次用減塑／袋袋箱傳",
       "kind": "cluster",
       "category": "資源循環與廢棄物",
-      "value": 110,
-      "last30": 4,
-      "delta30": 4,
+      "value": 111,
+      "last30": 5,
+      "delta30": 5,
       "url": "/news?q=袋袋箱傳"
     },
     {
@@ -590,7 +590,7 @@
     {
       "source": "topic:resource_circulation",
       "target": "topic:waste_crime",
-      "weight": 2101.1,
+      "weight": 2100.8,
       "cooccurrence": 892,
       "kind": "semantic"
     },
@@ -646,7 +646,7 @@
     {
       "source": "topic:climate_adaptation",
       "target": "topic:ghg_inventory",
-      "weight": 469.9,
+      "weight": 470.0,
       "cooccurrence": 204,
       "kind": "semantic"
     },
@@ -681,7 +681,7 @@
     {
       "source": "topic:bioenergy",
       "target": "topic:resource_circulation",
-      "weight": 341.7,
+      "weight": 341.6,
       "cooccurrence": 157,
       "kind": "semantic"
     },
@@ -702,8 +702,8 @@
     {
       "source": "topic:plastic_reduction",
       "target": "topic:resource_circulation",
-      "weight": 313.6,
-      "cooccurrence": 145,
+      "weight": 315.3,
+      "cooccurrence": 146,
       "kind": "semantic"
     },
     {
@@ -723,7 +723,7 @@
     {
       "source": "topic:air_quality",
       "target": "topic:waste_crime",
-      "weight": 274.0,
+      "weight": 274.1,
       "cooccurrence": 115,
       "kind": "semantic"
     },
@@ -758,21 +758,21 @@
     {
       "source": "topic:plastic_reduction",
       "target": "topic:waste_crime",
-      "weight": 200.5,
+      "weight": 200.6,
       "cooccurrence": 85,
       "kind": "semantic"
     },
     {
       "source": "topic:climate_adaptation",
       "target": "topic:resource_circulation",
-      "weight": 196.5,
+      "weight": 196.6,
       "cooccurrence": 91,
       "kind": "semantic"
     },
     {
       "source": "topic:net_zero_transition",
       "target": "topic:waste_crime",
-      "weight": 184.1,
+      "weight": 184.0,
       "cooccurrence": 82,
       "kind": "semantic"
     },
@@ -807,7 +807,7 @@
     {
       "source": "topic:international_cooperation",
       "target": "topic:waste_crime",
-      "weight": 167.4,
+      "weight": 167.3,
       "cooccurrence": 80,
       "kind": "semantic"
     },
@@ -842,7 +842,7 @@
     {
       "source": "topic:bioenergy",
       "target": "topic:net_zero_transition",
-      "weight": 133.0,
+      "weight": 132.9,
       "cooccurrence": 71,
       "kind": "semantic"
     },
