@@ -1,9 +1,11 @@
 {
   "seen_hashes": [
+    "0b8ea09b49b76451",
     "0cb051897be91de7",
     "10f65ff2e39b1202",
     "19b74809076c5723",
     "24ac4a2da2f89af0",
+    "43e894088d95a0dd",
     "490a7e44f28adbc1",
     "5556be9ca22f2149",
     "559d665366055ad7",
@@ -47,6 +49,18 @@
       "date": "",
       "title": "草案預告(請按下ENTER查看清單)",
       "url": "https://oaout.moenv.gov.tw/law/index.aspx?LawType=12"
+    },
+    {
+      "hash": "0b8ea09b49b76451",
+      "date": "",
+      "title": "環境部令：修正「鋼鐵業集塵灰高溫冶煉設施戴奧辛管制及排放標準」，名稱並修正為「鋼鐵業集塵灰高溫冶煉設施空氣污染物管制及排放標準」",
+      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170512&log=detailLog"
+    },
+    {
+      "hash": "43e894088d95a0dd",
+      "date": "",
+      "title": "環境部公告：預告「應回收廢棄物責任業者管理辦法」修正草案",
+      "url": "https://join.gov.tw/policies/gazette/metaId/170502"
     },
     {
       "hash": "d78954f0869199a5",
@@ -95,21 +109,9 @@
       "date": "",
       "title": "環境部公告：修正「限制產品過度包裝」部分公告事項，自即日生效",
       "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170314&log=detailLog"
-    },
-    {
-      "hash": "d33a1f58ff1ecc52",
-      "date": "",
-      "title": "修正「環境部補（捐）助民間團體、傳播媒體及學校經費處理注意事項」第5點，自即日生效",
-      "url": "https://oaout.moenv.gov.tw/law/NewsContent.aspx?id=44283"
-    },
-    {
-      "hash": "559d665366055ad7",
-      "date": "",
-      "title": "環境部公告：修正「鉛蓄電池回收清除處理費費率」，自即日生效",
-      "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170292&log=detailLog"
     }
   ],
   "target_id": "T1-09-moenv-law",
-  "updated_at": "2026-12-31T15:45:02+08:00",
+  "updated_at": "2027-01-01T02:56:45+08:00",
   "record_count": 13
 }
