@@ -1,12 +1,12 @@
 {
-  "total_news": 11579,
-  "total_relation_edges": 56590,
+  "total_news": 11580,
+  "total_relation_edges": 56595,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
   "date_end": "2027-01-01",
-  "updated_at": "2027-01-01T19:09:08+08:00",
-  "dataset_version": "6a9f0e53e1a31eb5",
-  "dataset_sha256": "6a9f0e53e1a31eb526b7e6accb515ebe088ecdb4a20de9d20b409d9f52a852b3",
+  "updated_at": "2027-01-02T04:55:05+08:00",
+  "dataset_version": "b1c183999ced0c8e",
+  "dataset_sha256": "b1c183999ced0c8e7f9321f7e76eefd04bfa34220826a3081c43bb251cf5fd4e",
   "topic_count": 20,
   "years": [
     "2001",
@@ -37,11 +37,28 @@
     "2026",
     "2027"
   ],
-  "last_30_days_count": 55,
+  "last_30_days_count": 56,
   "prev_30_days_count": 66,
-  "last_30_days_delta": -11,
-  "last_30_days_pct": -16.7,
+  "last_30_days_delta": -10,
+  "last_30_days_pct": -15.2,
   "latest_news": [
+    {
+      "news_id": "20270101181159",
+      "date": "2027-01-01",
+      "roc_date": "116-01-01",
+      "title": "防疫沒有假期！廚餘養豬禁令首日，環境部凌晨出擊查獲3家養豬場違規",
+      "unit": "環境部環境管理署",
+      "summary": "迎接新的一年，臺灣的廚餘處理也迎來重要轉折！今(1)日起，全面禁止廚餘養豬政策正式上路，為落實新制及杜絕防疫破口，環境部攜手農業部及地方政府機關，自今日起展開為期3天的聯合稽查行動，首日即查獲3家養豬場違反飼料管理法及廢棄物清理法規定，現場依法告發。",
+      "policy_keywords": [
+        "廢棄物與環保犯罪",
+        "環境執法與稽查",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14815",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/0mysjxmt.f1a.jpg"
+    },
     {
       "news_id": "20270101174016",
       "date": "2027-01-01",
@@ -191,26 +208,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14791",
       "source_url_status": "",
       "attach_url": ""
-    },
-    {
-      "news_id": "20261228155409",
-      "date": "2026-12-28",
-      "roc_date": "115-12-28",
-      "title": "讓永續有行動、有實績、有信任－環境部舉辦「企業使用永續獎項與永續標章反漂綠指引」發布記者會",
-      "unit": "環境部氣候變遷署",
-      "summary": "呼應 COP31「從承諾到行動」（From Commitments to Action）的精神，企業除應將永續承諾轉化為具體行動，更應透過真實、透明且具公信力的資訊揭露，讓永續成果獲得社會信任。環境部今（28）日舉辦「企業使用永續獎項與永續標章反漂綠指引」發布記者會，旨在協助企業正確使用永續獎項及永續標章，建立資訊揭露及自我檢核機制，避免不當或誤導性的永續宣稱。",
-      "policy_keywords": [
-        "溫室氣體盤查登錄",
-        "淨零轉型",
-        "氣候變遷與調適",
-        "環境教育與綠領人才",
-        "國際環境合作",
-        "ESG與永續金融"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14778",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/y3v01ww4.tkv.jpg"
     }
   ]
 }

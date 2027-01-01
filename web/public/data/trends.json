@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:09:08+08:00",
+  "updated_at": "2027-01-02T04:55:05+08:00",
   "yearly_totals": [
     {
       "year": "2001",
@@ -107,7 +107,7 @@
     },
     {
       "year": "2027",
-      "count": 2
+      "count": 3
     }
   ],
   "topic_yearly_matrix": {
@@ -444,7 +444,7 @@
           82,
           107,
           111,
-          2
+          3
         ]
       },
       {
@@ -750,7 +750,7 @@
           44,
           56,
           55,
-          2
+          3
         ]
       },
       {
@@ -818,7 +818,7 @@
           21,
           43,
           45,
-          2
+          3
         ]
       }
     ]
@@ -828,10 +828,10 @@
     "window_end": "2027-01-01",
     "prev_start": "2026-11-03",
     "prev_end": "2026-12-02",
-    "current_total": 55,
+    "current_total": 56,
     "previous_total": 66,
-    "delta": -11,
-    "pct_change": -16.7,
+    "delta": -10,
+    "pct_change": -15.2,
     "topics": [
       {
         "slug": "resource_circulation",
@@ -864,10 +864,10 @@
         "slug": "waste_crime",
         "title": "廢棄物與環保犯罪",
         "group": "資源循環與廢棄物",
-        "current": 16,
+        "current": 17,
         "previous": 8,
-        "delta": 8,
-        "pct_change": 100.0
+        "delta": 9,
+        "pct_change": 112.5
       },
       {
         "slug": "environmental_education",
@@ -900,10 +900,10 @@
         "slug": "bioenergy",
         "title": "生質能與再生能源",
         "group": "資源循環與廢棄物",
-        "current": 12,
+        "current": 13,
         "previous": 9,
-        "delta": 3,
-        "pct_change": 33.3
+        "delta": 4,
+        "pct_change": 44.4
       },
       {
         "slug": "chemical_management",
@@ -933,6 +933,15 @@
         "pct_change": -58.3
       },
       {
+        "slug": "enforcement",
+        "title": "環境執法與稽查",
+        "group": "治理與制度",
+        "current": 9,
+        "previous": 3,
+        "delta": 6,
+        "pct_change": 200.0
+      },
+      {
         "slug": "air_quality",
         "title": "空氣品質",
         "group": "污染防制",
@@ -940,15 +949,6 @@
         "previous": 10,
         "delta": -1,
         "pct_change": -10.0
-      },
-      {
-        "slug": "enforcement",
-        "title": "環境執法與稽查",
-        "group": "治理與制度",
-        "current": 8,
-        "previous": 3,
-        "delta": 5,
-        "pct_change": 166.7
       },
       {
         "slug": "plastic_reduction",
@@ -1053,7 +1053,7 @@
       {
         "week_start": "2026-12-26",
         "week_end": "2027-01-01",
-        "count": 12
+        "count": 13
       }
     ]
   },
@@ -1069,7 +1069,7 @@
       },
       {
         "unit": "環境部環境管理署",
-        "count": 102
+        "count": 103
       },
       {
         "unit": "環境部國家環境研究院",
@@ -1155,7 +1155,7 @@
       },
       {
         "unit": "環境部環境管理署",
-        "count": 360
+        "count": 361
       },
       {
         "unit": "行政院環境保護署環管處",

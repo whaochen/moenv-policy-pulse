@@ -46,9 +46,9 @@
       "name": "資源循環與廢棄物",
       "kind": "group",
       "category": "資源循環與廢棄物",
-      "value": 4774,
-      "last30": 58,
-      "delta30": 10
+      "value": 4776,
+      "last30": 60,
+      "delta30": 12
     },
     {
       "id": "group:pollution",
@@ -64,9 +64,9 @@
       "name": "治理與制度",
       "kind": "group",
       "category": "治理與制度",
-      "value": 2855,
-      "last30": 29,
-      "delta30": -4
+      "value": 2856,
+      "last30": 30,
+      "delta30": -3
     },
     {
       "id": "group:society",
@@ -188,10 +188,10 @@
       "kind": "topic",
       "category": "資源循環與廢棄物",
       "description": "廢棄物清理、非法棄置、掩埋、清運與環保犯罪查緝。",
-      "value": 2432,
-      "last30": 16,
-      "delta30": 8,
-      "pct30": 100.0,
+      "value": 2433,
+      "last30": 17,
+      "delta30": 9,
+      "pct30": 112.5,
       "url": "/topics/waste_crime"
     },
     {
@@ -305,10 +305,10 @@
       "kind": "topic",
       "category": "治理與制度",
       "description": "稽查、督察、裁罰、罰鍰、違規與檢警環合作。",
-      "value": 1867,
-      "last30": 8,
-      "delta30": 5,
-      "pct30": 166.7,
+      "value": 1868,
+      "last30": 9,
+      "delta30": 6,
+      "pct30": 200.0,
       "url": "/topics/enforcement"
     },
     {
@@ -331,10 +331,10 @@
       "kind": "topic",
       "category": "資源循環與廢棄物",
       "description": "沼氣、生質能、綠能、廚餘能源化與廢棄物發電。",
-      "value": 422,
-      "last30": 12,
-      "delta30": 3,
-      "pct30": 33.3,
+      "value": 423,
+      "last30": 13,
+      "delta30": 4,
+      "pct30": 44.4,
       "url": "/topics/bioenergy"
     },
     {
@@ -590,15 +590,15 @@
     {
       "source": "topic:resource_circulation",
       "target": "topic:waste_crime",
-      "weight": 2102.7,
+      "weight": 2102.8,
       "cooccurrence": 893,
       "kind": "semantic"
     },
     {
       "source": "topic:enforcement",
       "target": "topic:waste_crime",
-      "weight": 1602.1,
-      "cooccurrence": 718,
+      "weight": 1603.7,
+      "cooccurrence": 719,
       "kind": "semantic"
     },
     {
@@ -632,14 +632,14 @@
     {
       "source": "topic:air_quality",
       "target": "topic:enforcement",
-      "weight": 599.2,
+      "weight": 599.3,
       "cooccurrence": 245,
       "kind": "semantic"
     },
     {
       "source": "topic:enforcement",
       "target": "topic:resource_circulation",
-      "weight": 482.4,
+      "weight": 482.5,
       "cooccurrence": 210,
       "kind": "semantic"
     },
@@ -681,7 +681,7 @@
     {
       "source": "topic:bioenergy",
       "target": "topic:resource_circulation",
-      "weight": 343.5,
+      "weight": 343.7,
       "cooccurrence": 158,
       "kind": "semantic"
     },
@@ -695,8 +695,8 @@
     {
       "source": "topic:bioenergy",
       "target": "topic:waste_crime",
-      "weight": 322.1,
-      "cooccurrence": 139,
+      "weight": 323.7,
+      "cooccurrence": 140,
       "kind": "semantic"
     },
     {
@@ -716,14 +716,14 @@
     {
       "source": "topic:bioenergy",
       "target": "topic:enforcement",
-      "weight": 289.3,
-      "cooccurrence": 124,
+      "weight": 291.4,
+      "cooccurrence": 125,
       "kind": "semantic"
     },
     {
       "source": "topic:air_quality",
       "target": "topic:waste_crime",
-      "weight": 274.1,
+      "weight": 273.9,
       "cooccurrence": 115,
       "kind": "semantic"
     },
@@ -758,14 +758,14 @@
     {
       "source": "topic:plastic_reduction",
       "target": "topic:waste_crime",
-      "weight": 200.6,
+      "weight": 200.5,
       "cooccurrence": 85,
       "kind": "semantic"
     },
     {
       "source": "topic:climate_adaptation",
       "target": "topic:resource_circulation",
-      "weight": 196.5,
+      "weight": 196.6,
       "cooccurrence": 91,
       "kind": "semantic"
     },
@@ -786,7 +786,7 @@
     {
       "source": "topic:international_cooperation",
       "target": "topic:resource_circulation",
-      "weight": 173.2,
+      "weight": 173.1,
       "cooccurrence": 81,
       "kind": "semantic"
     },
@@ -800,7 +800,7 @@
     {
       "source": "topic:air_quality",
       "target": "topic:water_quality",
-      "weight": 169.6,
+      "weight": 169.7,
       "cooccurrence": 69,
       "kind": "semantic"
     },
