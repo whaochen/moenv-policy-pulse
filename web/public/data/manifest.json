@@ -1,12 +1,12 @@
 {
-  "total_news": 11577,
-  "total_relation_edges": 56581,
+  "total_news": 11579,
+  "total_relation_edges": 56590,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2026-12-31",
-  "updated_at": "2026-12-31T18:59:44+08:00",
-  "dataset_version": "3609f7d8ef1dd1de",
-  "dataset_sha256": "3609f7d8ef1dd1de8cec4cda7334dc98dcf1d2e32a7c171b7ac70397793468f9",
+  "date_end": "2027-01-01",
+  "updated_at": "2027-01-01T19:09:08+08:00",
+  "dataset_version": "6a9f0e53e1a31eb5",
+  "dataset_sha256": "6a9f0e53e1a31eb526b7e6accb515ebe088ecdb4a20de9d20b409d9f52a852b3",
   "topic_count": 20,
   "years": [
     "2001",
@@ -34,13 +34,49 @@
     "2023",
     "2024",
     "2025",
-    "2026"
+    "2026",
+    "2027"
   ],
-  "last_30_days_count": 54,
-  "prev_30_days_count": 70,
-  "last_30_days_delta": -16,
-  "last_30_days_pct": -22.9,
+  "last_30_days_count": 55,
+  "prev_30_days_count": 66,
+  "last_30_days_delta": -11,
+  "last_30_days_pct": -16.7,
   "latest_news": [
+    {
+      "news_id": "20270101174016",
+      "date": "2027-01-01",
+      "roc_date": "116-01-01",
+      "title": "全面禁止廚餘養豬上路 環境部次長視察臺中業者廚餘機運作 借鏡實務經驗",
+      "unit": "環境部環境管理署",
+      "summary": "配合全面禁止廚餘養豬政策今(1)日正式上路，環境部次長沈志修特別前往臺中市，實地視察春水堂中央廚房、逢甲智選飯店及裕元花園酒店使用廚餘機運作現況，另也參訪廚餘機製造業者組裝工廠情形。環境部指出，新制實施後全國有9個縣市、每日約451公噸廚餘須轉換去化管道。沈次長表示，今日親赴第一線瞭解設備操作、空間配置與減量實效，將把業者的實務經驗納入後續政策推動與滾動修正的重要參考，期盼透過源頭減量與補助措施，協助業者降低處理成本，避免費用轉嫁消費端，達成平穩物價的目標。",
+      "policy_keywords": [
+        "廢棄物與環保犯罪",
+        "環境執法與稽查",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14813",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/uuqxr1ee.5yo.jpg"
+    },
+    {
+      "news_id": "20270101142353",
+      "date": "2027-01-01",
+      "roc_date": "116-01-01",
+      "title": "元旦不打烊 彭啓明視察廚餘去化 防疫要守住 也陪產業走過轉型陣痛",
+      "unit": "環境部環境管理署",
+      "summary": "116年1月1日全面禁止廚餘養豬正式上路，新年第一天，當多數人還在假期節奏裡，環境部長彭啓明一早便率資源循環署賴瑩瑩署長及環境管理署北區環境管理中心温修慧主任等人，並偕同臺北市政府環境保護局徐世勲局長，前往臺北市大型觀光飯店「晶華酒店」，實地瞭解新制上路首日的廚餘管理與去化現況。\n面對非洲豬瘟防疫這道不能退讓的防線，彭部長坦言，政策能不能走得穩，不只靠規定，更仰賴中央、地方與第一線產業鏈彼此接住；此行特別走訪國際飯店，想聽聽業者在轉型現場面臨的問題，並確認環境部盤點的替代去化量能、既有再利用設施優先收受、地方處理量能擴充與源頭減量是否真的能順暢銜接，讓防疫與產業運作不必二選一。\n視察過程，晶華酒店向彭部長說明，飯店積極落實全食利用，並自113年起導入AI 智慧廚餘管理系統協助進行廚餘減量；據瞭解君悅酒店目前亦以租賃廚餘機致力落實減量。彭部長肯定企業以科技帶動源頭減廢的示範成效，並強調源頭減量是減輕後端清運與去化負擔最根本的解方。\n此外，彭部長亦至環境管理署北區環境管理中心，瞭解廚餘產出後的清運情形，透過環境部「清運機具即時追蹤系統（GPS）」，檢視清運車輛即時運行軌跡與後續運送動態，藉...",
+      "policy_keywords": [
+        "資源循環",
+        "廢棄物與環保犯罪",
+        "環境執法與稽查",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14812",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/u1dp5yvp.byr.jpg"
+    },
     {
       "news_id": "20261231171252",
       "date": "2026-12-31",
@@ -175,42 +211,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14778",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/y3v01ww4.tkv.jpg"
-    },
-    {
-      "news_id": "20261228134551",
-      "date": "2026-12-28",
-      "roc_date": "115-12-28",
-      "title": "歲末大掃除認明「環保標章」垃圾袋，耐裝安全又愛地球！",
-      "unit": "環境部綜合規劃司",
-      "summary": "年底大掃除正要開始，家家戶戶提垃圾下樓最怕袋子太薄突然破掉、湯水灑滿地的崩潰瞬間！其實，天天用的垃圾袋也有國家認證的「環保標章」，不僅用上超過一半的台灣回收塑膠，還通過耐重耐摔測試、嚴格把關不添加 PVC 與重金屬，兼顧好用與安心。目前全台已有 16 家廠商、共 23 件產品取得認證，民眾只要上環境部「淨零綠生活網站」一查，就能輕鬆在各地五金百貨或生活賣場買回家，讓不需使用垃圾專用袋且需購置垃圾袋的民眾每天倒垃圾的小動作，也能為地球盡一份力！",
-      "policy_keywords": [
-        "淨零轉型",
-        "化學物質與毒化物",
-        "綠色消費與標章"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14776",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/kgi5z1l3.izv.png"
-    },
-    {
-      "news_id": "20261226234327",
-      "date": "2026-12-27",
-      "roc_date": "115-12-27",
-      "title": "國環院辦企業ESG踩線媒合會 助環教場所商務轉型、創三贏",
-      "unit": "環境部國家環境研究院",
-      "summary": "為促進環境教育與企業永續發展接軌，負責環教場所認證的環境部國家環境研究院（簡稱國環院），日前在高雄「旗山糖廠社區環教中心」舉辦「企業ESG永續行動踩線暨商務媒合活動」。活動吸引12家企業、35名來自人資、永續及採購部門的代表參與，實地體驗特色環教課程。活動當天即有一家企業拍板下單，訂購明年度員工旅遊。國環院院長張順欽表示，期待藉由務實的商務媒合，為環教場所注入活水、突破經營瓶頸，進一步加速轉型升級。",
-      "policy_keywords": [
-        "溫室氣體盤查登錄",
-        "淨零轉型",
-        "氣候變遷與調適",
-        "環境教育與綠領人才",
-        "ESG與永續金融"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14775",
-      "source_url_status": "",
-      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/phft0cqf.km1.jpg"
     }
   ]
 }
