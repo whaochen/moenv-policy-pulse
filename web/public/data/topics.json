@@ -786,8 +786,8 @@
       "GHG"
     ],
     "total_count": 454,
-    "last_30_days_count": 13,
-    "prev_30_days_count": 9,
+    "last_30_days_count": 11,
+    "prev_30_days_count": 11,
     "yearly_counts": {
       "2001": 1,
       "2002": 4,
@@ -1027,8 +1027,8 @@
       "低碳"
     ],
     "total_count": 972,
-    "last_30_days_count": 19,
-    "prev_30_days_count": 26,
+    "last_30_days_count": 18,
+    "prev_30_days_count": 27,
     "yearly_counts": {
       "2001": 0,
       "2002": 0,
@@ -1263,7 +1263,7 @@
     ],
     "total_count": 777,
     "last_30_days_count": 18,
-    "prev_30_days_count": 35,
+    "prev_30_days_count": 34,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -1496,9 +1496,9 @@
       "循環標誌",
       "廢棄物再利用"
     ],
-    "total_count": 1621,
-    "last_30_days_count": 23,
-    "prev_30_days_count": 24,
+    "total_count": 1623,
+    "last_30_days_count": 24,
+    "prev_30_days_count": 25,
     "yearly_counts": {
       "2001": 13,
       "2002": 20,
@@ -1526,9 +1526,44 @@
       "2024": 110,
       "2025": 128,
       "2026": 215,
-      "2027": 1
+      "2027": 3
     },
     "latest_news": [
+      {
+        "news_id": "20270102170356",
+        "date": "2027-01-02",
+        "roc_date": "116-01-02",
+        "title": "全面禁止廚餘養豬！環管署精準執法 守護全民滷肉飯",
+        "unit": "環境部環境管理署",
+        "summary": "全面禁止廚餘養豬政策昨(1)日正式上路，環境部環境管理署於禁令生效首日即動員北、中、南區執法人力，會同農業部及地方政府展開高風險養豬場聯合稽查，今(2)日持續執行稽查，嚴防防疫破口。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14817",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vkipc2kn.123.jpg"
+      },
+      {
+        "news_id": "20270102104918",
+        "date": "2027-01-02",
+        "roc_date": "116-01-02",
+        "title": "環境部持續走訪餐飲業　廚餘機補助方案拚1月中下旬提出",
+        "unit": "環境部資源循環署",
+        "summary": "環境部規劃補助餐廳、旅館業者設置商用廚餘機，預計1月中下旬提出明確方案，即日起開放業者線上登記需求。環境部長彭啓明昨(1)日持續率隊走訪國內餐廳及小吃業者，實地了解連鎖餐飲業者在都會地區營業空間有限、翻桌率高的條件下，如何從源頭減少廚餘、降低處理費用，並聽取業者對商用廚餘機成效、維護、妥善率，以及價格與租賃模式的意見。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14816",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ckblkp0n.i3c.jpg"
+      },
       {
         "news_id": "20270101142353",
         "date": "2027-01-01",
@@ -1669,44 +1704,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14746",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/o0tanye5.xkc.jpg"
-      },
-      {
-        "news_id": "20261221123820",
-        "date": "2026-12-21",
-        "roc_date": "115-12-21",
-        "title": "綠領職缺月均逾3.3萬，創10年新高 AI綠領年增逾7成、行政轉ESG專管薪資高近2成",
-        "unit": "環境部國家環境研究院",
-        "summary": "根據環境部國家環境研究院（下稱國環院）與104人力銀行合作發布《2026下半年綠領人才就業趨勢報告》，平均每月有4,617家企業招募綠領人才，釋出33,465個綠領工作機會，較2025年同期成長23.0%，創近10年新高。隨著240家企業、461座工廠於今年5月完成首期碳費繳納（金額達49.7億元），加上歐盟「碳邊境調整機制」(CBAM)啟動與「國際財務報導準則第S2號—氣候相關揭露」(IFRS S2)上路，企業對碳盤查、碳足跡與永續財會人才的需求急劇攀升。",
-        "policy_keywords": [
-          "碳費徵收",
-          "溫室氣體盤查登錄",
-          "淨零轉型",
-          "資源循環",
-          "環境教育與綠領人才",
-          "國際環境合作",
-          "ESG與永續金融"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14742",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/2yozyuug.qch.jpg"
-      },
-      {
-        "news_id": "20261218144139",
-        "date": "2026-12-18",
-        "roc_date": "115-12-18",
-        "title": "環境部預告修正「應檢具事業廢棄物清理計畫書之事業」草案",
-        "unit": "環境部資源循環署",
-        "summary": "環境部為完善連鎖餐館業管理體系及明確廢食用油源頭管制，持續精進廢棄物清理流向管制，調整連鎖餐館業納管條件，並配合地方實務執行情形及管理需求，強化自行再利用之事業管理，預告修正「應檢具事業廢棄物清理計畫書之事業」公告條文草案。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14727",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/FEHoCBWuemGaxNU"
       }
     ]
   },
@@ -1725,8 +1722,8 @@
       "包裝減量"
     ],
     "total_count": 299,
-    "last_30_days_count": 7,
-    "prev_30_days_count": 7,
+    "last_30_days_count": 6,
+    "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 3,
       "2002": 33,
@@ -1954,8 +1951,8 @@
       "事業廢棄物",
       "有害廢棄物"
     ],
-    "total_count": 2433,
-    "last_30_days_count": 17,
+    "total_count": 2435,
+    "last_30_days_count": 19,
     "prev_30_days_count": 8,
     "yearly_counts": {
       "2001": 34,
@@ -1984,9 +1981,44 @@
       "2024": 82,
       "2025": 107,
       "2026": 111,
-      "2027": 3
+      "2027": 5
     },
     "latest_news": [
+      {
+        "news_id": "20270102170356",
+        "date": "2027-01-02",
+        "roc_date": "116-01-02",
+        "title": "全面禁止廚餘養豬！環管署精準執法 守護全民滷肉飯",
+        "unit": "環境部環境管理署",
+        "summary": "全面禁止廚餘養豬政策昨(1)日正式上路，環境部環境管理署於禁令生效首日即動員北、中、南區執法人力，會同農業部及地方政府展開高風險養豬場聯合稽查，今(2)日持續執行稽查，嚴防防疫破口。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14817",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vkipc2kn.123.jpg"
+      },
+      {
+        "news_id": "20270102104918",
+        "date": "2027-01-02",
+        "roc_date": "116-01-02",
+        "title": "環境部持續走訪餐飲業　廚餘機補助方案拚1月中下旬提出",
+        "unit": "環境部資源循環署",
+        "summary": "環境部規劃補助餐廳、旅館業者設置商用廚餘機，預計1月中下旬提出明確方案，即日起開放業者線上登記需求。環境部長彭啓明昨(1)日持續率隊走訪國內餐廳及小吃業者，實地了解連鎖餐飲業者在都會地區營業空間有限、翻桌率高的條件下，如何從源頭減少廚餘、降低處理費用，並聽取業者對商用廚餘機成效、維護、妥善率，以及價格與租賃模式的意見。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14816",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ckblkp0n.i3c.jpg"
+      },
       {
         "news_id": "20270101181159",
         "date": "2027-01-01",
@@ -2127,40 +2159,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14741",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/4twewa32.t24.jpg"
-      },
-      {
-        "news_id": "20261218144139",
-        "date": "2026-12-18",
-        "roc_date": "115-12-18",
-        "title": "環境部預告修正「應檢具事業廢棄物清理計畫書之事業」草案",
-        "unit": "環境部資源循環署",
-        "summary": "環境部為完善連鎖餐館業管理體系及明確廢食用油源頭管制，持續精進廢棄物清理流向管制，調整連鎖餐館業納管條件，並配合地方實務執行情形及管理需求，強化自行再利用之事業管理，預告修正「應檢具事業廢棄物清理計畫書之事業」公告條文草案。",
-        "policy_keywords": [
-          "資源循環",
-          "廢棄物與環保犯罪",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14727",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/File/Get/moenv-news/zh-tw/FEHoCBWuemGaxNU"
-      },
-      {
-        "news_id": "20261215111933",
-        "date": "2026-12-15",
-        "roc_date": "115-12-15",
-        "title": "環境部舉辦Open Data社群小聚　宣布 832 筆開放資料集全數通過 AI 整備檢核",
-        "unit": "環境部環境資訊科技司",
-        "summary": "環境部昨（14）日在「Open Data 社群小聚」宣布，環境資料開放平臺上的 832 筆開放資料集已全數通過 AI-Ready Data 檢核，讓使用者更容易查找資料、確認來源與更新頻率，也方便 AI 讀取及運用。環境部並完成官網的 AI 搜尋與取用架構，且釋出 1.4 萬本研究報告至主權 AI 語料庫。環境部長彭啓明出席活動，與專家學者及平臺會員交流，聽取資料使用與系統串接經驗，作為後續改善資料品質與平臺服務的依據。",
-        "policy_keywords": [
-          "廢棄物與環保犯罪",
-          "空氣品質",
-          "水質保護"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14704",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/r5l0rnie.wo2.jpg"
       }
     ]
   },
@@ -3265,8 +3263,8 @@
       "證照"
     ],
     "total_count": 1074,
-    "last_30_days_count": 16,
-    "prev_30_days_count": 14,
+    "last_30_days_count": 15,
+    "prev_30_days_count": 15,
     "yearly_counts": {
       "2001": 2,
       "2002": 1,
@@ -3746,7 +3744,7 @@
       "國際研討會"
     ],
     "total_count": 515,
-    "last_30_days_count": 10,
+    "last_30_days_count": 9,
     "prev_30_days_count": 24,
     "yearly_counts": {
       "2001": 7,
@@ -3986,8 +3984,8 @@
       "檢警環",
       "移送法辦"
     ],
-    "total_count": 1868,
-    "last_30_days_count": 9,
+    "total_count": 1869,
+    "last_30_days_count": 10,
     "prev_30_days_count": 3,
     "yearly_counts": {
       "2001": 28,
@@ -4016,9 +4014,27 @@
       "2024": 44,
       "2025": 56,
       "2026": 55,
-      "2027": 3
+      "2027": 4
     },
     "latest_news": [
+      {
+        "news_id": "20270102170356",
+        "date": "2027-01-02",
+        "roc_date": "116-01-02",
+        "title": "全面禁止廚餘養豬！環管署精準執法 守護全民滷肉飯",
+        "unit": "環境部環境管理署",
+        "summary": "全面禁止廚餘養豬政策昨(1)日正式上路，環境部環境管理署於禁令生效首日即動員北、中、南區執法人力，會同農業部及地方政府展開高風險養豬場聯合稽查，今(2)日持續執行稽查，嚴防防疫破口。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14817",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vkipc2kn.123.jpg"
+      },
       {
         "news_id": "20270101181159",
         "date": "2027-01-01",
@@ -4173,22 +4189,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14655",
         "source_url_status": "",
         "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/5ewtead1.cqy.jpg"
-      },
-      {
-        "news_id": "20261130140852",
-        "date": "2026-11-30",
-        "roc_date": "115-11-30",
-        "title": "農田灌溉溝變成豬糞尿漂漂河 環管署強力取締畜牧廢水",
-        "unit": "環境部環境管理署",
-        "summary": "環境管理署近期加強查核屏東縣境內高屏溪流域沿岸的畜牧場，於萬丹鄉某畜牧場後方發現有未經處理的畜牧廢水繞流排出，經督察人員採樣檢驗結果懸浮固體超標69倍、生化需氧量超標46倍、化學需氧量超標19倍，且未依廢水排放地面水體簡易許可文件運作，私自將厭氧池建設於畜牧場隔壁鄰地，嚴重違反水污染防治法第7條第1項、第14條第1項、第18條之1規定，依法可處6萬元以上2,000萬元以下罰鍰。",
-        "policy_keywords": [
-          "水質保護",
-          "環境執法與稽查"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14605",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/euwrvix1.ly0.JPG"
       }
     ]
   },
@@ -4458,9 +4458,9 @@
       "廚餘",
       "能源化"
     ],
-    "total_count": 423,
-    "last_30_days_count": 13,
-    "prev_30_days_count": 9,
+    "total_count": 425,
+    "last_30_days_count": 14,
+    "prev_30_days_count": 10,
     "yearly_counts": {
       "2001": 3,
       "2002": 2,
@@ -4488,9 +4488,44 @@
       "2024": 21,
       "2025": 43,
       "2026": 45,
-      "2027": 3
+      "2027": 5
     },
     "latest_news": [
+      {
+        "news_id": "20270102170356",
+        "date": "2027-01-02",
+        "roc_date": "116-01-02",
+        "title": "全面禁止廚餘養豬！環管署精準執法 守護全民滷肉飯",
+        "unit": "環境部環境管理署",
+        "summary": "全面禁止廚餘養豬政策昨(1)日正式上路，環境部環境管理署於禁令生效首日即動員北、中、南區執法人力，會同農業部及地方政府展開高風險養豬場聯合稽查，今(2)日持續執行稽查，嚴防防疫破口。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "環境執法與稽查",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14817",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vkipc2kn.123.jpg"
+      },
+      {
+        "news_id": "20270102104918",
+        "date": "2027-01-02",
+        "roc_date": "116-01-02",
+        "title": "環境部持續走訪餐飲業　廚餘機補助方案拚1月中下旬提出",
+        "unit": "環境部資源循環署",
+        "summary": "環境部規劃補助餐廳、旅館業者設置商用廚餘機，預計1月中下旬提出明確方案，即日起開放業者線上登記需求。環境部長彭啓明昨(1)日持續率隊走訪國內餐廳及小吃業者，實地了解連鎖餐飲業者在都會地區營業空間有限、翻桌率高的條件下，如何從源頭減少廚餘、降低處理費用，並聽取業者對商用廚餘機成效、維護、妥善率，以及價格與租賃模式的意見。",
+        "policy_keywords": [
+          "資源循環",
+          "廢棄物與環保犯罪",
+          "生質能與再生能源"
+        ],
+        "ai_tags": [],
+        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14816",
+        "source_url_status": "",
+        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ckblkp0n.i3c.jpg"
+      },
       {
         "news_id": "20270101181159",
         "date": "2027-01-01",
@@ -4633,43 +4668,6 @@
         "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14702",
         "source_url_status": "",
         "attach_url": ""
-      },
-      {
-        "news_id": "20261213155135",
-        "date": "2026-12-13",
-        "roc_date": "115-12-13",
-        "title": "畜牧糞尿變綠能、資源循環創永續！ 「臺南市八翁里畜牧糞尿資源化處理中心（二期）」 正式啟用",
-        "unit": "環境部水質保護司",
-        "summary": "「臺南市八翁里畜牧糞尿資源化處理中心（二期）」，今(12/13)日在臺南市副市長殷世熙及環境部彭啓明部長的共同見證下，正式啟用。環境部與臺南市政府攜手合作，延續八翁里一期畜牧糞尿資源化推動成果，彭啓明部長表示，自己也是臺南的女婿，對臺南有著深厚的情感。牛奶是民眾日常喜愛的飲品，透過畜牧糞尿資源化及循環經濟模式，不僅能讓民眾享用優質乳品，也能兼顧畜牧產業發展與環境污染改善，創造環境與產業雙贏。未來環境部也將積極推動資源循環產業與金融市場接軌，規劃推出資源循環產業ETF，期盼於未來一年內上市發行，引導民間資金投入資源循環產業發展；同時也期待未來能與米其林餐廳結合，將資源循環理念融入餐飲及日常生活，從產地到餐桌，打造兼具環境永續與經濟價值的循環經濟模式。",
-        "policy_keywords": [
-          "淨零轉型",
-          "資源循環",
-          "水質保護",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14694",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/xir3xfnh.ien.JPG"
-      },
-      {
-        "news_id": "20261212172727",
-        "date": "2026-12-12",
-        "roc_date": "115-12-12",
-        "title": "環境部攜手嘉大廣發英雄帖，邀企業共創全臺首座零廢綠能研究示範新標竿",
-        "unit": "環境部水質保護司",
-        "summary": "環境部與國立嘉義大學攜手推動「生物質零廢循環研發示範中心BOT案」，於本(12)日在嘉義大學蘭潭校區舉行招商記者會，由環境部彭啓明部長親自主持，正式宣布啟動招商。本案已於115年12月11日於財政部促進民間參與公共建設資訊網公開招商，預估吸引民間投資約3.52億元，特許期間18年，設計日處理量為300立方公尺（約相當1萬5,000頭豬隻產出量處理生物質），預估每年可產出約230萬度綠電、減碳約1,090公噸CO2e，並有效削減排入河川之污染負荷。",
-        "policy_keywords": [
-          "淨零轉型",
-          "資源循環",
-          "水質保護",
-          "環境教育與綠領人才",
-          "生質能與再生能源"
-        ],
-        "ai_tags": [],
-        "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14691",
-        "source_url_status": "",
-        "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/20nx3vax.5ot.jpg"
       }
     ]
   }

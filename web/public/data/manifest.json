@@ -1,12 +1,12 @@
 {
-  "total_news": 11580,
-  "total_relation_edges": 56595,
+  "total_news": 11582,
+  "total_relation_edges": 56605,
   "relation_mode": "tfidf_only",
   "date_start": "2001-01-01",
-  "date_end": "2027-01-01",
-  "updated_at": "2027-01-02T04:55:05+08:00",
-  "dataset_version": "b1c183999ced0c8e",
-  "dataset_sha256": "b1c183999ced0c8e7f9321f7e76eefd04bfa34220826a3081c43bb251cf5fd4e",
+  "date_end": "2027-01-02",
+  "updated_at": "2027-01-02T18:26:57+08:00",
+  "dataset_version": "456f6c19f8c178b1",
+  "dataset_sha256": "456f6c19f8c178b18cd4544e73db84d71fe0e4f8a425de43d30ea0169c395200",
   "topic_count": 20,
   "years": [
     "2001",
@@ -37,11 +37,46 @@
     "2026",
     "2027"
   ],
-  "last_30_days_count": 56,
-  "prev_30_days_count": 66,
-  "last_30_days_delta": -10,
-  "last_30_days_pct": -15.2,
+  "last_30_days_count": 55,
+  "prev_30_days_count": 68,
+  "last_30_days_delta": -13,
+  "last_30_days_pct": -19.1,
   "latest_news": [
+    {
+      "news_id": "20270102170356",
+      "date": "2027-01-02",
+      "roc_date": "116-01-02",
+      "title": "全面禁止廚餘養豬！環管署精準執法 守護全民滷肉飯",
+      "unit": "環境部環境管理署",
+      "summary": "全面禁止廚餘養豬政策昨(1)日正式上路，環境部環境管理署於禁令生效首日即動員北、中、南區執法人力，會同農業部及地方政府展開高風險養豬場聯合稽查，今(2)日持續執行稽查，嚴防防疫破口。",
+      "policy_keywords": [
+        "資源循環",
+        "廢棄物與環保犯罪",
+        "環境執法與稽查",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14817",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/vkipc2kn.123.jpg"
+    },
+    {
+      "news_id": "20270102104918",
+      "date": "2027-01-02",
+      "roc_date": "116-01-02",
+      "title": "環境部持續走訪餐飲業　廚餘機補助方案拚1月中下旬提出",
+      "unit": "環境部資源循環署",
+      "summary": "環境部規劃補助餐廳、旅館業者設置商用廚餘機，預計1月中下旬提出明確方案，即日起開放業者線上登記需求。環境部長彭啓明昨(1)日持續率隊走訪國內餐廳及小吃業者，實地了解連鎖餐飲業者在都會地區營業空間有限、翻桌率高的條件下，如何從源頭減少廚餘、降低處理費用，並聽取業者對商用廚餘機成效、維護、妥善率，以及價格與租賃模式的意見。",
+      "policy_keywords": [
+        "資源循環",
+        "廢棄物與環保犯罪",
+        "生質能與再生能源"
+      ],
+      "ai_tags": [],
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14816",
+      "source_url_status": "",
+      "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/ckblkp0n.i3c.jpg"
+    },
     {
       "news_id": "20270101181159",
       "date": "2027-01-01",
@@ -175,39 +210,6 @@
       "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14802",
       "source_url_status": "",
       "attach_url": "https://enews.moenv.gov.tw/img/moenv-news/movw1inv.u4p.jpg"
-    },
-    {
-      "news_id": "20261229143627",
-      "date": "2026-12-29",
-      "roc_date": "115-12-29",
-      "title": "防範化學物質潛在風險、預防不當使用，環境部公告新增6種關注化學物質",
-      "unit": "環境部化學物質管理署",
-      "summary": "為強化化學物質管理，環境部今日公告修正「列管關注化學物質及其運作管理事項」，新增列管甲苯胺紅、對位紅、雙酚B、雙酚F、2-甲基-4-（甲硫基）-2-啉苯丙酮(MMMP)及伽瑪-丁內酯(GBL)為關注化學物質，依物質特性管理製造、輸入、販賣、使用及貯存等五種運作行為，並訂定相關管制措施，以降低不當使用導致人體健康及環境危害風險。本次修正公告將於116年1月1日生效。",
-      "policy_keywords": [
-        "化學物質與毒化物",
-        "國際環境合作"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14792",
-      "source_url_status": "",
-      "attach_url": ""
-    },
-    {
-      "news_id": "20261229101057",
-      "date": "2026-12-29",
-      "roc_date": "115-12-29",
-      "title": "土方新制上路一年 非法棄置案件大幅下降 明年推動土方新制源頭減量、健全再利用體系",
-      "unit": "環境部資源循環署",
-      "summary": "行政院偕同中央各部會、地方政府共同推動全流向管理制度即將屆滿一年，截至今（115）年11月，環境部與檢調機關查緝棄置案件，相較新制前平均案件143件，已下降至80件，總裁罰金額從去（114）年2,500萬餘元降低為56萬左右，顯示土方新制對於非法棄置案件有產生嚇阻效果，違規情形大幅下降。另違反廢棄物清理條例第46、52條等規定，任意提供土地回填、堆置廢棄物或未依規定清理事業廢棄物者，可處一定期限有期徒刑及新臺幣1,500萬元以下罰金或6,000元以上300萬元以下罰鍰，呼籲民眾勿以身試法。",
-      "policy_keywords": [
-        "資源循環",
-        "廢棄物與環保犯罪",
-        "環境執法與稽查"
-      ],
-      "ai_tags": [],
-      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14791",
-      "source_url_status": "",
-      "attach_url": ""
     }
   ]
 }
